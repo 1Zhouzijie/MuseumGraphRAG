@@ -1,8 +1,8 @@
-# How an answer acquires its evidence
+# How MuseumGraphRAG plans a search and verifies an answer
 
-[Project](../README.md) · [Agent runtime](#execution-model) · [Walkthrough](agent.html) · [Evaluation](benchmarks.md) · [Data and models](resources.md)
+[Project](../README.md) · [Agent execution engine](#execution-model) · [Walkthrough](agent.html) · [Evaluation](benchmarks.md) · [Data and models](resources.md)
 
-The system uses one museum object ID across catalogue entries, graph traversals and image features. Source text and derived observations have different authority. Retrieval produces candidates. A typed graph read or a literal field check decides what the answer can claim.
+The system uses each museum object’s ID to connect its catalogue entry, graph relationships and image features. Search tools find likely matches. Before the system makes a claim, it checks a source field or verifies a relationship in the graph.
 
 [![System architecture with labelled control and data flows](media/architecture.png)](media/architecture.svg)
 
@@ -37,7 +37,7 @@ The [HTTP adapter](../core/inquiry/server.py) reads local SQLite history. [Worki
 
 [The retrieval library](../core/conductor/library.py) tries exact identifiers, titles and quotes, then applies lexical and dense retrieval where appropriate. Reciprocal rank fusion combines rankings. Cross-encoder scoring narrows the candidate list. A literal query preserves the source field. A semantic match supplies a candidate to validate.
 
-[Graph tools](../core/curator/graph.py) bind validated IDs to read-only queries. A shortest exhibition search tests a direct two-edge connection first. If empty, it can examine one intervening work. A direct four-edge query and the intersection of two neighbourhoods must agree. An empty result only rules out connections within that depth and edge type.
+[Graph tools](../core/curator/graph.py) bind validated IDs to read-only queries. To find the shortest exhibition path, the engine first checks whether the two works appeared in the same exhibition. If that search finds nothing and the question allows four hops, it looks for a third work. A four-hop query and a search from both ends must agree. An empty result rules out only paths within the requested distance and relationship type.
 
 ## 6. Schedule work and review omissions
 
@@ -45,12 +45,12 @@ The [HTTP adapter](../core/inquiry/server.py) reads local SQLite history. [Worki
 
 ### Execution model
 
-The main design problem was letting a model suggest a plan while keeping the application in control of data access. I split each turn across two interfaces.
+I separated the model’s ability to propose work from the application’s authority to run it.
 
-- **The application adapter owns the data.** It binds model proposals to catalogue IDs, translates goals into tasks, prepares batched reads and keeps evidence for publication. Photo search and collection-wide analysis use separate handlers.
-- **The Python kernel owns execution.** It sees only task keys, tool names, dependencies and observations. It checks that each task was authorized and that completed work stays complete. The same kernel runs in the web service, in replay and with [CSV-backed tools](../examples/trace.py).
+- The [application adapter](../core/gallery/service.py) resolves catalogue IDs, turns a validated plan into tasks and collects evidence for the answer. Photo search and collection analysis use dedicated handlers.
+- The [execution engine](../core/gallery/kernel.py) decides which tasks can run. It knows their IDs, tools, dependencies and outcomes. It rejects unauthorized tools and prevents a revised plan from changing completed work.
 
-The [composition root](../core/gallery/assemble.py) supplies concrete stores, model clients and handlers to the [turn adapter](../core/gallery/service.py). The adapter passes request-scoped callbacks to the [kernel](../core/gallery/kernel.py). A scheduling policy can change how many ready tasks run together without gaining access to raw catalogue facts.
+The [application setup](../core/gallery/assemble.py) connects the adapter to the database and model clients. The scheduler calls functions supplied by this adapter. That separation lets me run the same code in the live application, recorded tests and a [CSV-backed demo](../examples/trace.py).
 
 <details>
 <summary><strong>Full control flow, including clarification and repair</strong></summary>
@@ -61,14 +61,14 @@ flowchart TD
     B -->|Text| C[Capture explicit requirements]
     B -->|Image or specialist| X[Separate handler]
     C --> D[Direct plan or model proposal]
-    D --> E{Validate typed goals}
+    D --> E{Check operations and arguments}
     E -->|One review if needed| V[Reconsider flagged issues]
     V --> E
     E -->|Unresolved| Z[Clarify or stop]
     E -->|Accepted| F[Build dependency graph]
     F --> G[Select ready tasks and group reads]
     G --> H[Locate · probe · project · expand]
-    H --> I{Observe result}
+    H --> I{What did the tool return?}
     I -->|Next task or new dependency| G
     I -->|Conflict| Z
     I -->|All tasks complete| J{Check explicit requirements}
@@ -89,23 +89,33 @@ flowchart TD
 | How does a tool affect the plan? | [Kernel](../core/gallery/kernel.py) and [adapter](../core/gallery/service.py) | `done` and `empty` complete an action. `extend` keeps it pending behind a new dependency. `stop` ends the turn. |
 | What can be published? | [Graph ledger](../core/conductor/graph.py) and [answer builder](../core/curator/answer.py) | Compare witnesses with source fields. Withhold conflicting facts. Check optional prose separately. |
 
-The planner has [12 catalogue operations](../core/conductor/interpret.py). The kernel has four executable tools. `locate` resolves clues, `probe` reads conditions, `project` collects requested facts and `expand` checks an indirect route. This separation keeps a model proposal from choosing a query string, a Python callable or a privileged handoff.
+The planner can request [12 catalogue operations](../core/conductor/interpret.py). The engine implements those requests through four registered tools. `locate` resolves clues, `probe` reads conditions, `project` collects requested facts and `expand` checks an indirect route. This separation keeps a model proposal from choosing a query string, a Python callable or a privileged handoff.
 
 ### One turn in the scheduler
 
-In [T007](traces.json), the visitor requests the shortest exhibition path between two objects, within four edges, and asks whether the endpoint types match. The plan contains `bridge(n1, n2)` and `same(n1, n2)`. The scheduler creates three tasks at first. It adds the fourth only after the direct check returns no rows.
+[Test case T007](traces.json) asks whether objects 1915.110 and 1989.306 belong to the same category. It also asks for the shortest connection through exhibitions, with a limit of four hops.
 
-[![The path goal adds a prerequisite after the direct probe has returned empty. The independent comparison stays complete.](media/agent-runtime.svg)](media/agent-runtime.svg)
+[![The comparison is complete after one lookup. The exhibition search needs one additional task to find a work that connects the two objects.](media/agent-runtime.svg)](media/agent-runtime.svg)
 
-| Event | Observation | Effect |
-|---|---|---|
-| `probe:n1,n2` | `empty` | Complete the direct check. A longer path remains possible. |
-| `goal:1` | `done` | Finish the independent type comparison. The endpoint types are Painting and Ceramic. |
-| `goal:0` | `extend` | Keep the path goal pending and add `path:goal:0` as a prerequisite. |
-| `path:goal:0` | `done` | A four-edge query and the intersection of two neighbourhoods return the same five nodes. |
-| `goal:0` | `done` | Resume the original goal, verify sources and return the path. |
+**Follow each question from left to right.** The top row ends as soon as the catalogue returns two different types. In the lower row, the first lookup rules out a shared exhibition. The four-hop limit still allows a connection through one other work. Only this part of the plan needs to grow.
 
-The two methods use the same museum records. Agreement checks the query logic. The path may change if the museum updates its catalogue. This turn used eight graph reads and two model requests, one for planning and one for the explanation.
+**Follow the four links at the bottom.** Each line connects an object to an exhibition in which it appeared. The painting and the low table appeared in *Stories from Storage* (383281). That same table and the dish appeared in *The Severance and Greta Millikin Collection* (310300). Following the four links from painting to dish gives the shortest path found.
+
+#### Why four tasks produce five events
+
+The engine starts with three tasks. One checks for a shared exhibition, one compares the types, and one resolves the shortest path. The path task pauses to request a fourth task, then resumes when that search finishes. Its ID, `goal:0`, appears twice in the log.
+
+| Event | Task ID | Result | What the engine does |
+|---|---|---|---|
+| 1 | `probe:n1,n2` | `empty` | Records that the works have no exhibition in common. |
+| 2 | `goal:1` | `done` | Keeps the completed comparison of Painting and Ceramic. |
+| 3 | `goal:0` | `extend` | Pauses the path task and adds a search for a connecting work. |
+| 4 | `path:goal:0` | `done` | Checks that both search methods return the same table and exhibition IDs. |
+| 5 | `goal:0` | `done` | Resumes the original path task and returns the verified route. |
+
+A four-hop Cypher query follows the entire route. A second query starts at each endpoint and looks for a work that occurs in both sets of exhibition records. The checks use the same catalogue, so agreement tests the search logic. Conflicting results prevent publication.
+
+The new search counts as one scheduling task. A single task can make several database queries. This entire turn used eight graph reads and two model requests, one for planning and one for the explanation. The original plan covered both questions, so the final review found no omission to repair.
 
 [![A painting, a table and a dish connected through two exhibitions](media/agent.png)](agent.html)
 
@@ -121,9 +131,9 @@ Run `python3 -B -S -m examples.verify` to check the five events and the actual p
 
 The [repair code](../core/gallery/intent.py) validates any addition against the original ordering, lookups and claims. It can append a missing operation or restore a pending literal. It cannot overwrite a completed result. The [kernel](../core/gallery/kernel.py) rejects missing dependencies, cycles, duplicate keys, changed tool identities, forged completion and a second repair. The primary loop allows up to 32 tasks, 64 observations, eight model attempts and 24 graph reads per turn. Image and specialist routes have separate controls.
 
-### What the boundary costs
+### When a correct fact still fails
 
-A narrow intent parser can miss a request. T018 returned a correct count with a supporting ID, then listed the ID as another conclusion. Both statements had provenance. The separate listing failed the scope check. The [strict controller comparison](benchmarks.md#controller-comparison) keeps this failure visible. The [five-way evidence study](../experiments/README.md) tests a different question with a common final reader.
+In T018 the system returned the requested count and an extra exhibition ID as a separate conclusion. The catalogue supported both facts, but the visitor had requested only the count. The [application test](benchmarks.md#controller-comparison) checks that the answer stays within the requested scope. The [five-system comparison](../experiments/README.md) separately tests what a common model can answer from each system’s evidence.
 
 ## 7. Search images locally
 

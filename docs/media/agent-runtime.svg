@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" role="img" aria-labelledby="title desc" width="1120" height="389" viewBox="0 0 1120 389">
-  <title id="title">One turn inside the scheduler</title>
-  <desc id="desc">T007 has two goals. The direct check completes with no match. The type comparison finishes independently. The pending path goal gains one prerequisite. Two queries agree, so the original goal can return a four-edge path. The scheduler keeps the comparison.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" role="img" aria-labelledby="title desc" width="1120" height="500" viewBox="0 0 1120 500">
+  <title id="title">Two questions, one additional search</title>
+  <desc id="desc">The catalogue gives two different types, so the agent saves the comparison. The works do not share an exhibition. The agent finds a low table that was exhibited with each work in a different show.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
       <path d="M1 1 8 5 1 9" fill="none" stroke="#186654" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
@@ -20,55 +20,75 @@
       .branch { stroke: #a34a2f; marker-end: url(#rust) }
     </style>
   </defs>
-  <rect x="1" y="1" width="1118" height="387" rx="18" fill="#f6f8f5" stroke="#d4dfd9" stroke-width="2"/>
-  <text x="24" y="49" class="key">RECORDED TURN  /  T007</text>
-  <text x="1096" y="49" text-anchor="end" class="note">3 initial tasks  ·  1 added task  ·  5 observations</text>
-  <line x1="24" x2="1096" y1="67" y2="67" stroke="#cedbd3" stroke-width="1.5"/>
-  <g transform="translate(24 91)">
-    <rect width="222" height="112" rx="12" stroke-width="2" fill="#ffffff" stroke="#c2d7ce"/>
-    <circle cx="30" cy="34" r="16" fill="#186654"/>
-    <text x="30" y="41" text-anchor="middle" font-weight="700" class="white">1</text>
-    <text x="56" y="41" font-weight="700" class="">Direct check</text>
-    <text x="17" y="84" class="note">No direct link</text>
+  <rect x="1" y="1" width="1118" height="498" rx="18" fill="#f6f8f5" stroke="#d4dfd9" stroke-width="2"/>
+  <g class="key" text-anchor="middle">
+    <text class="key" x="178.5" y="37">WHAT THE VISITOR ASKS</text>
+    <text class="key" x="535" y="37">WHAT THE RECORDS SHOW</text>
+    <text class="key" x="916.5" y="37">WHAT THE AGENT DOES</text>
   </g>
-  <g transform="translate(24 250)">
-    <rect width="222" height="112" rx="12" stroke-width="2" fill="#ffffff" stroke="#c2d7ce"/>
-    <circle cx="30" cy="34" r="16" fill="#186654"/>
-    <text x="30" y="41" text-anchor="middle" font-weight="700" class="white">2</text>
-    <text x="56" y="41" font-weight="700" class="">Compare types</text>
-    <text x="17" y="84" class="note">Painting ≠ Ceramic</text>
+  <g transform="translate(0 57)">
+    <rect x="22" width="313" height="88" rx="12" fill="#ffffff" stroke="#cfddd6" stroke-width="1.8"/>
+    <text x="178.5" y="52" text-anchor="middle" font-weight="600">Are they the same type?</text>
+    <path d="M346 44h31" class="link"/>
+    <rect x="388" width="294" height="88" rx="12" fill="#ffffff" stroke="#cfddd6" stroke-width="1.8"/>
+    <text x="535" y="52" text-anchor="middle">Painting and ceramic</text>
+    <path d="M693 44h31" class="link"/>
+    <rect x="735" width="363" height="88" rx="12" fill="#e2f2e9" stroke="#a8cdbd" stroke-width="1.8"/>
+    <circle cx="765" cy="27" r="13" fill="#0a5946"/>
+    <path d="M759 27l4 4 8-9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="789" y="35" font-weight="700" style="fill:#0a5946;font-size:23px">Keep the answer</text>
+    <text x="752" y="68" class="note">Different types. No more checks.</text>
   </g>
-  <g transform="translate(294 91)">
-    <rect width="246" height="112" rx="12" stroke-width="2" fill="#fff6ed" stroke="#d9b394"/>
-    <circle cx="30" cy="34" r="16" fill="#a34a2f"/>
-    <text x="30" y="41" text-anchor="middle" font-weight="700" class="white">3</text>
-    <text x="56" y="41" font-weight="700" class="">Extend goal</text>
-    <text x="17" y="84" class="note">Check four hops</text>
+  <g transform="translate(0 160)">
+    <rect x="22" width="313" height="88" rx="12" fill="#ffffff" stroke="#cfddd6" stroke-width="1.8"/>
+    <text x="178.5" y="52" text-anchor="middle" font-weight="600">How are they connected?</text>
+    <path d="M346 44h31" class="link"/>
+    <rect x="388" width="294" height="88" rx="12" fill="#ffffff" stroke="#cfddd6" stroke-width="1.8"/>
+    <text x="535" y="52" text-anchor="middle">No shared exhibition</text>
+    <path d="M693 44h31" class="link branch"/>
+    <rect x="735" width="363" height="88" rx="12" fill="#fff5eb" stroke="#ddb59c" stroke-width="1.8"/>
+    <circle cx="765" cy="27" r="13" fill="#934221"/>
+    <path d="M759 27h12m-6-6v12" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="789" y="35" font-weight="700" style="fill:#934221;font-size:23px">Add one search</text>
+    <text x="752" y="68" class="note">Find a work exhibited with each.</text>
   </g>
-  <g transform="translate(588 91)">
-    <rect width="246" height="112" rx="12" stroke-width="2" fill="#fff6ed" stroke="#d9b394"/>
-    <circle cx="30" cy="34" r="16" fill="#a34a2f"/>
-    <text x="30" y="41" text-anchor="middle" font-weight="700" class="white">4</text>
-    <text x="56" y="41" font-weight="700" class="">Verify path</text>
-    <text x="17" y="84" class="note">Two methods agree</text>
-  </g>
-  <g transform="translate(882 91)">
-    <rect width="214" height="112" rx="12" stroke-width="2" fill="#0a493e" stroke="#0a493e"/>
-    <circle cx="30" cy="34" r="16" fill="#d6f5e5"/>
-    <text x="30" y="41" text-anchor="middle" font-weight="700" class="">5</text>
-    <text x="56" y="41" font-weight="700" class="white">Resume goal</text>
-    <text x="17" y="84" class="note white">Return four hops</text>
-  </g>
-  <path class="link branch" d="M255 147h30"/>
-  <path class="link branch" d="M549 147h30"/>
-  <path class="link" d="M843 147h30"/>
-  <path d="M417 212v12h294v-12" stroke="#bb7853" stroke-width="2" stroke-linejoin="round" fill="none"/>
-  <text x="564" y="254" text-anchor="middle" class="note ochre">Only the path needs the new check</text>
-  <path d="M255 306h37" class="link"/>
-  <g transform="translate(310 289)">
-    <circle cx="17" cy="17" r="15" fill="#d9ebdf"/>
-    <path d="m10 17 5 5 10-11" fill="none" stroke="#186654" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="44" y="24" font-weight="600">Keep the comparison</text>
-    <text x="277" y="24" class="note">No second type lookup when the path resumes.</text>
+  <path class="link branch" d="M916 255v18"/>
+  <rect x="22" y="280" rx="14" width="1076" height="198" fill="#fff" stroke="#d0dfd7" stroke-width="1.8"/>
+  <text x="560" y="314" text-anchor="middle" style="font-size:23px;font-weight:700;fill:#0a493e">The same table appeared in both exhibitions</text>
+  <g>
+    <path d="M171 364h142" stroke="#679688" stroke-width="3"/>
+    <path d="M383 364h142" stroke="#679688" stroke-width="3"/>
+    <path d="M595 364h142" stroke="#679688" stroke-width="3"/>
+    <path d="M807 364h142" stroke="#679688" stroke-width="3"/>
+    <g transform="translate(136 364)" text-anchor="middle">
+      <circle r="35" fill="#eff7f3" stroke="#abcdbf" stroke-width="2"/>
+      <g fill="none" stroke="#0c5d4c" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"><rect x="-23" y="-19" width="46" height="38" rx="3"/><circle cx="10" cy="-8" r="3.5"/><path d="m-22 11 13-15L1 7l7-6 14 13"/></g>
+      <text y="68" font-weight="700" style="font-size:22px;fill:#152f2b">Painting</text>
+      <text y="96" class="note">1915.110</text>
+    </g>
+    <g transform="translate(348 364)" text-anchor="middle">
+      <circle r="35" fill="#fdf2e8" stroke="#dca888" stroke-width="2"/>
+      <g fill="none" stroke="#994325" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"><path d="M-23-8 0-20 23-8ZM-20 16h40M-24 21h48M-16-3v14m11-14v14M5-3v14M16-3v14"/></g>
+      <text y="68" font-weight="700" style="font-size:22px;fill:#873d20">Exhibition A</text>
+      <text y="96" class="note">383281</text>
+    </g>
+    <g transform="translate(560 364)" text-anchor="middle">
+      <circle r="35" fill="#0c5145" stroke="#0c5145" stroke-width="2"/>
+      <g fill="none" stroke="#fff" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"><path d="M-26-14h52v7h-52zM-22-7v24h6l3-20h26l3 20h6V-7M-22 2h7M15 2h7"/></g>
+      <text y="68" font-weight="700" style="font-size:22px;fill:#0b5b4c">Low table</text>
+      <text y="96" class="note">1964.228</text>
+    </g>
+    <g transform="translate(772 364)" text-anchor="middle">
+      <circle r="35" fill="#fdf2e8" stroke="#dca888" stroke-width="2"/>
+      <g fill="none" stroke="#994325" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"><path d="M-23-8 0-20 23-8ZM-20 16h40M-24 21h48M-16-3v14m11-14v14M5-3v14M16-3v14"/></g>
+      <text y="68" font-weight="700" style="font-size:22px;fill:#873d20">Exhibition B</text>
+      <text y="96" class="note">310300</text>
+    </g>
+    <g transform="translate(984 364)" text-anchor="middle">
+      <circle r="35" fill="#eff7f3" stroke="#abcdbf" stroke-width="2"/>
+      <g fill="none" stroke="#0c5d4c" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"><ellipse cx="0" cy="-6" rx="25" ry="9"/><path d="M-25-6Q-22 8-10 12v4h20v-4Q22 8 25-6M-10 12h20"/><ellipse cx="0" cy="-6" rx="13" ry="4"/></g>
+      <text y="68" font-weight="700" style="font-size:22px;fill:#152f2b">Dish</text>
+      <text y="96" class="note">1989.306</text>
+    </g>
   </g>
 </svg>

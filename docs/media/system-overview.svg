@@ -26,31 +26,31 @@
     <g transform="translate(20 21) scale(.92)" stroke="#16705c" stroke-width="2.55" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h21a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H15l-9 6v-6a4 4 0 0 1-4-4V6a4 4 0 0 1 4-4Z M9 10h15M9 16h10"/></g>
     <text class="lead" x="63" y="45">Question</text>
     <line x1="21" y1="66" x2="279" y2="66" stroke="#d5e2db" stroke-width="1.6"/>
-    <text class="note" x="21" y="103">Resolve references</text>
-    <text class="note" x="21" y="135">Keep order and focus</text>
+    <text class="note" x="21" y="103">Identify the objects</text>
+    <text class="note" x="21" y="135">Resolve follow-ups</text>
   </g>
   <g transform="translate(380 24)">
     <rect width="360" height="164" rx="14" fill="#0a493e" stroke="#0a493e" stroke-width="2"/>
     <g transform="translate(20 21) scale(.92)" stroke="#b6efda" stroke-width="2.55" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="1" width="10" height="8" rx="2"/><rect x="1" y="23" width="10" height="8" rx="2"/><rect x="21" y="23" width="10" height="8" rx="2"/><path d="M16 9v7M6 23v-7h20v7"/></g>
-    <text class="lead white" x="63" y="45">Agent runtime</text>
+    <text class="lead white" x="63" y="45" style="font-size:24px">Agent execution engine</text>
     <line x1="21" y1="66" x2="339" y2="66" stroke="#518779" stroke-width="1.6"/>
-    <text class="note white" x="21" y="103">Validate typed goals</text>
-    <text class="note white" x="21" y="135">Update the task graph</text>
+    <text class="note white" x="21" y="103">Check the proposed plan</text>
+    <text class="note white" x="21" y="135">Adjust tasks as results arrive</text>
   </g>
   <g transform="translate(796 24)">
     <rect width="300" height="164" rx="14" fill="#ffffff" stroke="#c8d9d1" stroke-width="2"/>
     <g transform="translate(20 21) scale(.92)" stroke="#16705c" stroke-width="2.55" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M25 16v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16 M10 10h5m-5 6h3m-3 6h8M18 9l4 4 9-10"/></g>
     <text class="lead" x="63" y="45">Response</text>
     <line x1="21" y1="66" x2="279" y2="66" stroke="#d5e2db" stroke-width="1.6"/>
-    <text class="note" x="21" y="103">Check claims and scope</text>
-    <text class="note" x="21" y="135">Cite, clarify or abstain</text>
+    <text class="note" x="21" y="103">Verify each claim</text>
+    <text class="note" x="21" y="135">Cite sources or flag gaps</text>
   </g>
   <g transform="translate(24 268)">
     <rect width="300" height="164" rx="14" fill="#ffffff" stroke="#c8d9d1" stroke-width="2"/>
     <g transform="translate(20 21) scale(.92)" stroke="#16705c" stroke-width="2.55" fill="none" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="6" rx="13" ry="5"/><path d="M3 6v20c0 6.5 26 6.5 26 0V6M3 16c0 6.5 26 6.5 26 0"/></g>
     <text class="lead" x="63" y="45">Catalogue</text>
     <line x1="21" y1="66" x2="279" y2="66" stroke="#d5e2db" stroke-width="1.6"/>
-    <text class="note" x="21" y="103">Extract and link records</text>
+    <text class="note" x="21" y="103">Link records to sources</text>
     <text class="note" x="21" y="135">Index by object ID</text>
   </g>
   <g transform="translate(380 268)">
@@ -67,7 +67,7 @@
     <text class="lead" x="63" y="45">Photo search</text>
     <line x1="21" y1="66" x2="279" y2="66" stroke="#e8d3c4" stroke-width="1.6"/>
     <text class="note" x="21" y="103">Match images locally</text>
-    <text class="note" x="21" y="135">Check local geometry</text>
+    <text class="note" x="21" y="135">Check if details line up</text>
   </g>
   <g class="link">
     <path d="M334 106h36"/>

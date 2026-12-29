@@ -1,0 +1,84 @@
+group,tag,pattern,scope
+材料,瓷器,\bporcelain\b,明确为 porcelain，瓷质炻器 porcelaneous stoneware 仍按炻器检索。
+材料,炻器,\bstoneware\b,包括瓷质炻器，不把 stone 解释为炻器。
+材料,陶器,\b(?:earthenware|pottery|terracotta)\b,著录明确陶质或赤陶。
+材料,玉,\b(?:jade|nephrite|jadeite)\b,通类标签；翡翠和软玉可并列命中细类。
+材料,软玉,\bnephrite\b,原词含 nephrite 或其经过审定的等价词。
+材料,翡翠,\bjadeite\b,仅限明确指定 jadeite。
+材料,青铜,(?<!brass or )\bbronze\b,材质或部件明确为青铜；黄铜或青铜的存疑项除外。
+材料,黄铜,\bbrass\b(?!\?| or bronze),排除 brass? 和 brass or bronze。
+材料,铜,(?:^copper$|\bon copper\b|\b(?:gilt|gilded|and) copper\b(?![- ]red)|\bcopper(?:-silver alloy|-bound| band| ferrules)),只记明确的铜材或部件；铜红釉另列。
+材料,银,\bsilver\b(?!ed),包括银质部件、银镶嵌或银装饰。
+材料,木材,\b(?:wood(?![- ]blocks?\b)|(?:box|sandal|rose|iron|red)wood|huanghuali|huali)\b,明确木材、木胎或木质部件；排除仅印刷使用的木版。
+材料,竹材,\bbamboo\b,含竹材或竹编部件。
+材料,象牙,\bivory\b(?!-white),象牙材质或部件；ivory-white 表示颜色。
+材料,石灰岩,\blimestone\b,明确 limestone。
+材料,砂岩,\bsandstone\b,明确 sandstone。
+材料,大理石,\bmarble\b,明确 marble。
+材料,皂石,\b(?:soapstone|steatite)\b,皂石材料。
+材料,玛瑙,\bagate\b,明确原词 agate。
+材料,绿松石,\bturquoise\b(?![- ]glaze),绿松石材料或镶料；排除绿松石色釉。
+材料,玻璃,\bglass\b,玻璃材质、饰件或玻璃画。
+材料,漆,\blacquer(?:ed)?\b,漆料、漆面或漆器工艺。
+材料,珐琅,\benamel(?:ed|s)?\b,包括珐琅及著录为 enamel 的彩料。
+材料,纸本,\b(?:paper(?!-cut)|washi)\b,纸材或纸本载体；排除指装饰模板的 paper-cut。
+材料,宣纸,\bxuan paper\b,明确记为宣纸，不将 rice paper 自动当作宣纸。
+材料,绢本,\bon silk\b,按绢上绘印记录；丝线、丝鞋不因材质自动计为绢本。
+材料,丝材,\bsilk\b,含丝织载体、衬里或丝线等使用情形。
+工艺,墨绘,"\bink(?: on| and (?:light |slight )?colou?rs? on|, colou?rs?,? and (?:gold|acrylic) on| with white pigment on| or ink and .+? on)\b",原词含墨绘制媒材；与印刷、拓印重合时以版印工艺另记。
+工艺,设色,\b(?:colou?rs? on|colou?r and gold on|painted with ink and colou?rs?)\b,绘画或印刷材料中明确有色彩，不含“有墨或淡设色”备选描述。
+工艺,淡设色,\b(?:light|slight) colou?rs? on\b,原词明确 light 或 slight color；不含或然描述。
+工艺,木版印刷,\b(?:wood[- ]?block(?:s|[- ]printed)?|woodcut)\b,记录木版、木刻版印刷。
+工艺,多色木版,\b(?:multicolou?r|polychrome|colou?r) woodblock\b,原词明确多色木版。
+工艺,拓印,\brubbing\b,明确记录拓印。
+工艺,蚀刻,\betchings?\b,版画蚀刻。
+工艺,雕刻,\b(?:carved|carving)\b,直接记载 carved 或 carving。
+工艺,刻划,\bincised\b,刻划线纹或刻划装饰。
+工艺,镌刻,\bengraved\b,原词 engraved。
+工艺,锤揲,\brepouss[ée]\b,原词 repoussé，金属背面敲打成凸纹。
+工艺,铸造,\bcast\b,原词指铸造，例如铸铜、铸铁。
+工艺,模制,\bmolded\b,明确模制；手工塑形 modeled 不作同义。
+工艺,镶嵌,\b(?:inlaid|inlays?|set with|inset with)\b,明确镶嵌或镶饰。
+工艺,螺钿,\b(?:mother-of-pearl inlay|inlaid in mother-of-pearl)\b,需同时明确贝母与镶嵌，不从原材料推定工艺。
+工艺,施金,\b(?:gilt|gilded|gilding|gold leaf)\b,包括鎏镀金、贴金等施金记录；标签不区分具体方法。
+工艺,金箔,\bgold leaf\b,明确出现 gold leaf。
+工艺,掐丝珐琅,\bcloisonn[ée]\b,掐丝珐琅。
+工艺,上釉,\b(?:glaze[ds]?|under[- ]?glaze|over[- ]?glaze)\b,含施釉或釉上、釉下记载；不匹配 unglazed。
+工艺,釉上彩,\b(?:overglaze|(?:enamels?) over transparent glaze)\b,明确记载釉上彩饰或珐琅加在透明釉上。
+工艺,釉下装饰,\bunderglaze\b,可包括釉下彩、釉下化妆土等；不据此推断特定色料。
+工艺,釉下蓝彩,\b(?:underglaze (?:cobalt[- ]?)?blue|blue underglaze)\b,釉下蓝色装饰；不由蓝釉推断。
+工艺,铜红釉,\b(?:copper[- ]red|red copper) glaze\b,铜红色釉；釉下铜红彩、红斑或铜制器另记。
+工艺,青釉,\bceladon(?:\)|[- ])\s*glaze[ds]?\b,只记 celadon 明确修饰釉色，不以窑名推断。
+工艺,化妆土,\bslip\b,包括施化妆土、化妆土彩绘或其他明确带 slip 的工艺。
+工艺,粉彩,\bfamille[- ]rose\b,术语 famille rose。
+工艺,三彩,\bsancai\b,原词明确为 sancai；不以三个颜色直接推断。
+工艺,素三彩,\bsusancai\b,原词明确为 susancai，独立于 sancai。
+工艺,五彩,\bwucai\b,原词明确为 wucai。
+工艺,斗彩,\b(?:doucai|docai)\b,原词明确为 doucai，或写作带 joined colors 释文的 docai。
+著录术语,青白,\bqingbai\b,明确为青白类术语；需看原文区分釉色、器类或类型。
+装帧形制,立轴,\bhanging scrolls?\b,包括曾为或裱成立轴等情况，以完整著录确定装裱方向。
+装帧形制,手卷,\bhandscrolls?\b,含手卷及由手卷改装的记录，不预判现装形式。
+装帧形制,册页,\balbum (?:of .+? leaves|leaf|leaves|with .+? leaves)\b|\balbum;|\bmounted in album form\b,含册页及按册页装裱者；不把单独的册封面视为册页。
+装帧形制,扇面,\b(?:fan painting[s]?|folding fan)\b,扇画、扇面或折扇。
+材料,铁,(?:^iron$|^iron inlaid\b|\bcast[- ]iron\b),铁质、铸铁主体或部件；不以铁釉、铁斑推断铁质。
+材料,琥珀,\bamber\b(?![- ]brown glaze),琥珀材质；排除 amber-brown 描述釉色。
+材料,水晶,\b(?:rock )?crystal\b,独立材质词 crystal、rock crystal。
+材料,石英,\bquartz\b,明确石英或蔷薇石英。
+材料,珍珠,(?<!of )(?<!of-)\b(?:seed )?pearls?\b,珍珠材料；mother of pearl 贝母以及 pearl inlay 不按独立珍珠计。
+材料,骨,\bbone\b,明确骨质材料。
+材料,石材,\b(?:stone|limestone|sandstone|marble|soapstone|steatite|serpentinite)\b,石材或石质部件，包括具名石材；不以 stoneware 推断。
+材料,方解石,\bcalcite\b,明确方解石。
+材料,棉,\bcotton\b,明确棉质载体。
+材料,玳瑁,^tortoiseshell$,明确玳瑁材；排除仿玳瑁和玳瑁纹、玳瑁釉。
+材料,皮革,\bleather\b,存在皮革载体。
+工艺,墨锭,\b(?:ink cakes?|molded ink)\b,墨锭或模制成型的墨。
+工艺,錾饰,\bchased\b,明确 chased 金属錾饰，不由手工雕刻推断。
+工艺,湿壁画,\bfresco\b,直接记载 fresco。
+工艺,无釉,\bunglazed\b,含明确不施釉或局部无釉的记载，以全句确定范围。
+工艺,手工着色,\b(?:hand colou?red|colou?red by hand|colou?rs? partly applied by brush)\b,明确印后手工添加颜色或局部使用画笔。
+工艺,釉下钴蓝,\bunderglaze cobalt[- ]blue\b,明确用钴作釉下蓝色，不把单纯蓝釉或无色料说明的蓝彩归入。
+装帧形制,册封面,\balbum cover\b,著录为一册的封面，可与册页分开检索。
+材料,金属,\bmetal\b,原词明确泛指金属构件、金属线或金属材质。
+材料,缟玛瑙,\bonyx\b,明确为 onyx，不从其他石料或近似拼写推断。
+材料,蛤壳,\bclamshell\b,明确用蛤壳作载体。
+材料,石膏,\bplaster of paris\b,原词指熟石膏或其制品。

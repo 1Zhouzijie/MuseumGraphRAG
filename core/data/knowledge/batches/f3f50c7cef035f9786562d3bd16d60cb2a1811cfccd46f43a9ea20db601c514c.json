@@ -1,0 +1,165 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "887a76d6921c3ee8b39b12147a33271e71a587d11a2c03ff89c5c77bb4ed7384",
+    "1e092ebccbc5a1f32054a78f23fc330e6125667d1bc8d45dfa160df337b0f414",
+    "41cb8b206852eaca6c36905c4557ff8bdc49d596d7637ee10a30a9a1d6a381a1",
+    "a34012e16684cb15b1ba3483d279a90502f85f9183fc7978e31a418e56a5da47",
+    "0c6a61b0e02b696c13043bd2f0375e28c6a6f0fb8b9db47c801229989d6c8721",
+    "30ab1d0b950890d1c13a55d3460ae5b50393c4b5c8c059d74e8efb06c7492822",
+    "1e25541ce5ff553d9ecfb661d13321861e2bfde8084d9f7a4581f57cd1968c46",
+    "95e03949d369ec54bcca9e59c1619eb22986aa9e4d6dbba55a07fa1ab77676ab",
+    "21ffe093ee8bbd3559e86782d3ffbdad1c210901a49e4ee8d13cb9115fc5b51f"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Tao Cheng",
+        ""
+      ],
+      [
+        "P",
+        "Tao Qian",
+        ""
+      ],
+      [
+        "P",
+        "Tao Yuanming",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ],
+      [
+        "C",
+        "recluse"
+      ],
+      [
+        "C",
+        "scholar-officials"
+      ],
+      [
+        "C",
+        "scholar-official"
+      ]
+    ],
+    "1": [
+      [
+        "S",
+        "Ox-herding pictures"
+      ],
+      [
+        "S",
+        "Yijing"
+      ],
+      [
+        "S",
+        "Book of Changes"
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Shangdi",
+        ""
+      ],
+      [
+        "P",
+        "Shang",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Shangdi",
+        ""
+      ],
+      [
+        "P",
+        "Shang",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Buddha Amitābha",
+        ""
+      ],
+      [
+        "P",
+        "Amitābha",
+        ""
+      ],
+      [
+        "P",
+        "Avalokiteśvara",
+        ""
+      ],
+      [
+        "P",
+        "Mahāsthāmaprāpta",
+        ""
+      ],
+      [
+        "L",
+        "Joseon",
+        ""
+      ],
+      [
+        "L",
+        "Ming",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist"
+      ]
+    ],
+    "5": [
+      [
+        "C",
+        "Buddhist"
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Shang",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Zhong Kui",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Qing",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1588,
+      "output": 233,
+      "cost_upper_cny": 0.00504
+    }
+  ]
+}

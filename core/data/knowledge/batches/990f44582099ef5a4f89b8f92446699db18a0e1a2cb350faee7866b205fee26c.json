@@ -1,0 +1,134 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "6afcb5002fd3ceb4fb95ced6b969b0e04dfc026d69bdcd793ff4d9b2d7973ac5",
+    "dad034e7c03ba02df440e29b6017511cd8cda7e56861a04aa3364191a79c3a47",
+    "4c628aa2b8fbf91f3d2fdafbd1c1c3e94504dc869c0564a0e8e06112425b7f6e",
+    "322a6bc173ebb517db2966e31c8a5f574a521b54923e867b3aea614bad3f4fe9",
+    "f4f63373617e684c04e960f52853b56e83f52d0cfdce6b5345def4295fd1ba89",
+    "b0f93e2192cfd56ce22934cb93b15baaeecc46f4df2d9345109cbfa78cdc7c7f",
+    "3cd0b11f5950c57d4844a35991362df371b162b4fa82de182eea6a3ee93147da",
+    "43b3a5f409e82666125f50e3cfc039e6e37943e4244d4f6d857d62823ac76c89",
+    "92aad1d20cbcf7011ac0ad1c153e078b26f03b0b4e6b17cc0e5df3baf832e0d8",
+    "8b0aaed8cfb2c272bc8de3efe7343b05f66b469ca66aef2b9d3e51e4fa6dcc1d",
+    "5ad4ac9a32cc2e56120b9b0a3cbe2c8ac70b5bb1d854651bc0559201d0bdb8b8",
+    "b5994d3c9ecae65901833c288e30fe05751275bf94c2266e744ab57060e72d33",
+    "74c8e79d1a86f7b37c8c85f9e8604515f68961c4407add5e42c61d81351c82fa",
+    "4f472beb729af899873fe02d46ad5023cc708d43d1ba252e05269e9e5c257cbd",
+    "e722a10d9f774cd7f9cdb70a5a8b8887e652c6e9da4fb8d08e9c8d30025b814e",
+    "f6ed673ee66230c380756084b6f0b6719e2eb00a6a5e85623c52977413fa754c"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [
+      [
+        "L",
+        "Changsha",
+        "长沙"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Wucius Wong",
+        "王无邪"
+      ],
+      [
+        "S",
+        "Valley of the Heart No. 9",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Li Huayi",
+        "李华弌"
+      ],
+      [
+        "L",
+        "Northern Song",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [
+      [
+        "P",
+        "John D. Rockefeller",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "8": [],
+    "9": [
+      [
+        "P",
+        "Gong Weiliu",
+        "龚维骝"
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "Yu Peng",
+        "于彭"
+      ]
+    ],
+    "11": [],
+    "12": [
+      [
+        "L",
+        "Persian",
+        ""
+      ]
+    ],
+    "13": [
+      [
+        "P",
+        "Irene Chou",
+        "周绿云"
+      ],
+      [
+        "L",
+        "Hong Kong",
+        "香港"
+      ]
+    ],
+    "14": [
+      [
+        "P",
+        "Chou",
+        ""
+      ]
+    ],
+    "15": [
+      [
+        "P",
+        "Cherney",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        "北京"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 803,
+      "output": 195,
+      "cost_upper_cny": 0.003166
+    }
+  ]
+}

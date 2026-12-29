@@ -1,0 +1,113 @@
+{
+ "files": [
+  {
+   "label": "WorkRef",
+   "path": "graph/WorkRef.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "artid",
+    "accession"
+   ]
+  },
+  {
+   "label": "ViewAsset",
+   "path": "graph/ViewAsset.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "uid",
+    "sha256",
+    "resolution"
+   ]
+  },
+  {
+   "label": "VisualRegion",
+   "path": "graph/VisualRegion.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "uid",
+    "rect",
+    "extent",
+    "mask_hash",
+    "fraction",
+    "stability",
+    "quality"
+   ]
+  },
+  {
+   "label": "RegionTag",
+   "path": "graph/RegionTag.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "uid",
+    "title"
+   ]
+  },
+  {
+   "label": "VisualCue",
+   "path": "graph/VisualCue.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "uid",
+    "kind",
+    "title"
+   ]
+  },
+  {
+   "label": "HAS_VIEW",
+   "path": "graph/HAS_VIEW.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "SRC_ID",
+    "DST_ID",
+    "license"
+   ],
+   "SRC_ID": "WorkRef",
+   "DST_ID": "ViewAsset"
+  },
+  {
+   "label": "HAS_REGION",
+   "path": "graph/HAS_REGION.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "SRC_ID",
+    "DST_ID",
+    "origin"
+   ],
+   "SRC_ID": "ViewAsset",
+   "DST_ID": "VisualRegion"
+  },
+  {
+   "label": "DETECTS",
+   "path": "graph/DETECTS.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "SRC_ID",
+    "DST_ID",
+    "score"
+   ],
+   "SRC_ID": "VisualRegion",
+   "DST_ID": "RegionTag"
+  },
+  {
+   "label": "AGREES_WITH",
+   "path": "graph/AGREES_WITH.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "SRC_ID",
+    "DST_ID",
+    "origin"
+   ],
+   "SRC_ID": "VisualRegion",
+   "DST_ID": "VisualCue"
+  }
+ ]
+}

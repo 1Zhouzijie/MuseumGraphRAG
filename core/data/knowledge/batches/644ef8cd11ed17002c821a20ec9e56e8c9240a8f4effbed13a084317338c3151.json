@@ -1,0 +1,210 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "9a00f47609361c4b6e0d0f7608ee29218834e6b399f877754e7006cdc66afad4",
+    "e62cd6e5ca2f104abf6c7883274b6858d685f6d8fe389f28e87b7d3ce26f994c",
+    "7b66e5ffcd3b1d707ba64b9d56aab7b2edb157fa15fcac300ea8301ada1bb755",
+    "08efe98526e96bdde92a667250c02318095002c709ced074793cff3039775c27",
+    "76604654dfa02f77c905f45370820e7bc091aedf36ccb8ec54150466d8c3d0f7",
+    "590795a0d5dd895e5393245d1bbcefb93a733a9791ba28db100e9b44e771edf1",
+    "1e343b7ce935d31dcbe9c8ed3de560c4e916a95adc7fdf8e23e73aad78a78a28",
+    "8d3b52a8310ec318d7c9aeb75ec64386ce3774875290bf3eb25e7a942e6c1c20",
+    "900dc4feb4b4ccb0471d1e6549f2fa475c995763f859a84c0601b60f6d3e88f0",
+    "83923c3664bd0e187574d07257e58da9039128ea4be5d4dce79890483eb578cc",
+    "a69f8da3559495cabf380ef9e94bfcaa45b408cc1d49a99284d4bda081bdc58b"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Xie Shichen",
+        "谢时臣"
+      ],
+      [
+        "P",
+        "Lü Wenying",
+        "吕文英"
+      ],
+      [
+        "L",
+        "Yangzi delta",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Luo Ping",
+        "罗聘"
+      ],
+      [
+        "P",
+        "Ma Yueguan",
+        "马曰琯"
+      ],
+      [
+        "P",
+        "Ma Yuelu",
+        "马曰璐"
+      ],
+      [
+        "P",
+        "Jin Nong",
+        "金农"
+      ],
+      [
+        "L",
+        "Anhui province",
+        ""
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ],
+      [
+        "C",
+        "literati"
+      ],
+      [
+        "S",
+        "Scholar Watching a Waterfall",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Zhou Wenju",
+        "周文矩"
+      ],
+      [
+        "P",
+        "Li Yu",
+        "李煜"
+      ],
+      [
+        "L",
+        "Zhenjiang",
+        ""
+      ],
+      [
+        "L",
+        "Jiangsu province",
+        ""
+      ],
+      [
+        "L",
+        "Nanjing",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Li Shan",
+        "李鳝"
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ],
+      [
+        "C",
+        "literati"
+      ],
+      [
+        "S",
+        "Five Pine Trees",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Zhongli Quan",
+        "钟离权"
+      ],
+      [
+        "P",
+        "Zhao Qi",
+        "赵麒"
+      ],
+      [
+        "C",
+        "Daoist"
+      ],
+      [
+        "S",
+        "Eight Immortals",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "C",
+        "Buddhism"
+      ]
+    ],
+    "6": [],
+    "7": [
+      [
+        "P",
+        "Buddha",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Zhang Feng",
+        "张风"
+      ],
+      [
+        "L",
+        "Nanjing",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist"
+      ]
+    ],
+    "9": [
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "C",
+        "Chan"
+      ]
+    ],
+    "10": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1610,
+      "output": 331,
+      "cost_upper_cny": 0.005868
+    }
+  ]
+}

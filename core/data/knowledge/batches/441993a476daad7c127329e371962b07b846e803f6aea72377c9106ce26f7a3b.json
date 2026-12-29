@@ -1,0 +1,130 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "3fc6ee3289f8ead38721a55dd9549e8898b1c74e53a6836f77ad7db82a965ae8",
+    "50987842b65e81b59e0ca8631be6207024236a41a7aa04d3d07132f4a53aa070",
+    "39b411094fb7e947b0d4efca444ba1a4a3779a44287b3edaf7a8bacc415110e9",
+    "88a6c7df6e3d0e5f885e53c3ef792c2ddb87689814a6303302b0ca20de95342b",
+    "f13ad9ef3816ab371e30cacf2925cd431011c39484ee22c4433236a67d2432f2",
+    "ee8e6a8a665f2a5b8bd544c162fa4cff5a156773e44aa02c07d1d7434f0ef24e",
+    "57a62df33bc691f21612ec6edbe29a04126efc803eb91d198682c64315288e8c",
+    "2192edfbc4308f35e008ca7fb225afedefc14bf024472bd4aef49df9df69776e",
+    "24bd0bd0759cb5c77622d06fe697d2bcb0b504971bbe3e3df355bd91dd4e44f6"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Amitābha",
+        ""
+      ],
+      [
+        "P",
+        "Avalokiteśvara",
+        ""
+      ],
+      [
+        "P",
+        "Mahāsthāmaprāpta",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ],
+      [
+        "C",
+        "Pure Land sect",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "L",
+        "Lanting",
+        ""
+      ],
+      [
+        "S",
+        "Gathering at Lanting",
+        ""
+      ],
+      [
+        "P",
+        "Wang Xizhi",
+        ""
+      ]
+    ],
+    "2": [],
+    "3": [
+      [
+        "P",
+        "Manjusri",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ],
+      [
+        "L",
+        "southeast China",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "L",
+        "Xian",
+        ""
+      ],
+      [
+        "L",
+        "northwest China",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Mt. Tiantai",
+        ""
+      ],
+      [
+        "L",
+        "天台山",
+        ""
+      ],
+      [
+        "P",
+        "Qian Du",
+        ""
+      ],
+      [
+        "P",
+        "Chen Wenshu",
+        ""
+      ],
+      [
+        "L",
+        "Tiantai",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1515,
+      "output": 191,
+      "cost_upper_cny": 0.004558
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "4e2fc3a392b623915fbba5324ec0c22c4a976959510428043c74ae217ca57601",
+    "f9ed017304b04b248bdde4f25768f77e3460a6479bc1b5b718859b2b7163dd13",
+    "4ef44c288fed94b96a39db63fb7b8f12d4672512039ecbd0d16f3200bdce00e1",
+    "3bf21f34e4533860ec8e2a59304d61f32e7616a497e61336340e7e8a9315e280",
+    "596f545481c3bb41f4f52cf2dea6a215d30e82ad343873c570ecc707dd8212dc",
+    "fa9e1df9b4f6c18188e26e25d5425fb8dccce6618cd8500a586b5ae304f4ea9c",
+    "af490dcfb17cb87bd340a46ded59f5d418ae49c78b316c92540aa1e0fa52c1c2",
+    "977121541b7b62821c85cc1f62ec82312ca0fb877207585745d213f9490789f4",
+    "1a289a97e20dc9019b88b6d477739c1cecf4ede6b6d1a05137adf7cdd81e0e7c",
+    "faf748dba65156c78a8f8e2b8f059ae2b39cbbae1679a98fd72950f33873aa50",
+    "d0739d5af685cb3b889e7cc4b056b27e0358e9b2e8386731ec25d91addf355cb",
+    "d01955b3697993bffa9aa300bbcd9f4c37502e07bf99ae89f135df089fae3320",
+    "4c2db220fc450623230de93192f64b2e5fabb5a4a8fe0c42acc9ffd16cb014ff",
+    "19b7cb36a6b615b337c1faebae0de3990505b16781fc783803e0ca1071ac39cd",
+    "06ff7e3b35847e76af6577c32fd99dc075942c619950f5b9a4ad0585035d3b66",
+    "7b3f26e5d364f6b4b5f0a6e90e9136d14a41f15895d9f5c2e96573216ae43ec1"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Marshal Tianpeng",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Zhao Gongming",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Field Marshal Gao",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Hehe Grand Guardian",
+        "和合太保"
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Field Marshal",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "C",
+        "Daoist",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Zhong Kui",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Jade Emperor",
+        "玉帝"
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "True Lords",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "God of Longevity",
+        "壽星"
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "King of Hell",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "P",
+        "Emperor",
+        ""
+      ]
+    ],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 747,
+      "output": 159,
+      "cost_upper_cny": 0.002766
+    }
+  ]
+}

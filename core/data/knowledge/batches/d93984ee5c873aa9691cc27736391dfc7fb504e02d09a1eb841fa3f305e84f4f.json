@@ -1,0 +1,121 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "6f8e57007cff51a98d29840f16a89db6543042a34f3ed478a59fc5212185b295",
+    "d564b68c645e190a6a2c4f3d977692a59e180ef6f3a15a461251adc0e55e8877",
+    "b2f56e5ab4a6681a02be66822518488b935b65f1798e7651f4dd9011d1338f13",
+    "6c2414f6fbbeb9bb19bd102ea63563de9bc75370c40714106fb85d3e1f16ebc2",
+    "bfc3fa4c27645dce921d2962fc270597f771e55ebe934e9e0d811fe8f51cebf4",
+    "0bf45984ed113b057bd1f334294324844aa5f1cfc370064750f5230d8f3842e8",
+    "1be0fbea64717f44de12d68f5bee7158ab9a1a4fcdfbe9c93c02a4d9f211212b",
+    "7686bc682d94c64496cfd3ddbf0e8d566ac179a0d8b866424e1496c9f85bcbbb",
+    "22c1302c7398ce8a0b786914cfc55eab6dd87c4491ec5621040ca21c97692bcc"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Chen Hongshou",
+        "陈洪绶"
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Chen Hongshou",
+        "陈洪绶"
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Tao Yuanming",
+        "陶渊明"
+      ],
+      [
+        "L",
+        "Mount Lu",
+        "庐山"
+      ],
+      [
+        "P",
+        "Chen Hongshou",
+        "陈洪绶"
+      ],
+      [
+        "L",
+        "Zhejiang province",
+        "浙江"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Chen Hongshou",
+        "陈洪绶"
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Chen Hongshou",
+        "陈洪绶"
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Tao Yuanming",
+        "陶渊明"
+      ],
+      [
+        "L",
+        "Mount Lu",
+        "庐山"
+      ],
+      [
+        "P",
+        "Chen Hongshou",
+        "陈洪绶"
+      ],
+      [
+        "L",
+        "Zhejiang province",
+        "浙江"
+      ]
+    ],
+    "6": [
+      [
+        "L",
+        "Jingdezhen",
+        "景德镇"
+      ],
+      [
+        "L",
+        "Jiangxi province",
+        "江西"
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Qianlong emperor",
+        "乾隆帝"
+      ],
+      [
+        "C",
+        "literati"
+      ]
+    ],
+    "8": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1548,
+      "output": 205,
+      "cost_upper_cny": 0.004736
+    }
+  ]
+}

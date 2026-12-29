@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Explore MuseumGraphRAG through twelve recorded screens from the Chinese Art collection.">
+<title>MuseumGraphRAG · Guided tour</title>
+<link rel="icon" href="../core/inquiry/static/seal.svg">
+<style>
+*{box-sizing:border-box} :root {--paper:#f8f6ef;--ink:#122f2a;--calm:#516560;--rule:#d3d9ce;--accent:#963f28;--green:#16493e}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+body:has(dialog[open]){overflow:hidden}
+button,a {font:inherit;color:inherit;cursor:pointer} button{padding:0;background:none;border:0;text-align:inherit}a {text-underline-offset:4px}button:focus-visible,a:focus-visible{outline:3px solid #bd6638;outline-offset:4px}
+svg{display:block;flex-shrink:0} header, main, footer{width:min(1470px,91vw);margin-inline:auto}
+header,.brand,.links,.watch,nav,.control,.arrows,footer,.sides,.legend,.info{display:flex;align-items:center}
+header,footer,.sides,.control{justify-content:space-between}
+header{height:94px;border-bottom:1px solid var(--rule)}
+.brand{gap:13px;font:600 23px/1.15 Georgia,serif;letter-spacing:-.7px}
+.brand img{width:37px;height:37px}
+.links {gap:30px;font-weight:500;font-size:14px}
+.links a{text-decoration:none}
+.links a:hover,.info:hover{color:var(--accent)}
+.watch{padding:11px 20px;gap:12px;background:var(--green);color:white;border-radius:30px;font-size:14px}
+.watch:hover,.arrows button:last-child:hover{background:#236b5c}
+nav{display:flex;gap:clamp(18px,3vw,60px);padding:24px 0 17px}
+nav button{color:var(--calm);font-size:14px;font-weight:500;padding:6px 0;border-bottom:2px solid transparent;letter-spacing:.1px}
+nav button[aria-current="true"]{color:var(--ink);border-color:var(--accent)}
+nav button:hover{color:var(--accent)}
+main{padding-bottom:32px}
+article{display:grid;grid-template-columns: minmax(240px, .39fr) minmax(0,1fr);align-items:center;gap:clamp(25px,4.2vw,86px);min-height:clamp(475px,42vw,680px);padding-block:14px}
+.copy{max-width:415px;padding-bottom:7px}
+.legend{color:var(--accent);font-size:11px;font-weight:650;letter-spacing:1.9px;text-transform:uppercase;gap:10px}
+.legend:before{content:"";width:20px;height:1px;background:var(--accent)}
+h1{font:400 clamp(38px,3.8vw,68px)/1.06 "Iowan Old Style",Baskerville,Georgia,serif;letter-spacing:-.039em;margin:19px 0 20px;text-wrap:balance}
+#text{font-size:clamp(16px,1.14vw,19px);color:#354e48;line-height:1.62;margin:0 0 24px}
+#memo{border-top:1px solid var(--rule);padding:17px 0 0;margin:0;font-size:14px;line-height:1.55;color:var(--calm)}
+#memo b{font-weight:600;color:var(--ink);display:block;margin-bottom:4px}
+.screen{position:relative;display:grid;place-items:center;aspect-ratio:1536/900;width:100%;isolation:isolate;border:1px solid #d9dbd1;border-radius:6px;overflow:hidden;background:#e8ebe3;box-shadow:0 15px 38px -26px #18312a55;cursor:zoom-in}
+.screen img{position:absolute;width:100%;height:100%;object-fit:contain;inset:0}
+.zoom{display:grid;place-items:center;width:34px;height:34px;position:absolute;bottom:15px;right:15px;color:var(--green);background:#fffef9eb;border:1px solid #d7dcd4;border-radius:50%}
+.screen:hover .zoom{background:var(--green);color:white}
+.control{border-top:1px solid var(--rule);padding:20px 0 0;margin-top:27px;gap:24px}
+.arrows{gap:9px}
+.arrows button {display:flex;gap:12px;align-items:center;justify-content:center;height:45px;padding:0 17px;font-size:14px;font-weight:550;border-radius:27px;border:1px solid #9faea5}
+.arrows button:last-child{background:var(--green);color:white;border-color:transparent;min-width:121px}
+.arrows button:hover{background:#e8ebe4}
+.count{font-size:14px;letter-spacing:1px;display:flex;gap:6px;align-items:baseline;color:var(--calm);font-variant-numeric:tabular-nums}
+.count b{font:400 27px/1 Georgia,serif;color:var(--ink)}
+#steps{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;flex:1}
+#steps button{padding:12px 0}
+#steps button:after{content:"";display:block;width:100%;height:3px;background:#d3d9cc}
+#steps button[aria-current="step"]:after{background:var(--accent)}
+#steps button:hover:after{background:var(--green)}
+footer{color:var(--calm);font-size:13px;gap:22px;border-top:1px solid var(--rule);padding:21px 0 34px}
+.info{gap:8px;white-space:nowrap;font-weight:500;text-decoration:none}
+dialog{background:#fbfaf6;border:none;border-radius:8px;box-shadow:0 20px 80px #102e2450;color:var(--ink);padding:0 13px 15px;width:fit-content;max-width:96vw;max-height:97dvh}
+dialog::backdrop{background:#09261fd6}
+dialog .sides{height:50px;gap:30px;font-size:14px;font-weight:600;padding-left:4px}
+#close{padding:8px 11px;font-size:14px}
+#viewer img,video{display:block;max-height:82vh;max-width:92vw;width:auto}
+#viewer img{cursor:zoom-in}
+#viewer.expanded{overflow:auto;max-height:80vh;max-width:92vw}
+#viewer.expanded img{cursor:zoom-out;max-width:none;max-height:none}
+#viewer video{background:#122c25;width:min(92vw,142vh)}
+@media(max-width:900px){
+ header{height:76px}.links{gap:12px}.brand{font-size:20px}.brand img{width:31px;height:31px}.links a{display:none}.watch{padding:9px 16px}
+ main,header,footer{width:min(90vw,735px)}
+ article{grid-template-columns:minmax(0,1fr);gap:20px;padding:10px 0 14px;min-height:auto}
+ .copy{display:contents}h1{margin:0;order:1;font-size:clamp(37px,7vw,52px);max-width:640px}
+ .legend{order:0}.screen{order:2} #text{order:3;margin:0} #memo{order:4;padding-top:12px}
+ nav{gap:21px;padding:14px 0 17px} .control{margin-top:7px}footer{align-items:flex-start}
+}
+@media(max-width:580px){
+ header{height:67px}.brand{gap:8px;font-size:18px}.brand img{width:28px;height:28px}
+ .watch{padding:9px 12px;font-size:12px;gap:6px} .watch span{display:none}
+ nav{justify-content:space-between;gap:6px;flex-wrap:wrap}nav button{font-size:12px}
+ article{gap:15px}.zoom{bottom:8px;right:8px;width:29px;height:29px}
+ .arrows button,.arrows button:last-child{min-width:0;padding:0 13px;font-size:13px;height:41px;gap:9px}
+ .control{display:grid;grid-template-columns:1fr auto;row-gap:7px;padding-top:4px}
+ #steps{grid-column:1/-1;grid-row:1}footer{flex-direction:column;gap:14px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="brand"><img src="../core/inquiry/static/seal.svg" width="36" height="36" alt="">MuseumGraphRAG</div>
+ <div class="links"><a href="agent.html">Agent walkthrough</a><a href="media/architecture.svg">Architecture</a>
+ <button class="watch" id="watch"><svg viewBox="0 0 12 14" width="11" height="14" aria-hidden="true"><path fill="currentColor" d="M1 1L11 7 1 13Z"/></svg>Watch demo <span>1:47</span></button></div>
+</header>
+<main>
+ <nav id="sections" aria-label="Tour chapters"></nav>
+ <article aria-label="Feature walkthrough">
+ <div class="copy" aria-live="polite" aria-atomic="true">
+   <div id="tag" class="legend">Collection search</div>
+   <h1 id="heading">Find an object in the collection</h1>
+   <p id="text">Search records from the Cleveland Museum of Art in Chinese. Start with an accession number, a fragment of catalogue text or a photograph.</p>
+   <p id="memo"></p>
+ </div>
+ <button id="enlarge" class="screen" aria-label="Enlarge the screenshot">
+  <img id="image" src="media/01-home.png" alt="The search page with a landscape behind the query field">
+  <span class="zoom"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4"/></svg></span>
+ </button>
+ </article>
+ <div class="control">
+ <div class="count"><b id="counter">01</b> / 12</div>
+ <div id="steps" role="group" aria-label="All screens"></div>
+ <div class="arrows">
+ <button id="prev" aria-label="Previous screen"><svg width="19" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M19 7H1m6-6L1 7l6 6"/></svg>Back</button>
+ <button id="next" aria-label="Next screen"><span id="go">Next</span><svg width="19" height="14" viewBox="0 0 20 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 7h18m-6-6 6 6-6 6"/></svg></button>
+ </div>
+ </div>
+ <noscript>Open the <a href="media/walkthrough.mp4">captioned video</a> or enable JavaScript for the tour.</noscript>
+</main>
+<footer><span>Recorded screens from the Chinese interface. Use the arrow keys to navigate or select a screen to enlarge it.</span><a class="info" href="agent.html">Agent walkthrough <span aria-hidden="true">↗</span></a></footer>
+<dialog id="modal" aria-labelledby="modalName">
+ <div class="sides"><span id="modalName">Screenshot</span><button id="close" type="button">Close ×</button></div>
+ <div id="viewer"></div>
+</dialog>
+<script>
+"use strict";
+const rows=[
+ ["Search","01-home","Collection search","Explore Chinese art","Search 2,645 records from the Cleveland Museum of Art in Chinese. Start with an accession number, a fragment of catalogue text or a photograph.","The collection","The ink landscape behind the search box is a detail from Spring Landscape, accession 1966.367.","Museum search box over an ink landscape"],
+ ["Search","04-follow","Dialogue memory","Keep the object in focus","A phrase in the museum description leads to accession 1957.42. The next question asks for its technique without repeating the number.","What carries over","The object stays in focus. A new field lookup supplies the wording “glazed stoneware, Guan ware.”","Two turns referring to the same brush rest"],
+ ["Search","05-source","Source inspection","Return to the record","The source control opens a museum record card. Its accession number and title identify the object behind the answer.","What to check","The citation points to the same work in both turns. A link on the card leads to the museum entry.","Source card for the brush rest, 1957.42"],
+ ["Evidence","13-count","Claim verification","Check the count","The visitor asks whether accession 1992.1 appeared in three exhibitions. The graph returns two distinct exhibition IDs.","Visible evidence","Exhibitions 311552 and 311620 let the visitor verify the count in this catalogue snapshot.","Answer listing two exhibition identifiers"],
+ ["Evidence","14-unknown","Abstention","Leave a gap open","A visitor would like to enter zero exhibitions for accession 2025.19. There are no formal exhibition IDs to support that conclusion.","Why it matters","The answer declines to assign a count and keeps the original museum record available.","The application declines to assert a count"],
+ ["Evidence","24-attribution","Attribution","Preserve uncertainty","A visitor asks whether the Raft Cup is an authenticated work by Zhu Bishan. The answer preserves the catalogue qualifier “attributed to.”","Scope of the result","A name match can guide research. The museum’s original wording governs the claim.","The answer preserves an attribution qualifier"],
+ ["Paths","18-graph","Exhibition network","Trace four verified links","Two objects share no direct exhibition. Work 1961.206 connects their separate exhibition records, creating the shortest route within four hops.","Read the diagram","The selected exhibition, 304517, connects the start and the middle object. Exhibition 302039 continues to the destination.","Selected exhibition within a five-node path"],
+ ["Paths","19-mobile","Responsive graph","Inspect the same path on mobile","The graph changes orientation on a narrow screen. Each of the five nodes remains selectable and every link retains its original direction.","Continuity","Object identity, provenance and the order of the path are independent of layout.","Vertical exhibition path in a phone-sized viewport"],
+ ["Images","26-image","Local visual retrieval","Start with a photograph","A visitor submits the museum image of a buckle without typing a name. The local visual search places accession 1947.624 first.","Retrieval boundary","This is a same-image lookup. Different photographs of the same object are harder to match.","Buckle 1947.624 and visually related works"],
+ ["Images","29-cross","Graph-constrained search","Combine image and exhibition evidence","The visitor wants similar-looking works that also shared an exhibition with 1962.161. The system first restricts the candidate set to eligible objects.","Evidence for each match","Each recommendation includes the exhibition ID connecting it to the starting work.","Three image candidates with exhibition evidence"],
+ ["Images","30-region","Regional search","Look for a detail","The query targets the first indexed region of accession 1972.41. Regional matching places 1959.348 first and returns two additional candidates.","What the region means","A number selects an existing segment. Visual matches remain suggestions pending catalogue checks.","Three works found using a registered image region"],
+ ["Limits","10-origin","Failure analysis","Finding a work can be only half the task","A quotation identifies accession 1967.192. The visitor also asks whether it came from the fun-fact field. The system leaves that part unresolved.","What went wrong","The reference places the phrase in the description. This dialogue failed the completeness check despite finding the right object.","Correct work with an unresolved source-field question"]
+];
+const $=id=>document.getElementById(id);
+const chapters=[...new Set(rows.map(r=>r[0]))],dialog=$("modal"),viewer=$("viewer");
+let idx=0;
+function control(name,holder,offset,visible){
+ const b=document.createElement("button");b.type="button";b.title=name;b.setAttribute("aria-label",name);
+ if(visible)b.textContent=name;
+ b.addEventListener("click",()=>show(offset));$(holder).appendChild(b)
+}
+chapters.forEach(c=>control(c,"sections",rows.findIndex(r=>r[0]===c),true));
+rows.forEach((r,i)=>control((i+1)+". "+r[3],"steps",i,false));
+function show(i,push=true){
+ idx=(i+rows.length)%rows.length;
+ const [chapter,file,tag,title,body,lead,memo,alt]=rows[idx];
+ $("counter").textContent=String(idx+1).padStart(2,"0");$("tag").textContent=tag;
+ $("heading").textContent=title;$("text").textContent=body;
+ const b=document.createElement("b");b.textContent=lead;$("memo").replaceChildren(b,document.createTextNode(memo));
+ $("image").alt=alt;$("image").src="media/"+file+".png";$("go").textContent=idx===rows.length-1?"Restart":"Next";
+ Array.from($("sections").children).forEach((el,j)=>el.setAttribute("aria-current",String(chapters[j]===chapter)));
+ Array.from($("steps").children).forEach((el,j)=>el.setAttribute("aria-current",idx===j?"step":"false"));
+ if(push)history.replaceState(null,"","#"+file);
+}
+function route(){show(Math.max(0,rows.findIndex(r=>r[1]===location.hash.slice(1))),false)}
+window.addEventListener("hashchange",route);
+$("next").onclick=()=>show(idx+1);$("prev").onclick=()=>show(idx-1);
+document.addEventListener("keydown",ev=>{
+ if(dialog.open||ev.ctrlKey||ev.altKey||ev.metaKey)return;
+ const choice={ArrowLeft:idx-1,ArrowRight:idx+1,Home:0,End:rows.length-1}[ev.key];
+ if(choice!==undefined){ev.preventDefault();show(choice)}
+});
+function display(title,node){
+ $("modalName").textContent=title;viewer.replaceChildren(node);dialog.showModal();
+}
+$("enlarge").onclick=()=>{
+ const full=new Image();full.src=$("image").src;full.alt=$("image").alt;
+ full.onclick=()=>viewer.classList.toggle("expanded");display($("heading").textContent,full)
+};
+$("watch").onclick=()=>{
+ const film=document.createElement("video");film.src="media/walkthrough.mp4";
+ film.controls=true;film.playsInline=true;film.preload="metadata";
+ display("MuseumGraphRAG · English captions",film);film.play().catch(()=>{});
+};
+$("close").onclick=()=>dialog.close();
+dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});
+dialog.addEventListener("close",()=>{viewer.replaceChildren();viewer.className=""});
+route();
+</script>
+</body>
+</html>

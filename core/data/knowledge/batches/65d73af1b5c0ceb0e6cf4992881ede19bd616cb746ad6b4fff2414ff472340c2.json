@@ -1,0 +1,159 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "b8a0e0a1826f3c6340da9409a8e7b6c6af7edf4b0c0f68edeb6f121685ce71e7",
+    "6170596032a7eaaaf79c023d1d6ff799011bf0184bcffd02896038b579b4931b",
+    "1c4da068f875f432358d2137ca4b7585dee1699496402699c88c818e10f6f563",
+    "8ec7be27459e7773940867196e0bfb1a528d4e2cbdc422f06183863a794022eb",
+    "a21a2d0360bd5f3ba144762b6cb1ec0100536cc9ee9e6afbfa7d23d3ef188c19",
+    "b243aa3fa4b6c0cba4c2e60008cbe65eeaca223d6211f064fd3a0e87a18b6b3f",
+    "1c1a0b144e740489023583b02223193c5a67523d8e24364173000800c7483d74",
+    "d7c1d91c0d841827ca5638ab87f487f4a005777b1247f97491d9ae79dff27922",
+    "b57b09d8f63f405d2347fbea71ecfc445b66e138df829fb6e57becede091cbed",
+    "cea0d739d44633fb0b68daf64ca2773520d848226643853b126720fbf48cdc44",
+    "64e6ba684cd10055f7eb9507751ba5ca435874a5b00b22cb914783469d5a783a",
+    "866ff4e00b88d3d43a9c7fdebeb205f76fe541a1b3cc180ddfdc99412c4cddf7",
+    "f3d5855b97f53d930fc9e73a846bd011aa957d25ef3949328183ab360d0c660b",
+    "1db0a5f8171a119a6c0057d9151e8c752dde119fb37b3294a1a85cc9645ecc62"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Chen Huai",
+        "陈怀"
+      ],
+      [
+        "L",
+        "Jiangxi Province",
+        "江西"
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Chen Huai",
+        "陈怀"
+      ],
+      [
+        "L",
+        "Jiangxi province",
+        "江西"
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Qianlong",
+        "乾隆"
+      ],
+      [
+        "L",
+        "West Lake",
+        "西湖"
+      ],
+      [
+        "P",
+        "Jiang Lan",
+        "江兰"
+      ],
+      [
+        "L",
+        "Anhui",
+        "安徽"
+      ],
+      [
+        "P",
+        "Gioroi Giking",
+        ""
+      ],
+      [
+        "P",
+        "Jueluo Jiqing",
+        "觉罗吉庆"
+      ],
+      [
+        "L",
+        "Zhejiang",
+        "浙江"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Qianlong",
+        "乾隆"
+      ],
+      [
+        "L",
+        "Westlake",
+        "西湖"
+      ],
+      [
+        "L",
+        "Hangzhou",
+        "杭州"
+      ],
+      [
+        "L",
+        "Shanghai",
+        "上海"
+      ]
+    ],
+    "4": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "L",
+        "Forbidden City",
+        "紫禁城"
+      ]
+    ],
+    "7": [
+      [
+        "L",
+        "Forbidden City",
+        "紫禁城"
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Forbidden City",
+        "紫禁城"
+      ]
+    ],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "13": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1568,
+      "output": 243,
+      "cost_upper_cny": 0.00508
+    }
+  ]
+}

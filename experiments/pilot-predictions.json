@@ -1,0 +1,1106 @@
+{
+  "P001": {
+    "A": [
+      {
+        "cards": [],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "unknown"
+          ],
+          "cite": []
+        },
+        "requests": [
+          "fd8c7ce96d30525ea96a3cbbf6b0e3b2491f5bc778535b79db3ef4c87b526efd"
+        ]
+      },
+      {
+        "cards": [],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "unknown"
+          ],
+          "cite": []
+        },
+        "requests": [
+          "94dff8ebdfc1618f50d931f287b439f08a8d9b41d52fe9bd106cd19b2063ead6"
+        ]
+      }
+    ],
+    "B": [
+      {
+        "cards": [
+          "1916.1198.1.b",
+          "1916.1198.3.a",
+          "1926.238"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "unknown"
+          ],
+          "cite": []
+        },
+        "requests": [
+          "f882f4a2927f168ebefdab33bea4a7126a2fe40a2b03cdff288b99f1ddfdf70a"
+        ]
+      },
+      {
+        "cards": [
+          "1916.1198.3.a",
+          "1960.280.1",
+          "1960.280.2"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "Jade"
+          ],
+          "cite": [
+            "1916.1198.3.a"
+          ]
+        },
+        "requests": [
+          "02d8079f93e3c3cd5fb84cc9b84f10a026dedb4b70d27c47ffb234a378161390"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "cards": [
+          "1964.179",
+          "1995.273",
+          "1995.278"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "1964.179"
+          ],
+          "cite": [
+            "1964.179"
+          ]
+        },
+        "requests": [
+          "8b9a8ba254ecc5866043c22ca20fc37501d9db4bdbc4a09b0115380f137ee1dd"
+        ]
+      },
+      {
+        "cards": [
+          "1964.179",
+          "1995.273",
+          "1995.278"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "Ceramic"
+          ],
+          "cite": [
+            "1964.179"
+          ]
+        },
+        "requests": [
+          "6fe171aeb8f356ba5113d6a7f27ec52c0c6f9e566c9cecec909a39cb5b0d126b"
+        ]
+      }
+    ],
+    "D": [
+      {
+        "cards": [
+          "1964.179",
+          "1995.273",
+          "1995.278"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "retrieval",
+          "reads": [
+            "identity"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "1964.179"
+          ],
+          "events": [
+            "done",
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "1964.179"
+          ],
+          "cite": [
+            "1964.179"
+          ]
+        },
+        "requests": [
+          "ee996ff00d5383a0256e3b5a12ad2a2b9e41750607e0747bafe2a50b9e8dd2c7",
+          "8b9a8ba254ecc5866043c22ca20fc37501d9db4bdbc4a09b0115380f137ee1dd"
+        ]
+      },
+      {
+        "cards": [
+          "1964.179",
+          "1995.273",
+          "1995.278"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "direct",
+          "reads": [
+            "identity",
+            "kind"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "1964.179"
+          ],
+          "events": [
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "Ceramic"
+          ],
+          "cite": [
+            "1964.179"
+          ]
+        },
+        "requests": [
+          "6fe171aeb8f356ba5113d6a7f27ec52c0c6f9e566c9cecec909a39cb5b0d126b"
+        ]
+      }
+    ],
+    "E": [
+      {
+        "cards": [
+          "1964.179",
+          "1995.273",
+          "1995.278"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "retrieval",
+          "reads": [
+            "identity"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "1964.179"
+          ],
+          "events": [
+            "done",
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "1964.179"
+          ],
+          "cite": [
+            "1964.179"
+          ]
+        },
+        "requests": [
+          "ee996ff00d5383a0256e3b5a12ad2a2b9e41750607e0747bafe2a50b9e8dd2c7",
+          "8b9a8ba254ecc5866043c22ca20fc37501d9db4bdbc4a09b0115380f137ee1dd"
+        ]
+      },
+      {
+        "cards": [
+          "1964.179",
+          "1995.273",
+          "1995.278"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "direct",
+          "reads": [
+            "identity",
+            "kind"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "1964.179"
+          ],
+          "events": [
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "Ceramic"
+          ],
+          "cite": [
+            "1964.179"
+          ]
+        },
+        "requests": [
+          "6fe171aeb8f356ba5113d6a7f27ec52c0c6f9e566c9cecec909a39cb5b0d126b"
+        ]
+      }
+    ]
+  },
+  "P002": {
+    "A": [
+      {
+        "cards": [],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "unknown",
+            "unknown"
+          ],
+          "cite": []
+        },
+        "requests": [
+          "3c8fbb05e3556ed8326aa8f61a947a5f2801a012510d3fe17c4e0cc43e657dd1"
+        ]
+      },
+      {
+        "cards": [],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "unknown"
+          ],
+          "cite": []
+        },
+        "requests": [
+          "151821ba642add02d6a62644467965f6b81c6bc6370cd0c7a7ef850766364707"
+        ]
+      }
+    ],
+    "B": [
+      {
+        "cards": [
+          "1960.280",
+          "1960.280.1",
+          "1960.280.2"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "unknown",
+            "unknown"
+          ],
+          "cite": []
+        },
+        "requests": [
+          "5cca355f16d59051d407b3d9a4b5b52841f69a55edc409546b62efec68241433"
+        ]
+      },
+      {
+        "cards": [
+          "1942.619.a",
+          "1960.280.1",
+          "1960.280.2"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "1700s–1800s"
+          ],
+          "cite": [
+            "1960.280.1"
+          ]
+        },
+        "requests": [
+          "37e56f95bc792c62c0e4d01f2bab4969d51a064a5b5fa2db2cea2abdda5f881e"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "cards": [
+          "1930.318",
+          "1930.319",
+          "1985.74"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "Ceramic",
+            "Sculpture"
+          ],
+          "cite": [
+            "1930.319",
+            "1985.74"
+          ]
+        },
+        "requests": [
+          "82e7e70ebf5763d92c88bd0f71ba51f1d015fb78631329a9ac86b0fd83f46366"
+        ]
+      },
+      {
+        "cards": [
+          "1930.319",
+          "1930.326",
+          "1985.74"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "700s"
+          ],
+          "cite": [
+            "1985.74"
+          ]
+        },
+        "requests": [
+          "2f619de3faf5da8e1658c8e6bcdafd63ace97120e9c249f530be9f3a21208446"
+        ]
+      }
+    ],
+    "D": [
+      {
+        "cards": [
+          "1930.318",
+          "1930.319",
+          "1985.74"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "plan",
+          "reads": [
+            "identity",
+            "kind"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "1930.319",
+            "1985.74"
+          ],
+          "events": [
+            "done",
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "Ceramic",
+            "Sculpture"
+          ],
+          "cite": [
+            "1930.319",
+            "1985.74"
+          ]
+        },
+        "requests": [
+          "be9ee8565f63c5887a448fd6dc306747228f6b33cb324d448180fc35148b82a7",
+          "82e7e70ebf5763d92c88bd0f71ba51f1d015fb78631329a9ac86b0fd83f46366"
+        ]
+      },
+      {
+        "cards": [
+          "1930.319",
+          "1930.326",
+          "1985.74"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "plan",
+          "reads": [
+            "identity",
+            "time"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "1985.74"
+          ],
+          "events": [
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "700s"
+          ],
+          "cite": [
+            "1985.74"
+          ]
+        },
+        "requests": [
+          "b036269203947aa4bca257bce665d3a66f3da24747d962de187ab8ad4ef8fb13",
+          "2f619de3faf5da8e1658c8e6bcdafd63ace97120e9c249f530be9f3a21208446"
+        ]
+      }
+    ],
+    "E": [
+      {
+        "cards": [
+          "1930.318",
+          "1930.319",
+          "1985.74"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "plan",
+          "reads": [
+            "identity",
+            "kind"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "1930.319",
+            "1985.74"
+          ],
+          "events": [
+            "done",
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "Ceramic",
+            "Sculpture"
+          ],
+          "cite": [
+            "1930.319",
+            "1985.74"
+          ]
+        },
+        "requests": [
+          "be9ee8565f63c5887a448fd6dc306747228f6b33cb324d448180fc35148b82a7",
+          "82e7e70ebf5763d92c88bd0f71ba51f1d015fb78631329a9ac86b0fd83f46366"
+        ]
+      },
+      {
+        "cards": [
+          "1930.319",
+          "1930.326",
+          "1985.74"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "direct",
+          "reads": [
+            "identity",
+            "time"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "1985.74"
+          ],
+          "events": [
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "700s"
+          ],
+          "cite": [
+            "1985.74"
+          ]
+        },
+        "requests": [
+          "2f619de3faf5da8e1658c8e6bcdafd63ace97120e9c249f530be9f3a21208446"
+        ]
+      }
+    ]
+  },
+  "P003": {
+    "A": [
+      {
+        "cards": [],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "unknown",
+            "unknown"
+          ],
+          "cite": []
+        },
+        "requests": [
+          "4a1a9687508d43edac6e77f984c37171c218f5af96b948ad8677828ec6779a42"
+        ]
+      }
+    ],
+    "B": [
+      {
+        "cards": [
+          "1960.280",
+          "1960.280.1",
+          "1960.280.2"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "unknown",
+            "unknown"
+          ],
+          "cite": []
+        },
+        "requests": [
+          "98fdcf4c48499e551de61287088a6e6abe07665df07dbd10308255e280bd819e"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "cards": [
+          "1978.67",
+          "1980.13",
+          "2024.69"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "2024.69",
+            "did_you_know"
+          ],
+          "cite": [
+            "2024.69"
+          ]
+        },
+        "requests": [
+          "b3683bba54ce59ad2a4de8dbb8e41bddb2e479d459a04195413816d4d84e5d3d"
+        ]
+      }
+    ],
+    "D": [
+      {
+        "cards": [
+          "1978.67",
+          "1980.13",
+          "2024.69"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "retrieval",
+          "reads": [
+            "identity"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "2024.69"
+          ],
+          "events": [
+            "done",
+            "done",
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "2024.69",
+            "did_you_know"
+          ],
+          "cite": [
+            "2024.69"
+          ]
+        },
+        "requests": [
+          "84fefa0940e7731307bf71e5a6b4d4a13c9c91cc52dc88b1a41349a81d78e6a7",
+          "b3683bba54ce59ad2a4de8dbb8e41bddb2e479d459a04195413816d4d84e5d3d"
+        ]
+      }
+    ],
+    "E": [
+      {
+        "cards": [
+          "1978.67",
+          "1980.13",
+          "2024.69"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "retrieval",
+          "reads": [
+            "identity"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "2024.69"
+          ],
+          "events": [
+            "done",
+            "done",
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "2024.69",
+            "did_you_know"
+          ],
+          "cite": [
+            "2024.69"
+          ]
+        },
+        "requests": [
+          "84fefa0940e7731307bf71e5a6b4d4a13c9c91cc52dc88b1a41349a81d78e6a7",
+          "b3683bba54ce59ad2a4de8dbb8e41bddb2e479d459a04195413816d4d84e5d3d"
+        ]
+      }
+    ]
+  },
+  "P004": {
+    "A": [
+      {
+        "cards": [],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "unknown"
+          ],
+          "cite": []
+        },
+        "requests": [
+          "243bc9f02af2bb156142fbf09e3517f8c2e423cf92b9a7aa40996c86a6f9d5f7"
+        ]
+      }
+    ],
+    "B": [
+      {
+        "cards": [
+          "1920.462",
+          "1942.621",
+          "1960.280.1"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "unknown"
+          ],
+          "cite": []
+        },
+        "requests": [
+          "1869d2114e5c88a66e1f9cc2caa8b11fdc9da7940680f69525941276046f97e7"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "cards": [
+          "1984.162",
+          "1984.45.1.2",
+          "1984.5"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "1"
+          ],
+          "cite": [
+            "1984.5"
+          ]
+        },
+        "requests": [
+          "30e97c308e22a50b9b81146c91289406b212ed3687d95825cb1496e3331a9b70"
+        ]
+      }
+    ],
+    "D": [
+      {
+        "cards": [
+          "1984.162",
+          "1984.45.1.2",
+          "1984.5"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "plan",
+          "reads": [
+            "identity",
+            "exhibit"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "1984.5"
+          ],
+          "events": [
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "1"
+          ],
+          "cite": [
+            "1984.5"
+          ]
+        },
+        "requests": [
+          "4ea0073e467896a164308b6bcfcdb4d15d9ec2dfa44eba37bc42289a2d39779a",
+          "30e97c308e22a50b9b81146c91289406b212ed3687d95825cb1496e3331a9b70"
+        ]
+      }
+    ],
+    "E": [
+      {
+        "cards": [
+          "1984.162",
+          "1984.45.1.2",
+          "1984.5"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "plan",
+          "reads": [
+            "identity",
+            "exhibit"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "1984.5"
+          ],
+          "events": [
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "1"
+          ],
+          "cite": [
+            "1984.5"
+          ]
+        },
+        "requests": [
+          "4ea0073e467896a164308b6bcfcdb4d15d9ec2dfa44eba37bc42289a2d39779a",
+          "30e97c308e22a50b9b81146c91289406b212ed3687d95825cb1496e3331a9b70"
+        ]
+      }
+    ]
+  },
+  "P005": {
+    "A": [
+      {
+        "cards": [],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "none"
+          ],
+          "cite": []
+        },
+        "requests": [
+          "9ace1ea441f0eec042d0d97c467316b5abc2458aea6ee5dce44c4e5b838202a4"
+        ]
+      }
+    ],
+    "B": [
+      {
+        "cards": [
+          "1920.425",
+          "1942.489",
+          "1942.621"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "none"
+          ],
+          "cite": []
+        },
+        "requests": [
+          "288a1efa7baa9a3ce1b09dde7772e81f6b5d4c4ff78fd346373600a30371e76f"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "cards": [
+          "1940.978",
+          "1970.145",
+          "1970.149.1"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "1940.978",
+            "448467",
+            "1970.145"
+          ],
+          "cite": [
+            "1940.978",
+            "1970.145"
+          ]
+        },
+        "requests": [
+          "27a056653cc24d54aff13dd944546a58817f88b9ad2b580245d1a9eb4a7a0a95"
+        ]
+      }
+    ],
+    "D": [
+      {
+        "cards": [
+          "1940.978",
+          "1970.145",
+          "1970.149.1"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "plan",
+          "reads": [
+            "identity",
+            "exhibit",
+            "pair"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "1940.978",
+            "1970.145"
+          ],
+          "events": [
+            "done",
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "1940.978",
+            "448467",
+            "1970.145"
+          ],
+          "cite": [
+            "1940.978",
+            "1970.145"
+          ]
+        },
+        "requests": [
+          "5d1fd2c9804271e365f44e0110c99bab1f8a37040b001b86cfa974e57af71573",
+          "27a056653cc24d54aff13dd944546a58817f88b9ad2b580245d1a9eb4a7a0a95"
+        ]
+      }
+    ],
+    "E": [
+      {
+        "cards": [
+          "1940.978",
+          "1970.145",
+          "1970.149.1"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "plan",
+          "reads": [
+            "identity",
+            "exhibit",
+            "pair"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "1940.978",
+            "1970.145"
+          ],
+          "events": [
+            "done",
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "1940.978",
+            "448467",
+            "1970.145"
+          ],
+          "cite": [
+            "1940.978",
+            "1970.145"
+          ]
+        },
+        "requests": [
+          "5d1fd2c9804271e365f44e0110c99bab1f8a37040b001b86cfa974e57af71573",
+          "27a056653cc24d54aff13dd944546a58817f88b9ad2b580245d1a9eb4a7a0a95"
+        ]
+      }
+    ]
+  },
+  "P006": {
+    "A": [
+      {
+        "cards": [],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "none"
+          ],
+          "cite": []
+        },
+        "requests": [
+          "568af7a1db5ee59ab4c09edf0b1b8185269c26af94d611e904e9a44e94e9f0ee"
+        ]
+      }
+    ],
+    "B": [
+      {
+        "cards": [
+          "1920.425",
+          "1942.489",
+          "1947.683.1.a"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "none"
+          ],
+          "cite": []
+        },
+        "requests": [
+          "ccf6c0076cf263a937e4b986c9b71a06903d0da654dc2b76127dca0cfc7805ae"
+        ]
+      }
+    ],
+    "C": [
+      {
+        "cards": [
+          "1948.214",
+          "1964.201",
+          "1964.234.2.a"
+        ],
+        "absence_checked": false,
+        "graph": {},
+        "answer": {
+          "values": [
+            "1964.201",
+            "310300",
+            "1964.201",
+            "310300",
+            "1948.214"
+          ],
+          "cite": [
+            "1964.201",
+            "1948.214"
+          ]
+        },
+        "requests": [
+          "ab6e1f2f3ee5aa9a837a94e4cb204971d26850e4c4001c214f8fba8189d0836e"
+        ]
+      }
+    ],
+    "D": [
+      {
+        "cards": [
+          "1948.214",
+          "1964.201",
+          "1989.314"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "plan",
+          "reads": [
+            "identity",
+            "exhibit",
+            "pair",
+            "via",
+            "identity",
+            "exhibit",
+            "neighbors"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "1964.201",
+            "1989.314",
+            "1948.214"
+          ],
+          "events": [
+            "empty",
+            "extend",
+            "done",
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "1964.201",
+            "310300",
+            "1989.314",
+            "310291",
+            "1948.214"
+          ],
+          "cite": [
+            "1964.201",
+            "1989.314",
+            "1948.214"
+          ]
+        },
+        "requests": [
+          "da317793a5109dadf3b46edceb3683d2639c0da41f77aef28543d9c97f95710e",
+          "0332c8a00210e0ad7f69679fe39f83d4d623236812cfe72e4ceed40b2d8b92ac"
+        ]
+      }
+    ],
+    "E": [
+      {
+        "cards": [
+          "1948.214",
+          "1964.201",
+          "1989.314"
+        ],
+        "absence_checked": false,
+        "graph": {
+          "route": "plan",
+          "reads": [
+            "identity",
+            "exhibit",
+            "pair",
+            "via",
+            "identity",
+            "exhibit",
+            "neighbors"
+          ],
+          "status": "answered",
+          "witnesses": [
+            "1964.201",
+            "1989.314",
+            "1948.214"
+          ],
+          "events": [
+            "empty",
+            "extend",
+            "done",
+            "done"
+          ]
+        },
+        "answer": {
+          "values": [
+            "1964.201",
+            "310300",
+            "1989.314",
+            "310291",
+            "1948.214"
+          ],
+          "cite": [
+            "1964.201",
+            "1989.314",
+            "1948.214"
+          ]
+        },
+        "requests": [
+          "da317793a5109dadf3b46edceb3683d2639c0da41f77aef28543d9c97f95710e",
+          "0332c8a00210e0ad7f69679fe39f83d4d623236812cfe72e4ceed40b2d8b92ac"
+        ]
+      }
+    ]
+  }
+}

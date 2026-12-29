@@ -1,0 +1,204 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "9b88fdc66213f9aeb8626e725be770058e52c0c1ed0aae17cd0db9a4071d4765",
+    "7b07c88407b5edf509a44343d9431ed479a9ed9edde6815e4baa693821028a3b",
+    "82063dd9d815fa3a5b4ec335ebb49bb81d889ac1f49a21d0c68bf34db9e8e14a",
+    "5aed024d1d64f664ccadb433f8fb26011598bfd99350798ee0cc1545d609b3d4",
+    "1024d2229f973e45221572977b6ca97167fb9c394927355d5526496ccbb78ee8",
+    "daea00f74419b697f83b6b74ec486aa6a1b29b763621997fc285ce711916851f",
+    "ed507f588a93b6a1773246cd5311c7c0b67c011f534096e63ed3d37565adfdc3",
+    "6f1ad7c809788a3507421b913403ccfe9ec014a8327d36345599898ff765b420",
+    "f137e1839603f3dd8bde726e42f8dfd9c26e92b856ecc9efb4ae116b7df39b32",
+    "26cd15a05b21054ac2649778897004052dd998e18490a4f13e701368abaa7a8c",
+    "ae11749e5a3abf6d6f5d86a09ccb4bafd36aefbbd5903113914c4105b0924a8b",
+    "54c4751d6ee8403c89ee973fba591336dc277826e770f133298186ac9387d7e2"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Wang Yuanqi",
+        ""
+      ],
+      [
+        "P",
+        "Emperor Kangxi",
+        ""
+      ],
+      [
+        "P",
+        "Dong Qichang",
+        ""
+      ],
+      [
+        "P",
+        "Ni Zan",
+        ""
+      ],
+      [
+        "P",
+        "Master Ni",
+        ""
+      ],
+      [
+        "P",
+        "Wang",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Wu Li",
+        ""
+      ],
+      [
+        "L",
+        "Jiangsu province",
+        ""
+      ],
+      [
+        "P",
+        "Wang Jian",
+        ""
+      ],
+      [
+        "P",
+        "Wang Shimin",
+        ""
+      ],
+      [
+        "P",
+        "Wu",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Qi Baishi",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "C",
+        "Seclusion"
+      ],
+      [
+        "C",
+        "literati"
+      ],
+      [
+        "P",
+        "Yao Tingmei",
+        ""
+      ],
+      [
+        "P",
+        "Du",
+        ""
+      ],
+      [
+        "P",
+        "Yang Weizhen",
+        ""
+      ],
+      [
+        "P",
+        "Yao",
+        ""
+      ],
+      [
+        "P",
+        "Guo Xi",
+        ""
+      ],
+      [
+        "P",
+        "Dong Yuan",
+        ""
+      ],
+      [
+        "P",
+        "Juran",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "C. C. Wang",
+        ""
+      ],
+      [
+        "P",
+        "Wang Jiqian",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "C",
+        "literati"
+      ],
+      [
+        "P",
+        "Wang",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [
+      [
+        "P",
+        "Zhu Da",
+        ""
+      ],
+      [
+        "P",
+        "Zhu",
+        ""
+      ],
+      [
+        "P",
+        "Dong Qichang",
+        ""
+      ]
+    ],
+    "7": [],
+    "8": [
+      [
+        "P",
+        "Buddha",
+        ""
+      ],
+      [
+        "P",
+        "Nagas",
+        ""
+      ]
+    ],
+    "9": [],
+    "10": [
+      [
+        "C",
+        "Daoism"
+      ]
+    ],
+    "11": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1598,
+      "output": 285,
+      "cost_upper_cny": 0.005476
+    }
+  ]
+}

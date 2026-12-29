@@ -1,0 +1,17 @@
+{
+  "model": "Xenova/multilingual-e5-small",
+  "revision": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+  "shape": "artwork-384-v1",
+  "max_tokens": 192,
+  "manifest": "1829020381c895b593c49821a83286769359386fe66f2563967f133be9c63102",
+  "corpus": "fb85b9cb3d363f62c2a727fa784b12dfa3ee53c0376f511c5d9a823624cce890",
+  "records": 2645,
+  "with_body": 1282,
+  "with_description": 1189,
+  "overlap": 20,
+  "dimensions": 384,
+  "metric": "cosine",
+  "aggregation": "max per artwork",
+  "chunks": 3327,
+  "vectors_sha256": "ee8203bd70c036c87185183616432984086725c10313b01fb2e7f7f821d2a732"
+}

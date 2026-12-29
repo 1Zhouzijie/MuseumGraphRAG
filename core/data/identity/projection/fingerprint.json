@@ -1,0 +1,15 @@
+{
+ "inputs": {
+  "graph/WorkRef.csv": "a836a55a20b173902496b60aaf11efeb10953c1767c26976f12a004d3095ac1e",
+  "graph/TextAnchor.csv": "9d011209be27b2c277b37ef283b78f83c78d55203696060605755baa59d02061",
+  "graph/EntityGroup.csv": "7f217bad4c32c41c2eb9e01af9f24226b1b76e02f6f1a3049fd2b712e2105092",
+  "graph/AuthorityName.csv": "35c7af9d2084b42b9e9f09855726d4318549c66ee30ea1dec5aafc8c2b5ce4a7",
+  "graph/HAS_MENTION.csv": "178222ea73b67879a9080376cca95e6e724b4c52cb8b89e05ab682b063d6cc2f",
+  "graph/GROUP_MEMBER.csv": "f0a7e4f06e901397888d1783c3cfa146827bd2bc41ea04f31815eee19275bd23",
+  "graph/IDENTITY_LEAD.csv": "e18e1d986c8cc82fab5a10d020bfb2068bed6855dc4b5c36aea9af10d0fc1b79"
+ },
+ "counts": [
+  1115,
+  1074
+ ]
+}

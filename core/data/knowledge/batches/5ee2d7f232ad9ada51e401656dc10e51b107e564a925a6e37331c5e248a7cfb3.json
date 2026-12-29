@@ -1,0 +1,139 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "d337954cc1819e418cdb6c53402b610fccdff98f7b82c4ca9452325ae3f12d70",
+    "208f88d8067507fee1ed113784905904f2073c6a8239e80237e715c760ea617c",
+    "f4ab3ccabe1e0728111b75d15a29998a036f57b67aa719299a23bfc58a2a9252",
+    "fe9fe74da2c2f38ec362df7afc482c16b059ad09274696db79eab622a46fa2f9",
+    "18c24fa83f20bb05e0c1562c09c1b590b1922a06365030963dcefabea68f0548",
+    "f93071e12c867b24ead6a47f2ed81d62b66aa86f60cbf15a56dce6b0c74b6953",
+    "0958d3ece0fdabcfcd6c9973ae539db9377d77144ea575f4792ad8af4fe3d59f",
+    "73a21621cff1b2bdcf620cf5a658c427ca21d133ee457dc5a763e30a8e66705e",
+    "3aae1f648945297e38f2b06bf23280e6762faf239361dae024a99a758e8abfa1",
+    "e2d4303acbdc525fe881731326c528a2018b873db6d27fdde3e82a68bd5cf058",
+    "a7f8e02b99f0781fb8a001792c2ffa5de56c7aa6e5a570c9a00e9ff3b52d4de4",
+    "5993db87cdef1a69d178b4efe32a0b8c3ed5b45f1161687c3019376c3b9e4de3",
+    "15fdb4754f12e4c839bfb49171942dd40eeda82bfdd4682c3c096e1d1952364d",
+    "3f3e85b2bae6f36d73ac5414f6f2f947c165514fb86d98a12dd55fcc8403ab17"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "P",
+        "Shakyamuni",
+        "释迦牟尼"
+      ],
+      [
+        "C",
+        "Buddhist",
+        "佛教"
+      ],
+      [
+        "C",
+        "Buddhism",
+        "佛教"
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Huang Gongwang",
+        "黄公望"
+      ],
+      [
+        "P",
+        "Dong Yuan",
+        "董源"
+      ],
+      [
+        "S",
+        "Secrets of Landscape Painting",
+        "《山水诀》"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Shakyamuni",
+        "释迦牟尼"
+      ],
+      [
+        "P",
+        "Maitreya",
+        "弥勒"
+      ]
+    ],
+    "4": [],
+    "5": [
+      [
+        "P",
+        "Amitābha",
+        "阿弥陀佛"
+      ],
+      [
+        "L",
+        "Central Asia",
+        "中亚"
+      ],
+      [
+        "C",
+        "Buddhist",
+        "佛教"
+      ]
+    ],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [
+      [
+        "L",
+        "Danyang",
+        "丹阳"
+      ],
+      [
+        "L",
+        "Jiangsu",
+        "江苏"
+      ],
+      [
+        "L",
+        "Zhejiang",
+        "浙江"
+      ],
+      [
+        "L",
+        "Hubei",
+        "湖北"
+      ],
+      [
+        "L",
+        "Henan",
+        "河南"
+      ],
+      [
+        "L",
+        "Hunan",
+        "湖南"
+      ],
+      [
+        "L",
+        "Shanxi",
+        "山西"
+      ]
+    ],
+    "13": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1517,
+      "output": 234,
+      "cost_upper_cny": 0.004906
+    }
+  ]
+}

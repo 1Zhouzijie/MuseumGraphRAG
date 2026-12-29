@@ -1,0 +1,176 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "456d46a9ab692e8ce82c2542ef7730815586af20776d213db2e01762679cac56",
+    "a631ca13d0acf15c3529185711fbd43b6f036fdc3e7cd30eac9720a90920b091",
+    "c340c5fdd24a25a439604307a7b3a6d544f5ea748ff4e0901fcfccbfe754c3b4",
+    "540505f943e3cbdd9d17f83da64593e5325551a2627ed623dd046db28548f212",
+    "2779197bfdc810ff05c1dca527eca7bb8acb4734d990c02edb0560f9e980c59c",
+    "dcb3602ad55283fd0be6166ee644bd45c958b02aa01d2441b27718d0422f1b43",
+    "322e463c2d9d551cbe852ac0acccbf9ec1d2f368a0ff79c87554ec31b565e32a",
+    "1dc8642cc18a879d2e406ea84b31ccd783cd754a36fce9e96466af00394ec2ee",
+    "003e792d6c0b14ecc74b8bde93556381b7a888e3ecb059e33cc43d0f8c4dd092",
+    "3434981f072698ace669a92c0f8a8daab3b7e8ae6dd2e556429f2ac83be52b8e",
+    "d494ac9cb432dd2c15c10d219b634ac4c38bccb2462e2282e3b34ab7fc062002",
+    "afe8f7eb00921e617c2ff356f369d2f4d10e42d613100d618d2888f5e0abda72",
+    "87e479c03a622e45049d1ca6098c598db98216793286cbc8d62f8620fc2257dc",
+    "a18ceaf877e6ffb1d47f719bb870ec17753d4ea56c72d32c896e22befe8de3d8",
+    "11a095db48ec18bbc01ff80a6f4b87c9348f48a8c33628bc2dc44a0c9e0106b6",
+    "3b3280e32733b2f4a5ecc954455061aa702a3c2d41ea16e99a950e72474ff6cb"
+  ],
+  "response": {
+    "0": [
+      [
+        "C",
+        "Daoists",
+        ""
+      ]
+    ],
+    "1": [],
+    "2": [
+      [
+        "P",
+        "He Xiangu",
+        "何仙姑"
+      ]
+    ],
+    "3": [],
+    "4": [],
+    "5": [
+      [
+        "P",
+        "Chen Hongshou",
+        "陈洪绶"
+      ],
+      [
+        "P",
+        "Lin Zhongqing",
+        "林仲清"
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Weng Tonghe",
+        "翁同龢"
+      ],
+      [
+        "P",
+        "Tongzhi Emperor",
+        "同治帝"
+      ],
+      [
+        "P",
+        "Guangxu Emperor",
+        "光绪帝"
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Ni Zan",
+        "倪瓒"
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Laozi",
+        "老子"
+      ],
+      [
+        "S",
+        "Daodejing",
+        "道德经"
+      ],
+      [
+        "C",
+        "Daoism",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Chen Hongshou",
+        "陈洪绶"
+      ],
+      [
+        "P",
+        "Lin Zhongqing",
+        "林仲清"
+      ]
+    ],
+    "10": [
+      [
+        "C",
+        "Daoism",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "P",
+        "Lin Zhongqing",
+        "林仲清"
+      ]
+    ],
+    "12": [
+      [
+        "P",
+        "Tao Yuanming",
+        "陶渊明"
+      ]
+    ],
+    "13": [
+      [
+        "P",
+        "Weng Tonghe",
+        "翁同龢"
+      ],
+      [
+        "P",
+        "Wango Weng",
+        "翁万戈"
+      ]
+    ],
+    "14": [
+      [
+        "P",
+        "Tao Yuanming",
+        "陶渊明"
+      ],
+      [
+        "S",
+        "Master of the Five Willows",
+        "五柳先生"
+      ]
+    ],
+    "15": [
+      [
+        "P",
+        "Chen Hongshou",
+        "陈洪绶"
+      ],
+      [
+        "P",
+        "Guanxiu",
+        "贯休"
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 796,
+      "output": 304,
+      "cost_upper_cny": 0.004024
+    }
+  ]
+}

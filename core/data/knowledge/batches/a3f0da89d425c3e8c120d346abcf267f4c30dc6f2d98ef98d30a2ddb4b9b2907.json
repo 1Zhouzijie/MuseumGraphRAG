@@ -1,0 +1,90 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "a06ea72d8659bb58a53a6085100282df71113f5c0775755f6dacdb241cd764f7",
+    "5058cd50d2071b4b87d25c29ced771bd4d1f8343e288dbbd736079ce27e88d74",
+    "b2593e01954be2ea0da80a9bbc6ffbe6d40648de36bf3d6f870422926f20e895",
+    "2a9f7286b4009abf9cb2e3f535de6630fe2d2bc00c0563ba08c4decfd56c6b0d",
+    "489cd27b5b491a11b12f8104550a89c45b5d749a80b49c4dc6927767b8b7f961",
+    "c9d5211ef0ea187a097625efa30f524916640822d8360ea463bd8f1d21a2628d",
+    "6fe14d0229e3ef88bd184daa7f4bc225f31908a58b41e8bd197ebf669bfb3a9a",
+    "f275396a28fda2a67a946bc49adcfc6300125001a145fd00134dde0d01707e8c",
+    "1d9d14ce977d553a86d03003809e1b2b98f87d2a55908598a6e0ee1053f96261",
+    "014f96e84dabbacf43c1ef15ec07f9c72d4c457bd7a58d8f8f000bbe6272b5e9",
+    "d1f0c4ff02897615e219bef4739569e233478ffbb902c3a33d82b3eda35ae4f3",
+    "331f65a62fa50ffaf044f196e25bf32c37ad25e228af1dacf34cf16f1dfc443e",
+    "dab0f35693e0c588bc20dfd92977cb4ec8794d8be175562af0aa6c9f2cb4e5ed",
+    "3bbcbe57bb83063c76d6182acaa9152b4c3082894d2c372d37a2aad0e03a42b1",
+    "a8a5d04bd623f835bd5066fb365e9d883c1e77d6dc7b9b548fd7eaaf235d633a",
+    "db397de184f1012e220aaa5432e066e8af89113bda854eba1db2054201ccc56e"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [
+      [
+        "L",
+        "Five Sacred Mountains",
+        "五岳"
+      ]
+    ],
+    "7": [],
+    "8": [],
+    "9": [
+      [
+        "P",
+        "Five Emperors",
+        "五帝"
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "Five Emperors",
+        "五帝"
+      ]
+    ],
+    "11": [],
+    "12": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "13": [
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "14": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "15": [
+      [
+        "P",
+        "Fu Baoshi",
+        "傅抱石"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 740,
+      "output": 122,
+      "cost_upper_cny": 0.002456
+    }
+  ]
+}

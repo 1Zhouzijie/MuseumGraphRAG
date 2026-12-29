@@ -1,0 +1,148 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "a0b7f3f7a2ca1adcc29ba1bed6a8c576316d63d8342ce6a23120e1cb4726312a",
+    "3bc765ab00afbf2f467059495c4a994abca63382bc13379df6229dfd1606aef0",
+    "2c2ddaec8055af59e13b35370c77f43ecd40e859ce09474065b68990375a629b",
+    "d0e0e971e5f5fcf98a860c9e269fcac4c63b0429ddc9c7d2f3ef0d5da3320eb5",
+    "df0d2b70f2f012a1e6ba0f0c08272baaabdfd7ddabd55006338fe4cf4d9a1dde",
+    "59b3661d4b0f9a4546f4ba4c0fdf8f9bec221c782c982839da21c0e391db1b89",
+    "16ddef0fefbf767cb4bcff491a85be0e64f7c97df8f161e9fe934fb2d31e8561",
+    "3704a3b5eb627c711e050c02f82bcb97c17a917d5b36db7b5becc27af29a2337",
+    "e8f01044452e922984fc3d6454ecae5e672a9b2e284d27d5b3828b3f910c8562",
+    "27fc18ce3ef211a6a372d838bc73bb5864483751c16c1ee9fc0e7ee6821944c0"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "S",
+        "Water-Land (shuilu) ritual"
+      ],
+      [
+        "L",
+        "Song"
+      ],
+      [
+        "L",
+        "Ming"
+      ],
+      [
+        "L",
+        "Beijing"
+      ],
+      [
+        "S",
+        "Lotus Sutra"
+      ],
+      [
+        "S",
+        "Ten Stages of Enlightenment"
+      ]
+    ],
+    "3": [
+      [
+        "S",
+        "Water-Land (shuilu) ritual"
+      ],
+      [
+        "L",
+        "Ming"
+      ],
+      [
+        "L",
+        "Beijing"
+      ]
+    ],
+    "4": [
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "S",
+        "Water-Land (shuilu) ritual"
+      ],
+      [
+        "L",
+        "Song"
+      ],
+      [
+        "L",
+        "Ming"
+      ],
+      [
+        "S",
+        "Lotus Sutra"
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Fan Qi"
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Fan Qi"
+      ],
+      [
+        "P",
+        "Li Bai"
+      ],
+      [
+        "P",
+        "Wang Wu"
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Zhou Yi"
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Tomioka Tessai"
+      ],
+      [
+        "P",
+        "Fan Qi"
+      ],
+      [
+        "L",
+        "Nanjing"
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Fan Qi"
+      ],
+      [
+        "P",
+        "Du Mu"
+      ],
+      [
+        "P",
+        "Han Tan"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1639,
+      "output": 220,
+      "cost_upper_cny": 0.005038
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# Keep import CSV and locked text bytes identical on every checkout.
+* -text
+*.npz binary
+*.gz binary
+*.jpg binary
+*.png binary
+*.webp binary
+*.mp4 binary
+*.pdf binary
+*.docx binary
+

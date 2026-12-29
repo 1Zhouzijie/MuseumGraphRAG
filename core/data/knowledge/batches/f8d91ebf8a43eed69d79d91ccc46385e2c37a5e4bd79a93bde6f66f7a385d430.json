@@ -1,0 +1,143 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "19ae92e62cdaf4409ca1a4f7b6939e383c7fe789dfc05c385cfe014888a47a43",
+    "ef5d41d5f2701720856f74799cfb3c9d41c253daa032dd99cb8d92b83619f8dd",
+    "584dfe679a8cf0a5d31aa6cd4f43ac1c30f34a421cada92bc9a02770482b3b4b",
+    "8f8ddacf8f351ef6086f995df2d8c2ffe5d0cb282ee51041bc1d4078608a0091",
+    "450792c156ba9ce62ba1797b35c13bc3ba1354e29e512284c3a64b1e20bc1be4",
+    "1cbb616eecb1602e313bf9a8c2617bd50c46f41b1c1c2d3639ef60fcfb18e46a",
+    "d83e6e06a5ffaad9cc3bf5391a999f624c14cb6650022affedf16f2e0e3da07c",
+    "d757f11024f669aed4e1ab79a30c4eb6883c18b2e3bf20be1dcc0f90b4b3c706"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Yueshan",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ],
+      [
+        "L",
+        "Fujian",
+        ""
+      ],
+      [
+        "C",
+        "Chan"
+      ],
+      [
+        "C",
+        "Buddhism"
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Yueshan",
+        ""
+      ],
+      [
+        "P",
+        "Han Shan",
+        ""
+      ],
+      [
+        "L",
+        "Cold Mountain",
+        ""
+      ],
+      [
+        "S",
+        "Cold Mountain Poems"
+      ],
+      [
+        "C",
+        "monk"
+      ]
+    ],
+    "2": [],
+    "3": [
+      [
+        "L",
+        "Jiangxi province",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "L",
+        "Yellow River",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Chen Jiru",
+        ""
+      ],
+      [
+        "P",
+        "Dong Qichang",
+        ""
+      ],
+      [
+        "L",
+        "Huating",
+        ""
+      ],
+      [
+        "L",
+        "Shanghai",
+        ""
+      ],
+      [
+        "C",
+        "Confucian"
+      ]
+    ],
+    "6": [
+      [
+        "L",
+        "Xiajiadian",
+        ""
+      ],
+      [
+        "L",
+        "Inner Mongolia",
+        ""
+      ],
+      [
+        "L",
+        "Liaodong",
+        ""
+      ],
+      [
+        "L",
+        "Liaoxi"
+      ]
+    ],
+    "7": [
+      [
+        "L",
+        "Anyang",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1435,
+      "output": 192,
+      "cost_upper_cny": 0.004406
+    }
+  ]
+}

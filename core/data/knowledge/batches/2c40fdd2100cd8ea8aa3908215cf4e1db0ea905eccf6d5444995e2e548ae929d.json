@@ -1,0 +1,115 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "49ef836df09b270df9ba2cc4671b24e8bc4b79af0504372c68d094fafa668542",
+    "4504bee099ce19eabbaef80d3d4096dd2d6a4116c988a2c7eb73124d59b7c9b0",
+    "4830f666e488ea0984f999c3ed964d51cf6b767a40849fa3308f8983a8dfc56e",
+    "cb92df7d51be0ad8fd4da6cacc17d1703d7d12daff30caa96458c002df5c98b3",
+    "4677f647f6b5123c623708a231fc6beef62dfc22ca51e9cb1ae4c8e7b6987f85",
+    "3d9c9c09535211276649fb951d3fad6da9c3c10da26a7edfea45fa5a094fe252",
+    "50bb784cb5cbf1496e1a020d3c7b9136d237650f690f835c915f461c55804a87",
+    "3fd4b6d2d529288b1e2516d743b7b3fa0298fe15a50ec390974688fcb6a6bb99",
+    "70f04c09f4e1415a8e8901649228a34a51c6f3cb7fa3281fc94f436350f4c0b1",
+    "7f6428c9cdb056ac2a6dee971d0a7d304cf4a5e96f5bd7b83ef16246f318cdea",
+    "ca2bf5cf6ab626b8aa1031ea3ed8ffa0691f6381d42f0bcc48331fb3f85b16b7",
+    "06370b4cea8e9a54970cc6764d0a306c213dfd5607aa8285dea8e6483e641883",
+    "1b97caee1bac850f5c3f24439ee77fe560687691d5991c5f33eb620d296b6e09",
+    "b08886384e976418c8a4ede674ea5250d0731cbcc15ad1f11ad42766416ea4ad",
+    "635638494bc61f8d252abde0a994cfd6014fa1b38f0fe8b71b6ac3926015d28d",
+    "0fbaf1958c89ff1dd2697efc246e94f62143a4f51c7a3f8535f2b0a0dac1b44b"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "L",
+        "Jin Dynasty",
+        ""
+      ],
+      [
+        "L",
+        "Korean",
+        ""
+      ],
+      [
+        "L",
+        "Goryeo",
+        ""
+      ]
+    ],
+    "2": [],
+    "3": [
+      [
+        "P",
+        "Sherman Lee",
+        ""
+      ]
+    ],
+    "4": [],
+    "5": [],
+    "6": [
+      [
+        "P",
+        "Shen Zhou",
+        ""
+      ]
+    ],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [
+      [
+        "P",
+        "Wang Yuan",
+        ""
+      ],
+      [
+        "L",
+        "Qiantang",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "P",
+        "Ni Zan",
+        ""
+      ]
+    ],
+    "12": [
+      [
+        "P",
+        "Wang Meng",
+        ""
+      ]
+    ],
+    "13": [],
+    "14": [
+      [
+        "P",
+        "Wang Fu",
+        ""
+      ],
+      [
+        "P",
+        "Gongyi",
+        ""
+      ]
+    ],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 735,
+      "output": 148,
+      "cost_upper_cny": 0.002654
+    }
+  ]
+}

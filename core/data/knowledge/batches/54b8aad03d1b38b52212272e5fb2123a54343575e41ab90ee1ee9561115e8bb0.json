@@ -1,0 +1,248 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "bb891432fda57d1c9a7c503b656fa28c69979c4503552bdf6a77d7b1e9af971c",
+    "967b6bcd855ff66d9e742ff1081997d1042f0602670c1d0863c8823781dac6ae",
+    "52160670ee70e2743d52c4d253e88ca307496ca0f4eba1fd76120d9e1331a52f",
+    "5d0f636881eaf2287f96f83c34a668eac882c8e2680f6424a2fb380e93f23bc2",
+    "2742b00a639b2ecb9dd1c282804adc5b10ddd9df46b5cf5f5b65ad9d8a5b8635",
+    "5d5d5dd221a9ed438cffd496b8725c3229857611366984b3ca4647746a75ca43",
+    "b76cdcade98c17e33c5371398b1dfc2e940c2abaae494c16dc9b63fca872f469",
+    "0fd1036623dcc1d19b01254b5fef8c2a0ea56f315d4962ed220be7a43cf3b8c8",
+    "132fd4fccf1b1b526b7bea3edaf8feb74ba880ecdfd6a79d6d8217ff32920369",
+    "f2afbc50c06cec816f2166b6fc901a8b29ca0d32a5dfbc683c1b0cb539dd3e83",
+    "58b88cfba386d77cc25b8666f3dc274f16db49c207ac1cf1f938dbba79abc297"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Chang E",
+        "嫦娥"
+      ],
+      [
+        "P",
+        "Yi",
+        "羿"
+      ],
+      [
+        "L",
+        "moon",
+        ""
+      ],
+      [
+        "L",
+        "Broad Cold Palace",
+        "广寒宫"
+      ],
+      [
+        "L",
+        "Guanghan gong",
+        "广寒宫"
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Ci Fei",
+        "次非"
+      ],
+      [
+        "L",
+        "Yangzi River",
+        "扬子江"
+      ],
+      [
+        "L",
+        "Korean",
+        ""
+      ],
+      [
+        "L",
+        "Goryeo",
+        "高丽"
+      ]
+    ],
+    "2": [
+      [
+        "S",
+        "The Eight Immortals Crossing the Ocean",
+        "八仙过海"
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Jin dynasty",
+        ""
+      ]
+    ],
+    "4": [],
+    "5": [
+      [
+        "L",
+        "Central Asian",
+        ""
+      ],
+      [
+        "L",
+        "Sogdian",
+        ""
+      ],
+      [
+        "L",
+        "northern China",
+        ""
+      ],
+      [
+        "L",
+        "Jin",
+        ""
+      ],
+      [
+        "L",
+        "Yuan",
+        ""
+      ],
+      [
+        "P",
+        "Wu",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "L",
+        "Shanxi province",
+        "山西"
+      ],
+      [
+        "L",
+        "Hezhong",
+        "河中"
+      ],
+      [
+        "P",
+        "Ma Gouyu",
+        "马狗玉"
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Zhang Zhigao",
+        "张志高"
+      ],
+      [
+        "L",
+        "Jinling",
+        "金陵"
+      ],
+      [
+        "L",
+        "Nanjing",
+        "南京"
+      ],
+      [
+        "L",
+        "southeast China",
+        ""
+      ],
+      [
+        "L",
+        "northern part of China",
+        ""
+      ],
+      [
+        "P",
+        "Khitan",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Tang Wanheng",
+        "汤万亨"
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Shen Zhou",
+        "沈周"
+      ],
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "C",
+        "literati",
+        ""
+      ],
+      [
+        "P",
+        "Wang Yuan",
+        "王渊"
+      ],
+      [
+        "P",
+        "Yun Shouping",
+        "恽寿平"
+      ],
+      [
+        "S",
+        "Peonies",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "Shen Zhou",
+        "沈周"
+      ],
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "L",
+        "eastern China",
+        ""
+      ],
+      [
+        "C",
+        "Wu School",
+        "吴门画派"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1570,
+      "output": 398,
+      "cost_upper_cny": 0.006324
+    }
+  ]
+}

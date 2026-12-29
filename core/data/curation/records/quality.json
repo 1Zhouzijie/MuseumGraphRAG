@@ -1,0 +1,75 @@
+{
+  "records": 2645,
+  "snapshot_sha256": "6ce1e7e9d9babf41387b88b6f0724c56bfb1b323a62911e0cd790ffc3896ae18",
+  "vertices": {
+    "Artwork": 2645,
+    "Creator": 227,
+    "Exhibition": 276,
+    "ObjectType": 24,
+    "Technique": 649,
+    "Collection": 22,
+    "TitleAlias": 939,
+    "HistoryMention": 715,
+    "VenueName": 109
+  },
+  "edges": {
+    "CREDITS_CREATOR": 571,
+    "EXHIBITED_IN": 2786,
+    "HAS_TYPE": 2645,
+    "USES_TECHNIQUE": 2645,
+    "IN_COLLECTION": 2645,
+    "PART_OF": 811,
+    "HAS_ALIAS": 1179,
+    "HAS_HISTORY": 1491,
+    "NAMES_VENUE": 489
+  },
+  "nodes": 5606,
+  "relations": 15262,
+  "base_checks_on_original_terms": {
+    "targeted_records_checked": 13,
+    "shared_exhibition_ids": [
+      310119,
+      395234
+    ],
+    "shared_creator_id": 22133,
+    "related_object_accessions": [
+      "1942.233",
+      "1952.510",
+      "1957.48"
+    ]
+  },
+  "creator_groups": 2,
+  "source_checks": {
+    "Artwork": 2645,
+    "Exhibition": 2786,
+    "Creator": 571
+  },
+  "counts": {
+    "terms": 2645,
+    "tagged": 2645,
+    "remapped": 260,
+    "aliases": 1205,
+    "new": 1179,
+    "all": 1492,
+    "nonempty": 1491,
+    "only_legacy": 171,
+    "only_legacy_rows": 324,
+    "legacy_candidate_only": 115
+  },
+  "history_status": {
+    "candidate": 971,
+    "review": 520,
+    "empty": 1
+  },
+  "conflicts": 83,
+  "tours": 234,
+  "legacy_unique_nonempty": 643,
+  "provenance_rows": 5487,
+  "with_footnotes": 62,
+  "baseline_forms": 5544,
+  "forms": 6434,
+  "ambiguous_alias_forms": 147,
+  "alias_works": 837,
+  "labels_verified": 18,
+  "original_unchanged_tables": 10
+}

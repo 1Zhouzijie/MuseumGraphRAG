@@ -1,0 +1,180 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "bbddb18c19bd6856c1a66d26522b8c5cc278e1b7451bbe85623d6f2bd7f6b4dd",
+    "19100a5d5c2d836dc32babbdfdd57e69323cc96b81da0e1ad56554047c21a4a1",
+    "b7b5c7753a24c52b8405cb0e20f9177309cb3a9a639b4e2cc303ec9960b6207a",
+    "0b0136a59492d291dcbf3e972101daf3f374e84ddf85d225adb4f6147fb679b4",
+    "41427b2c536693923405e9bde4c382668f0e3fd6257f23de9759c4fd9ee5e55f",
+    "c8049863d57746e0ca9a00e9efbf50438cbf6cac8a83161b064dd53837600e97",
+    "6b70aa84e5224d2b6e54ca0d5e87db2dc45a21c2555b7a52772f988443970911",
+    "9d27e474bbd78ee9977c88651c1a831a25580d538a90e339634530084daf9dc2",
+    "13cc3d2c4e95ad4123793e73e3688a45d423cee7aa547b2588acc9bacb567b9d",
+    "41b0e117cd0f7f6a42b8925776601f6c18f55eb4b5cd281a85a7ba3c0de0ebdd"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Jade Emperor",
+        "玉帝"
+      ],
+      [
+        "P",
+        "Erlang Shen",
+        "二郎神"
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ]
+    ],
+    "1": [],
+    "2": [
+      [
+        "P",
+        "sanguan",
+        "三官大帝"
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Erlang",
+        ""
+      ],
+      [
+        "L",
+        "Mt. Guankou",
+        ""
+      ],
+      [
+        "P",
+        "Gao Yi",
+        ""
+      ],
+      [
+        "S",
+        "Soushan Tu",
+        "搜山圖"
+      ]
+    ],
+    "4": [
+      [
+        "S",
+        "Clearing the Mountains",
+        ""
+      ],
+      [
+        "S",
+        "soushan tu",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "S",
+        "Clearing the Mountains",
+        ""
+      ],
+      [
+        "S",
+        "soushan tu",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Fu",
+        ""
+      ],
+      [
+        "P",
+        "Luo Shihui",
+        ""
+      ],
+      [
+        "P",
+        "Yishan",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "C",
+        "recluse",
+        ""
+      ],
+      [
+        "P",
+        "Du Fu",
+        ""
+      ],
+      [
+        "P",
+        "Fu",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "C",
+        "literati",
+        ""
+      ],
+      [
+        "P",
+        "Fu Baoshi",
+        ""
+      ],
+      [
+        "L",
+        "Nanjing",
+        ""
+      ],
+      [
+        "P",
+        "Yishan",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "S",
+        "Dragon Boat Festival",
+        ""
+      ],
+      [
+        "P",
+        "Yishan",
+        ""
+      ],
+      [
+        "P",
+        "Baoshi",
+        ""
+      ],
+      [
+        "P",
+        "Fu Baoshi",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1466,
+      "output": 526,
+      "cost_upper_cny": 0.00714
+    }
+  ]
+}

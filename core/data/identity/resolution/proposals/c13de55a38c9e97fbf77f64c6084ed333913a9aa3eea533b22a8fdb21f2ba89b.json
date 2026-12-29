@@ -1,0 +1,187 @@
+{
+ "spec": {
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "task": "name9",
+  "system": "任务是跨语言艺术人名匹配。仅依据每一对中文姓名与英文或拼音姓名判断能否互为译名。允许繁简、次序差异、传统转写和可靠别号，不要仅凭同姓、同朝代认同。用 yes、no、unknown 之一。输入没有人物编号、来源与参考答案。逐行输出 JSON {\"rows\":[[序号,\"yes|no|unknown\"]]}，不准漏行。",
+  "data": {
+   "pairs": [
+    [
+     1,
+     "普明（雪窗）",
+     "Puming"
+    ],
+    [
+     2,
+     "王季遷",
+     "C. C. Wang"
+    ],
+    [
+     3,
+     "巨然",
+     "Juran"
+    ],
+    [
+     4,
+     "呂文英",
+     "Lü Wenying"
+    ],
+    [
+     5,
+     "石濤",
+     "Shitao"
+    ],
+    [
+     6,
+     "錢慧安",
+     "Qian Huian"
+    ],
+    [
+     7,
+     "張洪",
+     "Arnold Chang"
+    ],
+    [
+     8,
+     "八大山人",
+     "Bada Shanren"
+    ],
+    [
+     9,
+     "邊壽民",
+     "Bian Shoumin"
+    ],
+    [
+     10,
+     "邊文進",
+     "Bian Wenjin"
+    ],
+    [
+     11,
+     "曹欧",
+     "Cao Ou"
+    ],
+    [
+     12,
+     "陳洪綬",
+     "Chen Hongshou"
+    ],
+    [
+     13,
+     "陳繼儒",
+     "Chen Jiru"
+    ],
+    [
+     14,
+     "陳琦",
+     "Chen Qi"
+    ],
+    [
+     15,
+     "程正揆",
+     "Cheng Zhengkui"
+    ],
+    [
+     16,
+     "褚奐",
+     "Chu Huan"
+    ],
+    [
+     17,
+     "崔子忠",
+     "Cui Zizhong"
+    ],
+    [
+     18,
+     "戴进",
+     "Dai Jin"
+    ]
+   ]
+  },
+  "limit": 580
+ },
+ "result": {
+  "rows": [
+   [
+    1,
+    "unknown"
+   ],
+   [
+    2,
+    "yes"
+   ],
+   [
+    3,
+    "yes"
+   ],
+   [
+    4,
+    "yes"
+   ],
+   [
+    5,
+    "yes"
+   ],
+   [
+    6,
+    "yes"
+   ],
+   [
+    7,
+    "unknown"
+   ],
+   [
+    8,
+    "yes"
+   ],
+   [
+    9,
+    "yes"
+   ],
+   [
+    10,
+    "yes"
+   ],
+   [
+    11,
+    "yes"
+   ],
+   [
+    12,
+    "yes"
+   ],
+   [
+    13,
+    "yes"
+   ],
+   [
+    14,
+    "yes"
+   ],
+   [
+    15,
+    "yes"
+   ],
+   [
+    16,
+    "yes"
+   ],
+   [
+    17,
+    "yes"
+   ],
+   [
+    18,
+    "yes"
+   ]
+  ]
+ },
+ "result_sha": "4a869413c06a1c93a77300d535af3b42688b368681145d2d2bdac9f79f897560",
+ "usage": {
+  "stage": "name9",
+  "model": "deepseek-flash",
+  "input": 331,
+  "output": 95,
+  "cost_upper_cny": 0.001422
+ }
+}

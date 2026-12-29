@@ -1,0 +1,2352 @@
+[
+  {
+    "id": "T001",
+    "scene": "F",
+    "task": "Fcompare",
+    "layer": "常规",
+    "anchors": [
+      95205,
+      149682
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              95205,
+              149682
+            ],
+            [
+              "Painting",
+              "Painting",
+              true
+            ]
+          ],
+          [
+            "before",
+            [
+              95205,
+              149682
+            ],
+            [
+              [
+                1892,
+                1892
+              ],
+              [
+                1300,
+                1399
+              ],
+              "no"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T002",
+    "scene": "F",
+    "task": "Fswitch",
+    "layer": "迁移组合",
+    "anchors": [
+      142279,
+      136506
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "before",
+            [
+              142279,
+              136506
+            ],
+            [
+              [
+                1300,
+                1325
+              ],
+              [
+                -1210,
+                -1190
+              ],
+              "no"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T003",
+    "scene": "C",
+    "task": "Cfind",
+    "layer": "常规",
+    "anchors": [
+      135012
+    ],
+    "clues": {
+      "135012": [
+        "趣闻",
+        "There are six spur marks"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              135012
+            ],
+            "1957.63"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              135012
+            ],
+            "1200s"
+          ],
+          [
+            "type",
+            [
+              135012
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T004",
+    "scene": "F",
+    "task": "Fvia",
+    "layer": "常规",
+    "anchors": [
+      130361,
+      111503
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              130361,
+              111503
+            ],
+            4
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T005",
+    "scene": "C",
+    "task": "Cturn",
+    "layer": "常规",
+    "anchors": [
+      696799,
+      163079
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              696799
+            ],
+            "1945"
+          ],
+          [
+            "year",
+            [
+              163079
+            ],
+            "1000s–1100s"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              696799
+            ],
+            "Print"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              163079
+            ],
+            "glazed porcelain with incised and carved decoration"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T006",
+    "scene": "F",
+    "task": "Fswitch",
+    "layer": "迁移组合",
+    "anchors": [
+      155644,
+      98278
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "joint",
+            [
+              155644,
+              98278
+            ],
+            [
+              311620
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T007",
+    "scene": "E",
+    "task": "Eword",
+    "layer": "常规",
+    "anchors": [
+      159077
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "matches",
+            [
+              159077
+            ],
+            [
+              "Ink on paper",
+              false
+            ]
+          ],
+          [
+            "medium",
+            [
+              159077
+            ],
+            "bronze"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T008",
+    "scene": "C",
+    "task": "Cper",
+    "layer": "常规",
+    "anchors": [
+      160946,
+      543423
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              160946
+            ],
+            "Painting"
+          ],
+          [
+            "type",
+            [
+              543423
+            ],
+            "Calligraphy"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "shows",
+            [
+              160946
+            ],
+            [
+              448467
+            ]
+          ],
+          [
+            "medium",
+            [
+              543423
+            ],
+            "Pair of hanging scrolls; ink on paper"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T009",
+    "scene": "F",
+    "task": "Fcond",
+    "layer": "常规",
+    "anchors": [
+      99395,
+      136668
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "joint",
+            [
+              99395,
+              136668
+            ],
+            [
+              309887
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T010",
+    "scene": "E",
+    "task": "Eempty",
+    "layer": "常规",
+    "anchors": [
+      159729
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              159729
+            ],
+            [
+              3,
+              null,
+              null
+            ]
+          ]
+        ],
+        "refusal": true
+      }
+    ]
+  },
+  {
+    "id": "T011",
+    "scene": "F",
+    "task": "Fcompare",
+    "layer": "常规",
+    "anchors": [
+      159142,
+      137218
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              159142,
+              137218
+            ],
+            [
+              "Metalwork",
+              "Sculpture",
+              false
+            ]
+          ],
+          [
+            "before",
+            [
+              159142,
+              137218
+            ],
+            [
+              [
+                100,
+                200
+              ],
+              [
+                575,
+                625
+              ],
+              "yes"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T012",
+    "scene": "C",
+    "task": "Cbind",
+    "layer": "常规",
+    "anchors": [
+      147003,
+      137291
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "medium",
+            [
+              147003
+            ],
+            "silver with gilt, incised, and chased decoration"
+          ],
+          [
+            "medium",
+            [
+              137291
+            ],
+            "Jade"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              137291
+            ],
+            "1642–1722"
+          ],
+          [
+            "type",
+            [
+              147003
+            ],
+            "Silver"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T013",
+    "scene": "F",
+    "task": "Fquote",
+    "layer": "常规",
+    "anchors": [
+      151414,
+      111505
+    ],
+    "clues": {
+      "151414": [
+        "简介",
+        "red stripes, the waistband with"
+      ],
+      "111505": [
+        "简介",
+        "Buddha Usnisa Vijaya Dharani Sutra"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              151414
+            ],
+            "1983.25"
+          ],
+          [
+            "number",
+            [
+              111505
+            ],
+            "1929.983"
+          ],
+          [
+            "same",
+            [
+              151414,
+              111505
+            ],
+            [
+              "Sculpture",
+              "Sculpture",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T014",
+    "scene": "F",
+    "task": "Fcond",
+    "layer": "常规",
+    "anchors": [
+      93992,
+      139820
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              93992,
+              139820
+            ],
+            [
+              "Sculpture",
+              "Jade",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T015",
+    "scene": "F",
+    "task": "Fshort",
+    "layer": "常规",
+    "anchors": [
+      151974,
+      113945
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              151974,
+              113945
+            ],
+            2
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T016",
+    "scene": "C",
+    "task": "Csolo",
+    "layer": "常规",
+    "anchors": [
+      145937
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "medium",
+            [
+              145937
+            ],
+            "porcelain painted in polychrome enamels over transparent glaze"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              145937
+            ],
+            "1736–95"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T017",
+    "scene": "F",
+    "task": "Fnone",
+    "layer": "常规",
+    "anchors": [
+      129860,
+      149130
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              129860,
+              149130
+            ],
+            0
+          ]
+        ],
+        "refusal": true
+      }
+    ]
+  },
+  {
+    "id": "T018",
+    "scene": "C",
+    "task": "Cturn",
+    "layer": "常规",
+    "anchors": [
+      159099,
+      135001
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              159099
+            ],
+            "9–23 CE"
+          ],
+          [
+            "year",
+            [
+              135001
+            ],
+            "1100s–1200s"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              159099
+            ],
+            "Metalwork"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              135001
+            ],
+            "Stoneware with slip decoration, Cizhou ware"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T019",
+    "scene": "F",
+    "task": "Fquote",
+    "layer": "常规",
+    "anchors": [
+      161706,
+      94951
+    ],
+    "clues": {
+      "161706": [
+        "趣闻",
+        "Rangzhi was also an expert"
+      ],
+      "94951": [
+        "流传",
+        "Langdon (Lorraine d’Oremieulx Roosevelt"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              161706
+            ],
+            "2000.7"
+          ],
+          [
+            "number",
+            [
+              94951
+            ],
+            "1915.506"
+          ],
+          [
+            "same",
+            [
+              161706,
+              94951
+            ],
+            [
+              "Painting",
+              "Ceramic",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T020",
+    "scene": "E",
+    "task": "Eboth",
+    "layer": "迁移组合",
+    "anchors": [
+      146973
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              146973
+            ],
+            [
+              3,
+              2,
+              false
+            ]
+          ],
+          [
+            "year",
+            [
+              146973
+            ],
+            "Six Dynasties Period (317–581), Northern Qi Dynasty (550–577)"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T021",
+    "scene": "E",
+    "task": "Eword",
+    "layer": "常规",
+    "anchors": [
+      161781
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "matches",
+            [
+              161781
+            ],
+            [
+              "Hanging scroll; ink and color on silk",
+              true
+            ]
+          ],
+          [
+            "medium",
+            [
+              161781
+            ],
+            "Hanging scroll; ink and color on silk"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T022",
+    "scene": "F",
+    "task": "Fcond",
+    "layer": "常规",
+    "anchors": [
+      160140,
+      121904
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              160140,
+              121904
+            ],
+            [
+              "Painting",
+              "Miscellaneous",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T023",
+    "scene": "E",
+    "task": "Eboth",
+    "layer": "迁移组合",
+    "anchors": [
+      134755
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              134755
+            ],
+            [
+              1,
+              1,
+              true
+            ]
+          ],
+          [
+            "year",
+            [
+              134755
+            ],
+            "900s"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T024",
+    "scene": "E",
+    "task": "Eboth",
+    "layer": "迁移组合",
+    "anchors": [
+      148192
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              148192
+            ],
+            [
+              1,
+              1,
+              true
+            ]
+          ],
+          [
+            "year",
+            [
+              148192
+            ],
+            "1662–1722"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T025",
+    "scene": "E",
+    "task": "Ecount",
+    "layer": "常规",
+    "anchors": [
+      153345
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              153345
+            ],
+            [
+              2,
+              2,
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T026",
+    "scene": "C",
+    "task": "Cextend",
+    "layer": "迁移组合",
+    "anchors": [
+      160886,
+      135654
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              160886
+            ],
+            "Painting"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "before",
+            [
+              160886,
+              135654
+            ],
+            [
+              [
+                1871,
+                1874
+              ],
+              [
+                675,
+                725
+              ],
+              "no"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T027",
+    "scene": "C",
+    "task": "Cper",
+    "layer": "常规",
+    "anchors": [
+      134610,
+      95204
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              134610
+            ],
+            "Painting"
+          ],
+          [
+            "type",
+            [
+              95204
+            ],
+            "Painting"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "shows",
+            [
+              134610
+            ],
+            [
+              304517,
+              377849,
+              448467,
+              519277
+            ]
+          ],
+          [
+            "medium",
+            [
+              95204
+            ],
+            "hanging scroll; ink on silk"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T028",
+    "scene": "E",
+    "task": "Ecount",
+    "layer": "常规",
+    "anchors": [
+      134788
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              134788
+            ],
+            [
+              3,
+              2,
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T029",
+    "scene": "E",
+    "task": "Eempty",
+    "layer": "常规",
+    "anchors": [
+      164431
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              164431
+            ],
+            [
+              0,
+              null,
+              null
+            ]
+          ]
+        ],
+        "refusal": true
+      }
+    ]
+  },
+  {
+    "id": "T030",
+    "scene": "C",
+    "task": "Csolo",
+    "layer": "常规",
+    "anchors": [
+      132919
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "medium",
+            [
+              132919
+            ],
+            "Album of twelve leaves; ink or ink and light color on paper"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              132919
+            ],
+            "1684"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T031",
+    "scene": "F",
+    "task": "Fcond",
+    "layer": "常规",
+    "anchors": [
+      135836,
+      132833
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "joint",
+            [
+              135836,
+              132833
+            ],
+            [
+              301895
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T032",
+    "scene": "F",
+    "task": "Fswitch",
+    "layer": "迁移组合",
+    "anchors": [
+      130357,
+      144949
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "before",
+            [
+              130357,
+              144949
+            ],
+            [
+              [
+                1300,
+                1399
+              ],
+              [
+                1736,
+                1795
+              ],
+              "yes"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T033",
+    "scene": "C",
+    "task": "Csolo",
+    "layer": "常规",
+    "anchors": [
+      103186
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "medium",
+            [
+              103186
+            ],
+            "molded terracotta with slip coating"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              103186
+            ],
+            "before 870"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T034",
+    "scene": "E",
+    "task": "Eplace",
+    "layer": "常规",
+    "anchors": [
+      149662
+    ],
+    "clues": {
+      "149662": [
+        "简介",
+        "auspiciously renamed the Yulai (Rain-Coming"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              149662
+            ],
+            "1979.54"
+          ],
+          [
+            "origin",
+            [
+              149662
+            ],
+            [
+              "auspiciously renamed the Yulai (Rain-Coming",
+              "简介",
+              "简介",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T035",
+    "scene": "C",
+    "task": "Cextend",
+    "layer": "迁移组合",
+    "anchors": [
+      97750,
+      130081
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              97750
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "before",
+            [
+              97750,
+              130081
+            ],
+            [
+              [
+                1100,
+                1300
+              ],
+              [
+                1700,
+                1911
+              ],
+              "yes"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T036",
+    "scene": "C",
+    "task": "Cturn",
+    "layer": "常规",
+    "anchors": [
+      151542,
+      160954
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              151542
+            ],
+            "1271–1368"
+          ],
+          [
+            "year",
+            [
+              160954
+            ],
+            "1271–1368"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              160954
+            ],
+            "Metalwork"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              151542
+            ],
+            "stoneware with slip coating, turquoise glaze and painted underglaze decoration"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T037",
+    "scene": "E",
+    "task": "Eempty",
+    "layer": "常规",
+    "anchors": [
+      703303
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              703303
+            ],
+            [
+              1,
+              null,
+              null
+            ]
+          ]
+        ],
+        "refusal": true
+      }
+    ]
+  },
+  {
+    "id": "T038",
+    "scene": "E",
+    "task": "Eplace",
+    "layer": "常规",
+    "anchors": [
+      163105
+    ],
+    "clues": {
+      "163105": [
+        "书目",
+        "Sirén, and Ellen Johnston Laing"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              163105
+            ],
+            "2004.1"
+          ],
+          [
+            "origin",
+            [
+              163105
+            ],
+            [
+              "Sirén, and Ellen Johnston Laing",
+              "书目",
+              "题名",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T039",
+    "scene": "E",
+    "task": "Eempty",
+    "layer": "常规",
+    "anchors": [
+      162091
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              162091
+            ],
+            [
+              2,
+              null,
+              null
+            ]
+          ]
+        ],
+        "refusal": true
+      }
+    ]
+  },
+  {
+    "id": "T040",
+    "scene": "F",
+    "task": "Fvia",
+    "layer": "常规",
+    "anchors": [
+      144921,
+      140174
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              144921,
+              140174
+            ],
+            4
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T041",
+    "scene": "C",
+    "task": "Cper",
+    "layer": "常规",
+    "anchors": [
+      132954,
+      134979
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              132954
+            ],
+            "Furniture and woodwork"
+          ],
+          [
+            "type",
+            [
+              134979
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              132954
+            ],
+            "huali (ptero-carpus indicus [Burmese or East Indian Rosewood])"
+          ],
+          [
+            "shows",
+            [
+              134979
+            ],
+            [
+              214036
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T042",
+    "scene": "F",
+    "task": "Fcompare",
+    "layer": "常规",
+    "anchors": [
+      160723,
+      168196
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              160723,
+              168196
+            ],
+            [
+              "Painting",
+              "Jade",
+              false
+            ]
+          ],
+          [
+            "before",
+            [
+              160723,
+              168196
+            ],
+            [
+              [
+                1583,
+                1593
+              ],
+              [
+                -2000,
+                -1700
+              ],
+              "no"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T043",
+    "scene": "E",
+    "task": "Eword",
+    "layer": "常规",
+    "anchors": [
+      149956
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "matches",
+            [
+              149956
+            ],
+            [
+              "Handscroll; ink and color on silk",
+              true
+            ]
+          ],
+          [
+            "medium",
+            [
+              149956
+            ],
+            "Handscroll; ink and color on silk"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T044",
+    "scene": "E",
+    "task": "Eboth",
+    "layer": "迁移组合",
+    "anchors": [
+      151077
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              151077
+            ],
+            [
+              3,
+              2,
+              false
+            ]
+          ],
+          [
+            "year",
+            [
+              151077
+            ],
+            "25–220 CE"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T045",
+    "scene": "E",
+    "task": "Eplace",
+    "layer": "常规",
+    "anchors": [
+      125995
+    ],
+    "clues": {
+      "125995": [
+        "简介",
+        "deep olive-green tone, and potters fully exploited the"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              125995
+            ],
+            "1948.220"
+          ],
+          [
+            "origin",
+            [
+              125995
+            ],
+            [
+              "deep olive-green tone, and potters fully exploited the",
+              "简介",
+              "题名",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T046",
+    "scene": "C",
+    "task": "Cbind",
+    "layer": "常规",
+    "anchors": [
+      140170,
+      98644
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "medium",
+            [
+              140170
+            ],
+            "porcelain with underglaze cobalt blue and molded decoration"
+          ],
+          [
+            "medium",
+            [
+              98644
+            ],
+            "Wood, ivory, bone, gut"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              140170
+            ],
+            "1300s"
+          ],
+          [
+            "type",
+            [
+              98644
+            ],
+            "Musical Instrument"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T047",
+    "scene": "C",
+    "task": "Cextend",
+    "layer": "迁移组合",
+    "anchors": [
+      146840,
+      134923
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              146840
+            ],
+            "Jade"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "before",
+            [
+              146840,
+              134923
+            ],
+            [
+              [
+                1736,
+                1795
+              ],
+              [
+                1127,
+                1279
+              ],
+              "no"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T048",
+    "scene": "C",
+    "task": "Cfind",
+    "layer": "常规",
+    "anchors": [
+      135020
+    ],
+    "clues": {
+      "135020": [
+        "简介",
+        "bamboo cages furnished with precious porcelain feeders is"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              135020
+            ],
+            "1957.70"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              135020
+            ],
+            "960–1279"
+          ],
+          [
+            "type",
+            [
+              135020
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T049",
+    "scene": "C",
+    "task": "Cfind",
+    "layer": "常规",
+    "anchors": [
+      170516
+    ],
+    "clues": {
+      "170516": [
+        "简介",
+        "Peddlers snap up a cartload"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              170516
+            ],
+            "2012.99"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              170516
+            ],
+            "2011"
+          ],
+          [
+            "type",
+            [
+              170516
+            ],
+            "Painting"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T050",
+    "scene": "E",
+    "task": "Eword",
+    "layer": "常规",
+    "anchors": [
+      76526
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "matches",
+            [
+              76526
+            ],
+            [
+              "Ink on paper",
+              false
+            ]
+          ],
+          [
+            "medium",
+            [
+              76526
+            ],
+            "Stoneware with pale green (celadon) glaze"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T051",
+    "scene": "F",
+    "task": "Fswitch",
+    "layer": "迁移组合",
+    "anchors": [
+      148383,
+      139448
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "joint",
+            [
+              148383,
+              139448
+            ],
+            [
+              304561
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T052",
+    "scene": "C",
+    "task": "Cextend",
+    "layer": "迁移组合",
+    "anchors": [
+      164434,
+      125990
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              164434
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "before",
+            [
+              164434,
+              125990
+            ],
+            [
+              [
+                800,
+                899
+              ],
+              [
+                1271,
+                1368
+              ],
+              "yes"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T053",
+    "scene": "C",
+    "task": "Cbind",
+    "layer": "常规",
+    "anchors": [
+      152552,
+      126003
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "medium",
+            [
+              152552
+            ],
+            "hanging scroll, ink and color on paper"
+          ],
+          [
+            "medium",
+            [
+              126003
+            ],
+            "glazed earthenware"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              152552
+            ],
+            "1468"
+          ],
+          [
+            "type",
+            [
+              126003
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T054",
+    "scene": "F",
+    "task": "Fshort",
+    "layer": "常规",
+    "anchors": [
+      149955,
+      149952
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              149955,
+              149952
+            ],
+            2
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T055",
+    "scene": "E",
+    "task": "Ecount",
+    "layer": "常规",
+    "anchors": [
+      130496
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              130496
+            ],
+            [
+              7,
+              7,
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T056",
+    "scene": "F",
+    "task": "Fquote",
+    "layer": "常规",
+    "anchors": [
+      132297,
+      166164
+    ],
+    "clues": {
+      "132297": [
+        "趣闻",
+        "whimsical, often playful style of his watercolor works"
+      ],
+      "166164": [
+        "趣闻",
+        "an extraordinary vision that is deep and broad"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              132297
+            ],
+            "1954.781"
+          ],
+          [
+            "number",
+            [
+              166164
+            ],
+            "2008.13"
+          ],
+          [
+            "same",
+            [
+              132297,
+              166164
+            ],
+            [
+              "Painting",
+              "Painting",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T057",
+    "scene": "E",
+    "task": "Ecount",
+    "layer": "常规",
+    "anchors": [
+      160139
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              160139
+            ],
+            [
+              2,
+              1,
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T058",
+    "scene": "C",
+    "task": "Cturn",
+    "layer": "常规",
+    "anchors": [
+      154735,
+      140252
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              154735
+            ],
+            "1700s"
+          ],
+          [
+            "year",
+            [
+              140252
+            ],
+            "206 BCE–220 CE"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              140252
+            ],
+            "Sculpture"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              154735
+            ],
+            "porcelain with mottled blue glaze"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T059",
+    "scene": "E",
+    "task": "Eplace",
+    "layer": "常规",
+    "anchors": [
+      136411
+    ],
+    "clues": {
+      "136411": [
+        "简介",
+        "Song attribution is, nevertheless, questionable"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              136411
+            ],
+            "1960.278"
+          ],
+          [
+            "origin",
+            [
+              136411
+            ],
+            [
+              "Song attribution is, nevertheless, questionable",
+              "简介",
+              "简介",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T060",
+    "scene": "F",
+    "task": "Fnone",
+    "layer": "常规",
+    "anchors": [
+      374725,
+      162869
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              374725,
+              162869
+            ],
+            0
+          ]
+        ],
+        "refusal": true
+      }
+    ]
+  }
+]

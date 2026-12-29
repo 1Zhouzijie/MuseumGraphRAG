@@ -1,0 +1,108 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "5f65ac160f3fcb819a8d569200d192bb318b78959285a658f1f947148351287d",
+    "452af7509b498a5d61ba87faf4dbaedbd842400b07004e5ca3b34a438ed47d53",
+    "4fea8c6caf2a4d0967fa315d419b4cd105aaec8edbb67d67df46b70b41ab9f76",
+    "2249e62674c5e23313293e273d30588a94ecc84b7794cfeb8b7f89dfb3ad3177",
+    "eb5944f65da1471f712d7c615a946283dbd4fb62e2c75b9048ad2bb0c00ee5d1",
+    "a483738f8e4c70a1db43d543c79a2fb4f3d2d416e6285de4ccc363a89da16479",
+    "12ca25c85b66b247792ffa66e9f2c21a28cca050e87b38f0dd38e5adc1ebb8e3",
+    "30acc7d3914f161a79c06732259e6c02aeefaffc4481378038c17459429f37ef",
+    "ffc5ecc642cf856275adff8e243e719c8b96208efffe442b6592791ea17b1ddd",
+    "abe7f2c2b5cb102e7304f7db039183819046e67df08f8cedfb69f0a024653335",
+    "b17413659bfd51682b993669ad9281e0e9ee9ea76c749d731c51dbf35ea036fa",
+    "476ba3aa2c32867e1209fa766e51a4db9716108e3d3441bc3bcbe8b18340dff0",
+    "d46d06711b1116449f22af2b64c2c28aa34fb91a38c489275ce6aa4c02de3495",
+    "9a47df254925fd2cd52fc6fd89c83b569f42f9b451ea64bff285df3de162f0af",
+    "8770694c5678d7ebbf2cb963e59077a54bf08de32d8622979e7c0ea555c527c6",
+    "ff094527a18a963f7d79922c23f6e8c5c82df6265669636c6faaf122e96c8161"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "P",
+        "Yan Wenliang",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Pan Tianshou",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Qi Baishi",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Shi Lu",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "He Shanqing",
+        ""
+      ]
+    ],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [
+      [
+        "P",
+        "He Shanqing",
+        ""
+      ]
+    ],
+    "10": [],
+    "11": [
+      [
+        "P",
+        "He Shanqing",
+        ""
+      ]
+    ],
+    "12": [
+      [
+        "P",
+        "He Shanqing",
+        ""
+      ]
+    ],
+    "13": [],
+    "14": [
+      [
+        "P",
+        "Liang Qichao",
+        ""
+      ]
+    ],
+    "15": [
+      [
+        "L",
+        "West Lake",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 720,
+      "output": 140,
+      "cost_upper_cny": 0.00256
+    }
+  ]
+}

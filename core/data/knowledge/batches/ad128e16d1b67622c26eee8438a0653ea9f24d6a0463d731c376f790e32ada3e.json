@@ -1,0 +1,200 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "09a8df143ab2faa9f52ad002b964b6f0e759485999a88c9bdc14d27b3e63392d",
+    "89b8d182f77278d992e2085bd6dc46db3c512983fcd752507e232c76174f8943",
+    "4426ca062cd34cd2fac44e1fad2f9a32dc4d3b1d7ccf1144aba1845d97fb84b0",
+    "aeecbcaedc14355bcd9d4c89c206e4728138880a064c059bfca81c9c0bb5cfb6",
+    "7194f0a062b87937370ec22a08d57254ed5a7d5eb600350ffa97936bbd747ed9",
+    "09ed1c3a4463b8143593eebebc6e6f4bea6b948087b9e682e4b72ccd65474c15",
+    "c5b81d89aaab57bbc98a1751daa065e208f8c43237e9a3241d68f61c96d62225",
+    "b709a2fee5bda4c13f490a34c2aae720b28550a58d16675af0790f9e287671a3",
+    "86c06e190632ce462c399adc47bae08b3fae349ef650cae3ae39d56920e8f1eb",
+    "4cd875fc815ac30e00fa2c569091638f994615ba9a5fddb033c8bafe59972789"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [
+      [
+        "L",
+        "Persia",
+        ""
+      ],
+      [
+        "L",
+        "Iran",
+        ""
+      ],
+      [
+        "L",
+        "Afghanistan",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Xiao Yuncong",
+        ""
+      ],
+      [
+        "L",
+        "Nanjing",
+        ""
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ],
+      [
+        "L",
+        "Jiangnan",
+        ""
+      ],
+      [
+        "P",
+        "Xiao",
+        ""
+      ],
+      [
+        "L",
+        "Shanghai",
+        ""
+      ],
+      [
+        "P",
+        "Li Yufen",
+        ""
+      ],
+      [
+        "P",
+        "Wu Hufan",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Zha Shibiao",
+        ""
+      ],
+      [
+        "L",
+        "Anhui province",
+        ""
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ],
+      [
+        "L",
+        "Jiangnan",
+        ""
+      ],
+      [
+        "L",
+        "Yangzi delta",
+        ""
+      ],
+      [
+        "S",
+        "Peach Blossom Spring"
+      ],
+      [
+        "L",
+        "Wulin",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Zha Shibiao",
+        ""
+      ],
+      [
+        "L",
+        "Jiangnan",
+        ""
+      ],
+      [
+        "L",
+        "Wuling",
+        ""
+      ],
+      [
+        "S",
+        "Peach Blossom Spring"
+      ],
+      [
+        "C",
+        "hermits"
+      ]
+    ],
+    "7": [
+      [
+        "L",
+        "Jiangsu province",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "L",
+        "Hemudu culture",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Jiangsu province",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "L",
+        "Hemudu culture",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "L",
+        "Jiangsu province",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "L",
+        "Hemudu culture",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1580,
+      "output": 295,
+      "cost_upper_cny": 0.00552
+    }
+  ]
+}

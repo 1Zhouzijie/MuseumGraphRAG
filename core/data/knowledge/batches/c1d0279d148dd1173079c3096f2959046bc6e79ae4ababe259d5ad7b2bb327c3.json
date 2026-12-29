@@ -1,0 +1,54 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "79bfe3f219309203d530c6277a8cb6059b919f3ce18d4c01645cfab19d7ceca8",
+    "2928b3e73bfa671ee60018b7b9533137fed1816c3ae9b480a4249000e92c51bd",
+    "874d926b4bd8a20444fc2f8c82faba4b15ba3f49f138b0dd5d24a1baecefbf3b",
+    "e4d1af9061b6500a13bfcc45a20cdc5c2a145f87ab5c7aa90b294496c3394ad9",
+    "df462a49cbcb4338e7111a36fbf0f511c0dfb91264451e6945849e29493abaa5",
+    "feb4b60afb9e771829419cf61db43ca66ce1482895d6ed092fcd44bc484fb4dc",
+    "aa8a42e21a857a4ae1b2aa5442bfcfc7d12501e80fc66b3377c4891599fc5336",
+    "f5c0987838018514812fb13a3791e31da2d0376da4e3dd702ef4d42d8bf95dc3",
+    "a0014faa1b4429ba3673b2859db48b7962dff4c5961672d0d9e58a6bae1b1b62",
+    "e4f5a65acd9ffa94e4c6028f5c8a27b4f0e001641cb4a13940a00a73e83067d8",
+    "d75b5998f799c01ba69d56bf467c57fece17b696d47da7b535fb3ca18f4f27f5",
+    "eb76b72cfa56fd25ae79dbcd82650e377aa7974696ad9baf18073d0e62c51523",
+    "d378dd5e8be97bfd48995ea479bcba4548f662a20ece72187a494e4fd481cf06",
+    "abfe632e966bfbcd440d1c0b21ea0f8e14f325f3396e7f391ffd740fbd3107b4",
+    "9f9d11dbfe84e043920d1f5aeef847e611e4fbaf809b8e50de8fe1457beb6e18",
+    "01e0fafdb570d23fc99388ae1b82302685c3796b886f2bfc75081fb01d8137dd"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 734,
+      "output": 72,
+      "cost_upper_cny": 0.002044
+    }
+  ]
+}

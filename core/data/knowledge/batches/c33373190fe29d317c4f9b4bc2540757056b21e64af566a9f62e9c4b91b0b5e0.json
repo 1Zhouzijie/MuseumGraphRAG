@@ -1,0 +1,144 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "e3a7f6604a45b4d1940cb4f2b5a1f1b7c7baca55f0f2c9d4acdb448f397257dc",
+    "3ed31858ed77f12b715fda831495cde2766338ff4839c075be9c8fc5e99fdb47",
+    "d0639771fb2d6a3ef747bce8c11c1453f6dbf45cc8a1d35bcc73d1a36ed91a52",
+    "04b5982a62941613ca5d312d7393ae39b7a5de8f574d267d475cf6893e1160ab",
+    "b6a8b2bda4ef3e0655b0bdaa4cd25f9a9830281b6c5a1827f8b1178a711a61a3",
+    "3bff8baa7e53cc170b240e34c35d0e9ce368b56d3909ea6f038afd8f94968777",
+    "b484561b78f863568b5835ccb88ca4d808d689bb64e1b1cca2b2a6aae5f159a7",
+    "a342b0801d2a597445156d30c1dfe8db4a1cb9357b1096a7982646619bfb0492",
+    "fe726aa31fc86d45929847f71eab56a3abe3b222d2c9c17c3aa6dcdf2e2165d0",
+    "0b8b13ed80af5ad2eaadc5ba6c87377b7b269eeaa9dd9ad74764763d7d3ed0c8"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "C",
+        "literati",
+        ""
+      ],
+      [
+        "C",
+        "literati studio",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "L",
+        "Jizhou",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "L",
+        "Xi'an",
+        ""
+      ]
+    ],
+    "4": [],
+    "5": [
+      [
+        "P",
+        "Yunfeng Miaogao",
+        ""
+      ],
+      [
+        "P",
+        "Du Fu",
+        "杜甫"
+      ],
+      [
+        "P",
+        "Du [Fu]",
+        ""
+      ],
+      [
+        "C",
+        "Chan",
+        ""
+      ],
+      [
+        "C",
+        "Zen",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "C",
+        "Tibetan Buddhism",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "C",
+        "Chan Buddhist",
+        ""
+      ],
+      [
+        "C",
+        "Chan",
+        ""
+      ],
+      [
+        "P",
+        "Xuzhou Pudu",
+        ""
+      ],
+      [
+        "L",
+        "Wanshou",
+        ""
+      ],
+      [
+        "L",
+        "Lin'an",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "S",
+        "summons of the soul",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Bai Juyi",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1585,
+      "output": 425,
+      "cost_upper_cny": 0.00657
+    }
+  ]
+}

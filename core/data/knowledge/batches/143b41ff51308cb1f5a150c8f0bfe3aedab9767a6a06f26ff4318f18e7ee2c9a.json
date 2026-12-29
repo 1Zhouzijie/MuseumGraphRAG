@@ -1,0 +1,123 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "b3f2003eec1593be0aa0e60a3f75ecb30aade41d3ae0cc1fd5bfd32128799a82",
+    "ff1390553f800fc1064f0ce92ba9b6d0557f9985bb9392164a95f9f7c1fde946",
+    "0b299465f703a734166ab348e2fa50f9d7f23faabf3c1b14bcb7897e6d773038",
+    "8b47888df0eb6b83eb6e72410508256947e8b30f7899a6d1d19413fadb70e76e",
+    "27fc89d44666cc1a833acf11d6dd6661f586d3bbe515eec94cdd87a83cd34feb",
+    "9f7d6d84377915df9638fe330f5bc70abc60faf4fc545ab22725c5e47b3b399e",
+    "a5bbac6fbad26ce21b15bd6a9f53342101463fd2d1f8535fb024da63d4ad3d7f",
+    "070fb660b739ea724776fa982266327819ad0f73676d903edb47b41cbb0432ae",
+    "db26ee28acd8e87b280f694c714adfd1ca8b2983d9785c394a63f1311f427cc2",
+    "9a6ee17bbfa695a27fcaeccedfc6ad59dca1d3746f91215e2cb2a8d005dfe049",
+    "f33df066ed08ee43f0dafd0c57e99bb5dd5103e232d5099af647044143abe8c4",
+    "2ceedaa1fa453e177aa58398d0ed15461e5d4cf24dac06bbd9ba41c9dbd2e927",
+    "b4adcf78f058538199cc7ccd4dac2584557057b7f909b019d92d5b98fc0dd69a",
+    "0440b1043c68c57a855cef9ce0706359bd274356f25ad2bf6741bb95044d854e",
+    "54c8a1718cc161b2519c6ca4f98fbad1657b3e9fa7a6e68d8684b66967637a16",
+    "c24d5490e5546572435fdd376f859c2599ab5a0a5fa1410148183be8ba425340"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Chen Hongshou",
+        "陈洪绶"
+      ],
+      [
+        "P",
+        "Lin Zhongqing",
+        "林仲清"
+      ]
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "P",
+        "Li Tieguai",
+        "李铁拐"
+      ],
+      [
+        "P",
+        "Liu Haichan",
+        "刘海蟾"
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Li Tieguai",
+        "李铁拐"
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Liu Haichan",
+        "刘海蟾"
+      ]
+    ],
+    "10": [
+      [
+        "L",
+        "Southern China",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "P",
+        "Dailili Shanren",
+        "戴笠笠山人"
+      ]
+    ],
+    "12": [
+      [
+        "L",
+        "Beijing",
+        "北京"
+      ]
+    ],
+    "13": [
+      [
+        "P",
+        "Su Wu",
+        "苏武"
+      ]
+    ],
+    "14": [
+      [
+        "P",
+        "Min Zhen",
+        "闵贞"
+      ]
+    ],
+    "15": [
+      [
+        "P",
+        "Lu Tong",
+        "卢仝"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 749,
+      "output": 191,
+      "cost_upper_cny": 0.003026
+    }
+  ]
+}

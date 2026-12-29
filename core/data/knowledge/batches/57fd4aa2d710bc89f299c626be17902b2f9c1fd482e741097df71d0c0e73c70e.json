@@ -1,0 +1,54 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "e4823f9d65cafc16d1b803acf0ba2728b5728f84e161e33f5daaab28b7c1293b",
+    "f1ba1655a3eb15f99808a7c94ea28cfbd903ae74f81df2e55d5103af2f47b3dc",
+    "1298546369f49e2b1bcf97f4abc06038a928ee3bb4e44068f38b3c859fcb269a",
+    "402d26636d67f6c7c04bf68cd2c1962ab4fc0912ccac75fda5dbc195465b825d",
+    "597c99aa766e8fef5ab24bdbe7d918ee6f10cec650dc1ba643679c8fc2c40388",
+    "d4914e6b916a3cdb75eeb0f497a090d8e7a914fdd332e748571659b958a0ac3a",
+    "7ee74647e0d9ecc70d7c5371a2b191db430bc64b6ce0a6978d2348087cf755c0",
+    "1c53121f510be96c584cb2ed128638f0072c722e99c12cd22abba04cc7c0f610",
+    "b614b60dd9c64d9d110e29213a09bfdf2272db8a9e67803a152f13197d2b512d",
+    "f9346127aea46c04c090039de21781b85794e4cf3520497e2d2a43e370e175bf",
+    "4cf0fb584804eeb443faf9c3b2cd46e99dbe0c47b971378cf50289eb06d4a5b3",
+    "453853df09f610dec0cf644040b6f18ea974317b95bb635e911d7352c0c1d1bc",
+    "b1e4044b95c12c23de5992f029a7b0d62afdc705d76be3b75f674a30224dd323",
+    "d6265256ce7cc083edac1c1da8855473843ca02b5354183affd23d3e167abcc7",
+    "51ac36f87c08a37a834dace9137a834ad4283a73322ef46ae73571c194ee12a3",
+    "31c75ec3492759e71c2655aab0c9e833f82310496d9435eba266182eb458ef65"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [
+      [
+        "C",
+        "Buddhist teaching",
+        ""
+      ]
+    ],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 708,
+      "output": 73,
+      "cost_upper_cny": 0.002
+    }
+  ]
+}

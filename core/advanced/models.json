@@ -1,0 +1,75 @@
+{
+  "rank": {
+    "repo": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+    "revision": "1427fd652930e4ba29e8149678df786c240d8825",
+    "files": {
+      "tokenizer.json": {
+        "size": 17082660,
+        "sha256": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626",
+        "git": "b77624b6c85b399b6d11c581617e579ce832af28"
+      },
+      "config.json": {
+        "size": 891,
+        "sha256": null,
+        "git": "43ac97f1bef372d4f1d30a32f9a84baffcf6575d"
+      },
+      "onnx/model_qint8_arm64.onnx": {
+        "size": 118620017,
+        "sha256": "1825907d6c1a9001ff78124780bbde20a614a8c3df3b63409cf3c72c6fe5c8b4",
+        "git": "b9f0000446786a4e6bca6f26934996fad3ffa991"
+      }
+    }
+  },
+  "nli": {
+    "repo": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli",
+    "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+    "files": {
+      "config.json": {
+        "size": 1032,
+        "sha256": null,
+        "git": "43a6b699feac31f6eda6b77d6d605e7b4ebdb86e"
+      },
+      "onnx/tokenizer.json": {
+        "size": 17082854,
+        "sha256": "b2116c05e7305eea30394284760789681c5b3440dd4cd9a8c77539da68f9e8a6",
+        "git": "419369e455a8cf7dbdeda4d833d3a8dd94a43ea0"
+      },
+      "onnx/model.onnx": {
+        "size": 428127016,
+        "sha256": "79f8cda2b1230585a95ea0514a6f1bd21c5c986ba0529bb3261213a3e195fa6e",
+        "git": "01f59044aeafecc3e70ea01dadd528f1484fc72c"
+      }
+    }
+  },
+  "clip": {
+    "repo": "Xenova/clip-vit-base-patch32",
+    "revision": "6b7c523703ae26e39be4b03774966f8571c7f523",
+    "files": {
+      "config.json": {
+        "size": 4524,
+        "sha256": null,
+        "git": "e79bad158b04c235740f9b2ec320b17f4030f7a5"
+      },
+      "preprocessor_config.json": {
+        "size": 520,
+        "sha256": null,
+        "git": "e0675735fd0052745f2f7b7291e4aa7859389998"
+      },
+      "tokenizer.json": {
+        "size": 2224119,
+        "sha256": null,
+        "git": "bc1f77d20440541dd073ebae6f6c401087c7d34e"
+      },
+      "onnx/text_model_quantized.onnx": {
+        "size": 64504507,
+        "sha256": "73baab855d406190da9faa498cfedf65f15cf309f4cc7385b7b032e6d08e5c3a",
+        "git": "1c70a2c7065d53830fac3b30f4d923a33f1eb16d"
+      },
+      "onnx/vision_model_quantized.onnx": {
+        "size": 89117001,
+        "sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "git": "d8f4999438c55ea8274b397c826d4422248d29d6"
+      }
+    }
+  }
+}

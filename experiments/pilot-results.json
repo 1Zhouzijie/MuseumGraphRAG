@@ -1,0 +1,135 @@
+{
+  "dialogues": 6,
+  "turns": 8,
+  "unique_signatures": 32,
+  "arms": {
+    "A": {
+      "complete": 0,
+      "turns": 0,
+      "cited_turns": 0,
+      "C": 0,
+      "E": 0,
+      "F": 0,
+      "reads": 0,
+      "requests": 8,
+      "input_tokens": 2111,
+      "output_tokens": 92,
+      "tokens": 2203,
+      "failed": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006"
+      ]
+    },
+    "B": {
+      "complete": 0,
+      "turns": 0,
+      "cited_turns": 0,
+      "C": 0,
+      "E": 0,
+      "F": 0,
+      "reads": 0,
+      "requests": 8,
+      "input_tokens": 3311,
+      "output_tokens": 115,
+      "tokens": 3426,
+      "failed": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006"
+      ]
+    },
+    "C": {
+      "complete": 5,
+      "turns": 7,
+      "cited_turns": 7,
+      "C": 2,
+      "E": 2,
+      "F": 1,
+      "reads": 0,
+      "requests": 8,
+      "input_tokens": 4196,
+      "output_tokens": 192,
+      "tokens": 4388,
+      "failed": [
+        "P006"
+      ]
+    },
+    "D": {
+      "complete": 6,
+      "turns": 8,
+      "cited_turns": 8,
+      "C": 2,
+      "E": 2,
+      "F": 2,
+      "reads": 20,
+      "requests": 15,
+      "input_tokens": 8864,
+      "output_tokens": 540,
+      "tokens": 9404,
+      "failed": []
+    },
+    "E": {
+      "complete": 6,
+      "turns": 8,
+      "cited_turns": 8,
+      "C": 2,
+      "E": 2,
+      "F": 2,
+      "reads": 20,
+      "requests": 14,
+      "input_tokens": 8214,
+      "output_tokens": 508,
+      "tokens": 8722,
+      "failed": []
+    }
+  },
+  "paired": {
+    "A-B": {
+      "gained": [],
+      "lost": []
+    },
+    "B-C": {
+      "gained": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005"
+      ],
+      "lost": []
+    },
+    "C-D": {
+      "gained": [
+        "P006"
+      ],
+      "lost": []
+    },
+    "D-E": {
+      "gained": [],
+      "lost": []
+    }
+  },
+  "coverage": {
+    "explicit": {
+      "dialogues": 4,
+      "dense": 0,
+      "dense_exact": 4,
+      "reranked": 3,
+      "hybrid": 4
+    },
+    "clue": {
+      "dialogues": 2,
+      "dense": 0,
+      "dense_exact": 0,
+      "reranked": 2,
+      "hybrid": 2
+    }
+  }
+}

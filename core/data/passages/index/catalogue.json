@@ -1,0 +1,22 @@
+{
+ "records": 2645,
+ "fields": {
+  "题名": 2645,
+  "简介": 1189,
+  "趣闻": 821,
+  "题记": 1054,
+  "流传": 5487,
+  "书目": 6542,
+  "别题": 1205
+ },
+ "texts": 18943,
+ "paragraphs": 2143,
+ "sha": "fdee08b0989153a1e3bbd644ae543bb7055efb2aebff8237f390bbd0755bb21d",
+ "model": "Xenova/multilingual-e5-small",
+ "revision": "761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+ "max_tokens": 192,
+ "dimensions": 384,
+ "npz": "dfdd56f069d0df59e6e62fe1cae307a900082b49dc380f9d95377040afc1fbc1",
+ "raw": "6ce1e7e9d9babf41387b88b6f0724c56bfb1b323a62911e0cd790ffc3896ae18",
+ "legacy": "993aca6580d99024bf5250744e2670d919e97b815a153bfdc112adf679bf966a"
+}

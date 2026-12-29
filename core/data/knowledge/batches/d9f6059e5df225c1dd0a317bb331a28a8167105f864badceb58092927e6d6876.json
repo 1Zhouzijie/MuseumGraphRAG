@@ -1,0 +1,199 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "11d72dc974008dbb788d5af3876cfdc6b59002571faa3234fc8e3f32fd73e3bf",
+    "5b3b27d89130d22daf86ed9c979476952bdf66c60757b80331661918c47505f9",
+    "ec4eec8d37019c381673e8b9455b2066953140e2ec0a73304eb1adfa6035a48c",
+    "515e29710531cadf54379bd3f85136e85187a64e48b3a955d15cfb651175f2fa",
+    "1214d29c382dad122e9570f836af31d26bf290f96efe6e140dd89e63c6b249a9",
+    "d3855ad4ba4e0078f6f1064a5e8844e7d0261434b4ec88c43ed93cedd4fa4754",
+    "1cfa82c3819630f4d04f4c90f8fff111d5fc9f5a629f70771ab0ceabcd10ee44",
+    "14c6081938493fe2a307346c37d48e2bd0d635d1a72de1147ca62e48d8633b3a",
+    "a10b9bb47774ce3de4fedf606b611072a84f0ce3ddc0c6f6bc3fe7aa78b1f478",
+    "00e9b8e4f79ef011a2bdff9faf1801a3861bec67927388c192fa62f2c01a39a0"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Qianlong emperor",
+        "乾隆帝"
+      ],
+      [
+        "P",
+        "Giuseppe Castiglione",
+        "郎世宁"
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Lu Zhi",
+        "陆治"
+      ],
+      [
+        "P",
+        "Wen Zhengming",
+        "文徵明"
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Liu Kuo-sung",
+        "刘国松"
+      ],
+      [
+        "L",
+        "mainland China",
+        "中国大陆"
+      ],
+      [
+        "L",
+        "Taiwan",
+        "台湾"
+      ],
+      [
+        "L",
+        "Taipei",
+        "台北"
+      ],
+      [
+        "S",
+        "Fifth Moon Group",
+        "五月画会"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Lan Ying",
+        "蓝瑛"
+      ],
+      [
+        "P",
+        "Wuyun",
+        "无云"
+      ],
+      [
+        "P",
+        "Zhidun",
+        "支遁"
+      ],
+      [
+        "P",
+        "Xu Xun",
+        "许逊"
+      ],
+      [
+        "P",
+        "Chen Jiru",
+        "陈继儒"
+      ],
+      [
+        "L",
+        "Hangzhou",
+        "杭州"
+      ],
+      [
+        "C",
+        "Chan"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "C",
+        "Daoist"
+      ],
+      [
+        "C",
+        "literatus"
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Li Bai",
+        "李白"
+      ],
+      [
+        "P",
+        "Li Taibai",
+        "李太白"
+      ],
+      [
+        "P",
+        "Li Taibo",
+        "李太白"
+      ]
+    ],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "C",
+        "literati"
+      ],
+      [
+        "C",
+        "literati-officials"
+      ],
+      [
+        "C",
+        "literati studio"
+      ]
+    ],
+    "8": [
+      [
+        "C",
+        "literati"
+      ],
+      [
+        "C",
+        "Daoists"
+      ],
+      [
+        "S",
+        "Seven Sages of the Bamboo Grove",
+        "竹林七贤"
+      ],
+      [
+        "S",
+        "pure conversations",
+        "清谈"
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Shakyamuni",
+        "释迦牟尼"
+      ],
+      [
+        "P",
+        "Chijue Daoching",
+        "觉道清"
+      ],
+      [
+        "L",
+        "Deer Park",
+        "鹿野苑"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1561,
+      "output": 394,
+      "cost_upper_cny": 0.006274
+    }
+  ]
+}

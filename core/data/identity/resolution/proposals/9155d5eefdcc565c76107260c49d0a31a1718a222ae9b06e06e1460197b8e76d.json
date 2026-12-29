@@ -1,0 +1,187 @@
+{
+ "spec": {
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "task": "name9",
+  "system": "任务是跨语言艺术人名匹配。仅依据每一对中文姓名与英文或拼音姓名判断能否互为译名。允许繁简、次序差异、传统转写和可靠别号，不要仅凭同姓、同朝代认同。用 yes、no、unknown 之一。输入没有人物编号、来源与参考答案。逐行输出 JSON {\"rows\":[[序号,\"yes|no|unknown\"]]}，不准漏行。",
+  "data": {
+   "pairs": [
+    [
+     1,
+     "倪瓚",
+     "Ni Zan"
+    ],
+    [
+     2,
+     "彭薇",
+     "Peng Wei"
+    ],
+    [
+     3,
+     "彭勖",
+     "Peng Xu"
+    ],
+    [
+     4,
+     "濮仲謙",
+     "Pu Zhongqian"
+    ],
+    [
+     5,
+     "齊白石",
+     "Qi Baishi"
+    ],
+    [
+     6,
+     "錢杜",
+     "Qian Du"
+    ],
+    [
+     7,
+     "錢榖",
+     "Qian Gu"
+    ],
+    [
+     8,
+     "錢選",
+     "Qian Xuan"
+    ],
+    [
+     9,
+     "仇英",
+     "Qiu Ying"
+    ],
+    [
+     10,
+     "瞿作纯",
+     "Qu Zuochun"
+    ],
+    [
+     11,
+     "任仁發",
+     "Ren Renfa"
+    ],
+    [
+     12,
+     "任預",
+     "Ren Yu"
+    ],
+    [
+     13,
+     "沈周",
+     "Shen Zhou"
+    ],
+    [
+     14,
+     "石銳",
+     "Shi Rui"
+    ],
+    [
+     15,
+     "宋旭",
+     "Song Xu"
+    ],
+    [
+     16,
+     "蘇文南",
+     "Su Wennan"
+    ],
+    [
+     17,
+     "湯萬亨",
+     "Tang Wanheng"
+    ],
+    [
+     18,
+     "唐寅",
+     "Tang Yin"
+    ]
+   ]
+  },
+  "limit": 580
+ },
+ "result": {
+  "rows": [
+   [
+    1,
+    "yes"
+   ],
+   [
+    2,
+    "yes"
+   ],
+   [
+    3,
+    "yes"
+   ],
+   [
+    4,
+    "yes"
+   ],
+   [
+    5,
+    "yes"
+   ],
+   [
+    6,
+    "yes"
+   ],
+   [
+    7,
+    "yes"
+   ],
+   [
+    8,
+    "yes"
+   ],
+   [
+    9,
+    "yes"
+   ],
+   [
+    10,
+    "yes"
+   ],
+   [
+    11,
+    "yes"
+   ],
+   [
+    12,
+    "yes"
+   ],
+   [
+    13,
+    "yes"
+   ],
+   [
+    14,
+    "yes"
+   ],
+   [
+    15,
+    "yes"
+   ],
+   [
+    16,
+    "yes"
+   ],
+   [
+    17,
+    "yes"
+   ],
+   [
+    18,
+    "yes"
+   ]
+  ]
+ },
+ "result_sha": "44dc05fa67bb3638dd622e263892f2f3f37b682fc301473d4ca6a48b394e81a3",
+ "usage": {
+  "stage": "name9",
+  "model": "deepseek-flash",
+  "input": 309,
+  "output": 95,
+  "cost_upper_cny": 0.001378
+ }
+}

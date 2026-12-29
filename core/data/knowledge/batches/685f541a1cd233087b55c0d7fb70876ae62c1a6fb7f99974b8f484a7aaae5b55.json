@@ -1,0 +1,47 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "69b2c8f0eb9a5f2f4b7cb320ef404ee3956f17a69c883254d705314cde07a798",
+    "8d89409743153ae23bcee4bcb73099b5074519a79be443ff3d228ee24248d184",
+    "50dc51460073561ec5890c7d18618947e5e016b5fc8313b47b714e864e05bb2a",
+    "34ed75b3ff75535a1cc88a0273634a91345486fcc0e98e5237633f123fb0936c",
+    "a3a907c4d56e8df6435a540204b7915ed94d36706a4dab50f9dcb4cf25c1005b",
+    "5518776269505d7f90b1f2711ba8793874cc99aca3904cc4e7594fd9616bca58",
+    "247937e41bde71572c4447718a592603112513406c5bffe36a9f81087290a525"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [
+      [
+        "L",
+        "West Lake",
+        "西湖"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Lü Dongbin",
+        "吕洞宾"
+      ],
+      [
+        "P",
+        "Zhongli Quan",
+        "钟离权"
+      ]
+    ],
+    "4": [],
+    "5": [],
+    "6": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 531,
+      "output": 60,
+      "cost_upper_cny": 0.001542
+    }
+  ]
+}

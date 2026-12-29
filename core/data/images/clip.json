@@ -1,0 +1,10 @@
+{
+ "model": "Xenova/clip-vit-base-patch32",
+ "revision": "6b7c523703ae26e39be4b03774966f8571c7f523",
+ "manifest": "cf7c305f1eafddd75ba90d526634a1f5e09c5f3d58dc7c0bce5bd46054d67c24",
+ "sha256": "71721b23f37c1494a698aa7a4e9191e81eb5d6bca501df5b5cc5c1aad8cfca77",
+ "count": 2516,
+ "dim": 512,
+ "licence": "CC0",
+ "pooling": "RGB + center square + bicubic 224, L2, exact cosine"
+}

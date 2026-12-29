@@ -1,0 +1,58 @@
+source_id,canonical_id,rule,explanation
+"album leaf, ink and color on paper",album leaf; ink and color on paper,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+"album leaf, ink and color on silk",album leaf; ink and color on silk,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+"album leaf, ink and color on song paper",album leaf; ink and color on song paper,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+"album leaf, ink and light color on paper",album leaf; ink and light color on paper,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+"album leaf, ink and light color on silk",album leaf; ink and light color on silk,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+"album leaf, ink on paper",album leaf; ink on paper,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+"album leaf, ink on silk",album leaf; ink on silk,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+album leaf: ink and color on paper,album leaf; ink and color on paper,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+album leaf; ink and slight color on silk,album leaf; ink and light color on silk,同义措辞,light color 与 slight color 均记少量淡设色，介质、装裱、数量及可能性限定一致。
+"album of ten leaves, ink and color on paper",album of ten leaves; ink and color on paper,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+album of twelve leaves; ink or ink and slight color on paper,album of twelve leaves; ink or ink and light color on paper,同义措辞,light color 与 slight color 均记少量淡设色，介质、装裱、数量及可能性限定一致。
+bronze with silver inlay,bronze inlaid with silver,同义措辞,inlaid with silver 与 with silver inlay 为同一银镶嵌表述，均未加漆层条件。
+buff stoneware with underglaze slip application and overglaze enamel decoration; cizhou ware,"buff stoneware with underglaze slip application and overglaze enamel decoration, cizhou ware",分隔符,器类、胎色、釉下化妆土、釉上珐琅装饰及窑口均相同。
+cinnabar carved lacquer on wood,carved cinnabar lacquer on wood,语序,木胎、朱砂漆和雕刻工艺均相同，仅 cinnabar 与 carved 语序不同。
+gilt-bronze,gilt bronze,拼写变体,gilt bronze 与 gilt-bronze 仅连字符不同。
+"glazed earthenware, sancai (three-color ware)","glazed earthenware, sancai (three-color) ware",括注,两项同为 glazed earthenware、sancai 和 three-color ware，括号结束位置不同。
+"glazed porcelain, qingbai (""blue-white"") ware","glazed porcelain, qingbai (bluish-white) ware",同义释文,同为施釉瓷及 qingbai ware，括注 blue-white 和 bluish-white 为青白译释变体。
+glazed stoneware; cizhou ware,"glazed stoneware, cizhou ware",分隔符,施釉炻器及磁州窑限定相同，只有窑名前标点不同。
+"handscroll, ink and color on silk",handscroll; ink and color on silk,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+"handscroll, ink and light color on silk",handscroll; ink and light color on silk,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+"handscroll, ink on paper",handscroll; ink on paper,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+handscroll; ink and slight color on paper,handscroll; ink and light color on paper,同义措辞,light color 与 slight color 均记少量淡设色，介质、装裱、数量及可能性限定一致。
+handscroll; ink and slight color on silk,handscroll; ink and light color on silk,同义措辞,light color 与 slight color 均记少量淡设色，介质、装裱、数量及可能性限定一致。
+"hanging scroll, ink and color on paper",hanging scroll; ink and color on paper,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+"hanging scroll, ink and color on silk",hanging scroll; ink and color on silk,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+"hanging scroll, ink and light color on paper",hanging scroll; ink and light color on paper,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+"hanging scroll, ink and light color on silk",hanging scroll; ink and light color on silk,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+"hanging scroll, ink and slight color on paper",hanging scroll; ink and light color on paper,同义措辞,light color 与 slight color 均记少量淡设色，介质、装裱、数量及可能性限定一致。
+"hanging scroll, ink and slight color on silk",hanging scroll; ink and light color on silk,同义措辞,light color 与 slight color 均记少量淡设色，介质、装裱、数量及可能性限定一致。
+"hanging scroll, ink on paper",hanging scroll; ink on paper,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+"hanging scroll, ink on silk",hanging scroll; ink on silk,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+"hanging scroll, ink, color and gold on silk","hanging scroll; ink, color, and gold on silk",并列写法,墨、彩、金三项介质与绢本立轴一致，仅颜色名词单复数、列表逗号不同。
+hanging scroll; ink and slight color on paper,hanging scroll; ink and light color on paper,同义措辞,light color 与 slight color 均记少量淡设色，介质、装裱、数量及可能性限定一致。
+hanging scroll; ink and slight color on silk,hanging scroll; ink and light color on silk,同义措辞,light color 与 slight color 均记少量淡设色，介质、装裱、数量及可能性限定一致。
+"hanging scroll; ink, colors, and gold on silk","hanging scroll; ink, color, and gold on silk",并列写法,墨、彩、金三项介质与绢本立轴一致，仅颜色名词单复数、列表逗号不同。
+"ink on paper, rubbing","rubbing, ink on paper",语序,拓印、墨、纸三项相同，仅将 rubbing 放在句首或句末。
+jade (nephrite),nephrite,材料同义,jade (nephrite) 的括注已明确为软玉，与准确指定 nephrite 的条目等价。
+lacquer on wood with mother-of-pearl inlay,lacquered wood with mother-of-pearl inlay,同义措辞,相同木胎、髹漆、螺钿镶嵌，lacquer on wood 与 lacquered wood 表达相同。
+lead glazed earthenware,earthenware with lead glaze,同义措辞,lead glazed earthenware 与 earthenware with lead glaze 都只记陶器施铅釉。
+multiblock woodcut printed with water-soluble ink,multi-block woodcut printed with water-soluble ink,拼写变体,multi-block 与 multiblock 拼写变化，木刻及水溶性墨条件一致。
+one of four woodblock prints; ink on paper; printed with three woodblocks in shades of black,one of four woodblock prints; ink on paper; printed with three wood blocks in shades of black,拼写变体,wood blocks 与 woodblocks 连写差别；四件之一、三块木版及墨色层次条件均相同。
+polychrome woodblock print; ink and color on paper,multicolor woodblock print; ink and color on paper,同义措辞,multicolor 与 polychrome 在这两条均指纸上墨与设色的多色木版印刷。
+porcelain with copper red glaze,porcelain with copper-red glaze,拼写变体,copper red 与 copper-red 仅连字符不同，均明确属于釉色。
+porcelain with famille rose enamel overglaze decoration,porcelain with famille rose overglaze enamel decoration,语序,相同瓷胎、famille rose 和釉上珐琅装饰，enamel 与 overglaze 词序不同。
+porcelain with famille-verte overglaze enamel decoration,porcelain with famille verte overglaze enamel decoration,拼写变体,famille verte 与 famille-verte 仅连字符不同，釉上珐琅限定一致。
+"porcelain with pale bluish-white glaze, qingbai (""blue-white"") ware","porcelain with pale bluish-white glaze, qingbai ware",括注,两条均明确 pale bluish-white glaze 和 qingbai ware，blue-white 括注重复释义。
+porcelain with red copper glaze,porcelain with copper-red glaze,语序,red copper glaze 与 copper-red glaze 在这两条都指瓷器上的铜红釉，无附加工艺。
+"porcelain, underglaze cobalt-blue decoration",porcelain with underglaze cobalt blue decoration,拼写变体,釉下钴蓝装饰及瓷胎一致，仅 with、逗号与 cobalt-blue 连字符不同。
+"porcelain, with celadon glaze",porcelain with celadon glaze,分隔符,介词 with 前多一逗号，均为瓷胎青釉。
+procelain with wucai (five color) overglaze enamel decoration,porcelain with wucai (five color) overglaze enamel decoration,明显拼写误差,procelain 为 porcelain 字母错位，五彩、釉上珐琅条件完整一致。
+silver gilt with kingfisher feather inlay and semi-precious stones,silver gilt with kingfisher feather inlay and semiprecious stones,拼写变体,semi-precious 与 semiprecious 均为半宝石，鎏金银、翠羽镶嵌等条件一致。
+steatite,soapstone,材料同义,soapstone、steatite 为皂石两种称呼；两条均未另记颜色、加工或附件。
+wood carving,carved wood,同义措辞,carved wood 与 wood carving 在这两个无其他限定的技法词中均表明木雕。
+wood covered with lacquer,lacquered wood,同义措辞,lacquered wood 与 wood covered with lacquer 都只记木上髹漆。
+"woodblock print, ink on paper",woodblock print; ink on paper,分隔符,装裱或印刷形式与材料之间仅逗号、冒号、分号不同，限定条件一致。
+woodcut; oil-based ink on paper,woodcut print; oil-based ink on paper,同义措辞,woodcut print 与 woodcut 在此均指纸上油性墨木刻版画。
+yellowish-green jade with brown markings,yellowish green jade with brown markings,拼写变体,yellowish green 与 yellowish-green 仅连字符不同，同记玉材及褐色斑纹。

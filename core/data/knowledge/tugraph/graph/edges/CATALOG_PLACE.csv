@@ -1,0 +1,693 @@
+SRC_ID,DST_ID,field,surface,quote,method,start
+75573,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368–1644), Zhengde mark and reign (1505–21)",rule,7
+75573,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368–1644), Zhengde mark and reign (1505–21)",rule,25
+76524,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644)",rule,7
+76524,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644)",rule,25
+76525,place:henan,culture[0],Henan,"China, Henan province, Gongxian kilns, Five dynasties (907–60)",rule,7
+83457,place:fujian,culture[0],Fujian,"China, Fujian Province, Southern Song dynasty (1127-1279)",rule,7
+83458,place:fujian,culture[0],Fujian,"China, Fujian province, Southern Song dynasty (1127-1279)",rule,7
+83459,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Southern Song dynasty (1127–1279)",rule,7
+83460,place:henan,culture[0],Henan,"China, Henan province, Western Han dynasty (206 BCE–8 CE)",rule,7
+84460,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1661-1722)",rule,7
+84460,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1661-1722)",rule,25
+93992,place:hebei,culture[0],Hebei,"China, Hebei province, Eastern Wei dynasty (534-550)",rule,7
+94820,place:henan,culture[0],Henan,"China, Henan province, Huangdao kilns, Tang dynasty (618-907)",rule,7
+95178,place:henan,culture[0],Henan,"China, Henan province, Jincun, Eastern Zhou dynasty (770–256 BCE)",rule,7
+97532,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Ming dynasty (1368–1644), Jiajing mark and reign (1522–66)",rule,7
+97532,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Ming dynasty (1368–1644), Jiajing mark and reign (1522–66)",rule,25
+97655,place:changsha,culture[0],Changsha,"China, Hunan province, Changsha, Five dynasties (907-960)",rule,23
+97655,place:hunan,culture[0],Hunan,"China, Hunan province, Changsha, Five dynasties (907-960)",rule,7
+97677,place:hebei,culture[0],Hebei,"China, Hebei, Six Dynasties period (317-581), Northern Qi dynasty (550-577)",rule,7
+98075,place:hebei,culture[0],Hebei,"China, Hebei province, Jin dynasty (1115-1234)",rule,7
+99451,place:zhejiang,culture[0],Zhejiang,"China, Jaixing, Zhejiang province, Yuan dynasty (1271-1368)",rule,16
+101667,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Yongzheng reign (1722–35)",rule,7
+101667,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Yongzheng reign (1722–35)",rule,25
+101681,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Ming dynasty (1368–1644)",rule,7
+103186,place:henan,culture[0],Henan,"China, Henan Province, Anyang, Xiudingsi pagoda, Tang dynasty (618–907)",rule,7
+105407,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Southern Song dynasty (1127-1279)",rule,7
+105881,place:hebei,culture[0],Hebei,"China, Hebei province, northern Xiangtangshan caves, South cave, Northern Qi dynasty (550-577)",rule,7
+107361,place:shaanxi,culture[0],Shaanxi,"China, from a tomb in Xi'an, Shaanxi province, Western Han dynasty (206 BCE–8 CE)",rule,29
+107361,place:xi'an,culture[0],Xi'an,"China, from a tomb in Xi'an, Shaanxi province, Western Han dynasty (206 BCE–8 CE)",rule,22
+107374,place:shaanxi,culture[0],Shaanxi,"China, from a tomb in Xi'an, Shaanxi province, Western Han dynasty (206 BCE–8 CE)",rule,29
+107374,place:xi'an,culture[0],Xi'an,"China, from a tomb in Xi'an, Shaanxi province, Western Han dynasty (206 BCE–8 CE)",rule,22
+107385,place:shaanxi,culture[0],Shaanxi,"China, from a tomb in Xi'an, Shaanxi province, Western Han dynasty (206 BCE–8 CE)",rule,29
+107385,place:xi'an,culture[0],Xi'an,"China, from a tomb in Xi'an, Shaanxi province, Western Han dynasty (206 BCE–8 CE)",rule,22
+107396,place:shaanxi,culture[0],Shaanxi,"China, from a tomb in Xi'an, Shaanxi province, Han dynasty (202 BCE–220 CE)",rule,29
+107396,place:xi'an,culture[0],Xi'an,"China, from a tomb in Xi'an, Shaanxi province, Han dynasty (202 BCE–220 CE)",rule,22
+107407,place:shaanxi,culture[0],Shaanxi,"China, from a tomb in Xi'an, Shaanxi province, Han dynasty (202 BCE–220 CE)",rule,29
+107407,place:xi'an,culture[0],Xi'an,"China, from a tomb in Xi'an, Shaanxi province, Han dynasty (202 BCE–220 CE)",rule,22
+107418,place:shaanxi,culture[0],Shaanxi,"China, from a tomb in Xi'an, Shaanxi province, Western Han dynasty (206 BCE–8 CE)",rule,29
+107418,place:xi'an,culture[0],Xi'an,"China, from a tomb in Xi'an, Shaanxi province, Western Han dynasty (206 BCE–8 CE)",rule,22
+107430,place:shaanxi,culture[0],Shaanxi,"China, from a tomb in Xi'an, Shaanxi province, Han dynasty (202 BCE–220 CE)",rule,29
+107430,place:xi'an,culture[0],Xi'an,"China, from a tomb in Xi'an, Shaanxi province, Han dynasty (202 BCE–220 CE)",rule,22
+111503,place:hebei,culture[0],Hebei,"China, Hebei province, Tang dynasty (618-907)",rule,7
+111515,place:hebei,culture[0],Hebei,"China, Hebei province, Quyang, Northern Song dynasty (960-1127)",rule,7
+111782,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,7
+111782,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,25
+111788,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644–1911), Kangxi mark and period (1662–1722)",rule,7
+111788,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644–1911), Kangxi mark and period (1662–1722)",rule,25
+111790,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli mark and reign (1573-1619)",rule,7
+111790,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli mark and reign (1573-1619)",rule,25
+111793,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1722-35)",rule,7
+111793,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1722-35)",rule,25
+111804,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Ming dynasty (1368–1644), Jiajing mark and reign (1522–66)",rule,7
+111804,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Ming dynasty (1368–1644), Jiajing mark and reign (1522–66)",rule,25
+111813,place:gansu,culture[0],Gansu,"China, Gansu province, Neolithic period",rule,7
+112196,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1722-35)",rule,7
+112196,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1722-35)",rule,25
+112307,place:henan,culture[0],Henan,"China, Henan province, Jincun, Warring States period (475–221 BCE)",rule,7
+112308,place:henan,culture[0],Henan,"China, Henan province, Northern Dynasties period (386–581 CE)",rule,7
+118084,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,7
+118084,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,25
+118087,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,7
+118087,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,25
+118143,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644–1911), Yongzheng mark and reign (1723–35)",rule,7
+118143,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644–1911), Yongzheng mark and reign (1723–35)",rule,25
+119906,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, ""Transitional period,"" Ming dynasty (1368–1644), Chongzhen reign (1628–1644)",rule,7
+119906,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, ""Transitional period,"" Ming dynasty (1368–1644), Chongzhen reign (1628–1644)",rule,25
+120186,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1722-35)",rule,7
+120186,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1722-35)",rule,25
+120209,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Yongzheng mark and reign (1722–35)",rule,7
+120209,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Yongzheng mark and reign (1722–35)",rule,25
+120216,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,7
+120216,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,25
+120300,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi mark and period (1662-1722)",rule,7
+120300,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi mark and period (1662-1722)",rule,25
+121206,place:yunnan,culture[0],Yunnan,"China, Yunnan province, Dali kingdom (938–1253)",rule,7
+121403,place:fujian,culture[0],Fujian,"China, Fujian province, Song dynasty (960-1279)",rule,7
+121414,place:fujian,culture[0],Fujian,"China, Fujian province, Song dynasty (960-1279)",rule,7
+122369,place:henan,culture[0],Henan,"China, Henan province, Yuxian, Juntai, Ming dynasty (1368-1644)",rule,7
+122370,place:henan,culture[0],Henan,"China, Henan province, Yuxian, Juntai, Ming dynasty (1368-1644)",rule,7
+122371,place:henan,culture[0],Henan,"China, Henan province, Yuxian, Juntai, Ming dynasty (1368-1644)",rule,7
+122378,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,7
+122378,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,25
+122379,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,7
+122379,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,25
+122380,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,7
+122380,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,25
+122385,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,7
+122385,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,25
+122386,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen, Qing dynasty (1644–1911), Kangxi period (1662–1722)",rule,7
+122386,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen, Qing dynasty (1644–1911), Kangxi period (1662–1722)",rule,25
+122387,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,7
+122387,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,25
+122388,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,7
+122388,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,25
+122389,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,7
+122389,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,25
+122390,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,7
+122390,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,25
+122391,place:jiangxi,culture[0],Jiangxi,"China, Jingdezhen, Jiangxi province, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,19
+122391,place:jingdezhen,culture[0],Jingdezhen,"China, Jingdezhen, Jiangxi province, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,7
+122393,place:jiangxi,culture[0],Jiangxi,"China, Jingdezhen, Jiangxi province, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,19
+122393,place:jingdezhen,culture[0],Jingdezhen,"China, Jingdezhen, Jiangxi province, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,7
+122412,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi mark and reign (1662–1722)",rule,7
+122412,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi mark and reign (1662–1722)",rule,25
+122413,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi mark and reign (1662-1722)",rule,7
+122413,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi mark and reign (1662-1722)",rule,25
+122414,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi mark and reign (1662-1722)",rule,7
+122414,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi mark and reign (1662-1722)",rule,25
+122417,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1722-35)",rule,7
+122417,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1722-35)",rule,25
+122428,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1661-1722)",rule,7
+122428,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1661-1722)",rule,25
+122429,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1661–1722)",rule,7
+122429,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1661–1722)",rule,25
+122430,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1661-1722)",rule,7
+122430,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1661-1722)",rule,25
+122431,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Ming dynasty (1368–1644)",rule,7
+122439,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and period (1736-95)",rule,7
+122439,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and period (1736-95)",rule,25
+122440,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Ming dynasty (1368–1644)",rule,7
+122443,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Ming dynasty (1368–1644)",rule,7
+122443,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Ming dynasty (1368–1644)",rule,25
+122458,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1723-35)",rule,7
+122458,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1723-35)",rule,25
+122459,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1723-35)",rule,7
+122459,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1723-35)",rule,25
+122460,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1723-35)",rule,7
+122460,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1723-35)",rule,25
+123604,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+123604,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+123608,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Qianlong mark and period (1736-1795)",rule,7
+123608,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Qianlong mark and period (1736-1795)",rule,25
+123609,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Qianlong mark and period (1736-1795)",rule,7
+123609,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Qianlong mark and period (1736-1795)",rule,25
+123610,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and period (1736-95)",rule,7
+123610,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and period (1736-95)",rule,25
+123616,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen, Qing dynasty (1644–1911), Yongzheng mark and period (1723–35)",rule,7
+123616,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen, Qing dynasty (1644–1911), Yongzheng mark and period (1723–35)",rule,25
+123637,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1723-35)",rule,7
+123637,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1723-35)",rule,25
+123641,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Yongzheng mark and reign (1723–35)",rule,7
+123641,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Yongzheng mark and reign (1723–35)",rule,25
+123642,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,7
+123642,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,25
+123643,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,7
+123643,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,25
+123644,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1722-35)",rule,7
+123644,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1722-35)",rule,25
+123645,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Yongzheng reign (1722–35)",rule,7
+123645,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Yongzheng reign (1722–35)",rule,25
+123646,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Yongzheng reign (1723–35)",rule,7
+123646,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Yongzheng reign (1723–35)",rule,25
+123648,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,7
+123648,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,25
+123649,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,7
+123649,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,25
+123650,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,7
+123650,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,25
+123674,place:shanxi,culture[0],Shanxi,"China, Shanxi province, Ming dynasty (1368-1644)",rule,7
+123675,place:shanxi,culture[0],Shanxi,"China, Shanxi province, Ming dynasty (1368-1644)",rule,7
+123947,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,7
+123947,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,25
+125978,place:fujian,culture[0],Fujian,"China, Fujian province, Southern Song dynasty (1127-1279)",rule,7
+126001,place:henan,culture[0],Henan,"China, Henan province, Northern Song dynasty (960-1127)",rule,7
+127950,place:fujian,culture[0],Fujian,"China, Fujian Province, Ming dynasty (1368-1644) - Qing dynasty (1644-1911)",rule,7
+130357,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen, Yuan dynasty (1271–1368)",rule,7
+130357,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen, Yuan dynasty (1271–1368)",rule,25
+130362,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368–1644), Yongle period (1403–24)",rule,7
+130362,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368–1644), Yongle period (1403–24)",rule,25
+130387,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Yongle period (1403-1424)",rule,7
+130387,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Yongle period (1403-1424)",rule,25
+130943,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Xuande mark and reign (1426-1435)",rule,7
+130943,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Xuande mark and reign (1426-1435)",rule,25
+131999,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+131999,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+132000,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1661-1722)",rule,7
+132000,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1661-1722)",rule,25
+132001,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,7
+132001,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,25
+132002,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,7
+132002,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,25
+132003,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,7
+132003,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,25
+132004,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,7
+132004,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,25
+132005,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,7
+132005,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,25
+132006,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,7
+132006,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,25
+132007,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,7
+132007,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,25
+132008,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,7
+132008,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,25
+132009,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,7
+132009,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,25
+132010,place:fujian,culture[0],Fujian,"China, Southern Fujian province, Ming dynasty (1368-1644)",rule,16
+132011,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Song dynasty (960-1279)",rule,7
+132012,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Song dynasty (960-1279)",rule,7
+132013,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Song dynasty (960-1279)",rule,7
+134214,place:hebei,culture[0],Hebei,"China, Hebei province, Chuyang District, Jin dynasty (1115-1234)",rule,7
+134219,place:hebei,culture[0],Hebei,"China, Hebei province, Quyang, Jin dynasty (1115-1234)",rule,7
+134220,place:fujian,culture[0],Fujian,"China, Fujian province, Song dynasty (960-1279)",rule,7
+134221,place:fujian,culture[0],Fujian,"China, Fujian province, Song dynasty (960–1279)",rule,7
+134223,place:henan,culture[0],Henan,"China, Henan province, Yuxian, Jin dynasty (1115-1234) - Yuan dynasty (1271-1368)",rule,7
+134226,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,7
+134226,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,25
+134762,place:henan,culture[0],Henan,"China, Henan Province, Yuxian, Juntai, Ming dynasty (1368–1644)",rule,7
+134790,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Zhengde mark and reign (1506-21)",rule,7
+134790,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Zhengde mark and reign (1506-21)",rule,25
+134794,place:hebei,culture[0],Hebei,"China, Hebei province, northern Xiangtangshan caves, North cave, Northern Qi dynasty (550-577)",rule,7
+134843,place:henan,culture[0],Henan,"China, Henan Province, Baofeng, Qingliangsi, Northern Song dynasty (960-1127)",rule,7
+134861,place:zhejiang,culture[0],Zhejiang,"Southeast China, Zhejiang province, Southern Song dynasty (1127–1279)",rule,17
+134870,place:hangzhou,culture[0],Hangzhou,"China, Hangzhou, Suburban Altar Kiln, Southern Song dynasty (1127-1279)",rule,7
+134891,place:hangzhou,culture[0],Hangzhou,"China, Hangzhou, Suburban Altar Kiln, Southern Song dynasty (1127-1279)",rule,7
+134900,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Yuan dynasty (1271-1368)",rule,7
+134901,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Yuan dynasty (1271-1368)",rule,7
+134902,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Yuan dynasty (1271-1368)",rule,7
+134923,place:hangzhou,culture[0],Hangzhou,"China, Zhejiang province, Hangzhou, Southern Song dynasty (1127-1279)",rule,26
+134923,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Hangzhou, Southern Song dynasty (1127-1279)",rule,7
+134934,place:hebei,culture[0],Hebei,"China, Hebei province, Quyang, Jin dynasty (1115-1234)",rule,7
+134954,place:hebei,culture[0],Hebei,"China, Hebei province, Chuyang district, Jin dynasty (1115-1234)",rule,7
+134966,place:hebei,culture[0],Hebei,"China, Hebei province, Quyang, Northern Song dynasty (960–1127)",rule,7
+134967,place:hebei,culture[0],Hebei,"China, Hebei province, Quyang, Northern Song dynasty (960–1127)",rule,7
+134968,place:hebei,culture[0],Hebei,"China, Hebei province, Quyang, Northern Song dynasty (960–1127)",rule,7
+134979,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang Province, Longquan region, Southern Song dynasty (1127-1279)",rule,7
+134996,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Longquan region, Northern Song dynasty (960-1127)",rule,7
+134997,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Longquan region, Northern Song dynasty (960-1127)",rule,7
+134998,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Longquan region, Northern Song dynasty (960-1127)",rule,7
+134999,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Longquan region, Southern Song dynasty (1127-1279)",rule,7
+135006,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen, Ming dynasty (1368–1644), Xuande mark and period (1426–35)",rule,7
+135006,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen, Ming dynasty (1368–1644), Xuande mark and period (1426–35)",rule,25
+135007,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Chenghua mark and period (1465-1487)",rule,7
+135007,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Chenghua mark and period (1465-1487)",rule,25
+135008,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1573-1620)",rule,7
+135008,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1573-1620)",rule,25
+135009,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1573-1620)",rule,7
+135009,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1573-1620)",rule,25
+135010,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1573-1620)",rule,7
+135010,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1573-1620)",rule,25
+135011,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1573-1620)",rule,7
+135011,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1573-1620)",rule,25
+135012,place:hangzhou,culture[0],Hangzhou,"China, Zhejiang province, Hangzhou, Southern Song dynasty (1127-1279)",rule,26
+135012,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Hangzhou, Southern Song dynasty (1127-1279)",rule,7
+135014,place:hangzhou,culture[0],Hangzhou,"China, Zhejiang province, Hangzhou, Southern Song dynasty (1127-1279)",rule,26
+135014,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Hangzhou, Southern Song dynasty (1127-1279)",rule,7
+135022,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Southern Song Dynasty (1127-1279) - Yuan Dynasty (1271-1368)",rule,7
+135023,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Longquan region, Southern Song dynasty (1127-1279)",rule,7
+136665,place:shaanxi,culture[0],Shaanxi,"China, Shaanxi province, Xi'an, Western Zhou dynasty (c.",rule,7
+136665,place:xi'an,culture[0],Xi'an,"China, Shaanxi province, Xi'an, Western Zhou dynasty (c.",rule,25
+136939,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+136939,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+136940,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+136940,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+136941,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+136941,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+137127,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Longquan region, Yuan dynasty (1271-1368)",rule,7
+137198,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen, Yuan dynasty (1271–1368)",rule,7
+137198,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen, Yuan dynasty (1271–1368)",rule,25
+138015,place:sichuan,culture[0],Sichuan,"China, Sichuan province, Han dynasty (202 BCE–220 CE)",rule,7
+138518,place:shanxi,culture[0],Shanxi,"China, Shanxi province, Northern Song dynasty (960-1127)",rule,7
+138519,place:shanxi,culture[0],Shanxi,"China, Shanxi province, Northern Song dynasty (960-1127)",rule,7
+138520,place:shanxi,culture[0],Shanxi,"China, Shanxi province, Northern Song dynasty (960-1127)",rule,7
+140164,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Yuan dynasty (1271–1368)",rule,7
+140164,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Yuan dynasty (1271–1368)",rule,25
+140165,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Southern Song dynasty (1127-1279)",rule,7
+140166,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Yongle period (1403-1424)",rule,7
+140166,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Yongle period (1403-1424)",rule,25
+140167,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Xuande reign (1426-35)",rule,7
+140167,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Xuande reign (1426-35)",rule,25
+140168,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Yongle period (1403-1424)",rule,7
+140168,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Yongle period (1403-1424)",rule,25
+140169,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Xuande mark and period (1426-1435)",rule,7
+140169,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Xuande mark and period (1426-1435)",rule,25
+140170,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Yuan dynasty (1271–1368)",rule,7
+140170,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Yuan dynasty (1271–1368)",rule,25
+140172,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Zhengde mark and reign (1505-1521)",rule,7
+140172,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Zhengde mark and reign (1505-1521)",rule,25
+140173,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,7
+140173,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,25
+140174,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Ming dynasty (1368–1644), Jiajing mark and reign (1522–66)",rule,7
+140174,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Ming dynasty (1368–1644), Jiajing mark and reign (1522–66)",rule,25
+140175,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,7
+140175,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,25
+140176,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,7
+140176,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,25
+140178,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,7
+140178,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,25
+140179,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,7
+140179,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi period (1662-1722)",rule,25
+140180,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+140180,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+140181,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen, Qing dynasty, Shunzhi period (1644–61)",rule,7
+140181,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen, Qing dynasty, Shunzhi period (1644–61)",rule,25
+140183,place:fujian,culture[0],Fujian,"China, Fujian province, Qing dynasty (1644-1911)",rule,7
+140185,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Yongle period (1403-24)",rule,7
+140185,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Yongle period (1403-24)",rule,25
+140186,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Yuan dynasty (1271-1368)",rule,7
+140187,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Yuan dynasty (1271-1368)",rule,7
+140188,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+140188,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+140189,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911)",rule,7
+140189,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911)",rule,25
+140191,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+140191,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+140197,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,7
+140197,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,25
+140198,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,7
+140198,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,25
+140199,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+140199,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+140200,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,7
+140200,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,25
+140201,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+140201,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+140203,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+140203,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+140204,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+140204,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+140205,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,7
+140205,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,25
+140206,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi mark and reign (1661-1722)",rule,7
+140206,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi mark and reign (1661-1722)",rule,25
+140207,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,7
+140207,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,25
+140210,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,7
+140210,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,25
+140211,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-1735)",rule,7
+140211,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-1735)",rule,25
+140212,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1722-35)",rule,7
+140212,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1722-35)",rule,25
+140214,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen, Qing dynasty (1644–1911), Qianlong mark and reign (1736–95)",rule,7
+140214,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen, Qing dynasty (1644–1911), Qianlong mark and reign (1736–95)",rule,25
+140215,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen, Qing dynasty (1644–1911), Qianlong mark and reign (1736–95)",rule,7
+140215,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen, Qing dynasty (1644–1911), Qianlong mark and reign (1736–95)",rule,25
+140216,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen, Qing dynasty (1644–1911), Qianlong mark and reign (1736–95)",rule,7
+140216,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen, Qing dynasty (1644–1911), Qianlong mark and reign (1736–95)",rule,25
+140217,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,7
+140217,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,25
+140218,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,7
+140218,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,25
+140219,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,7
+140219,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,25
+140220,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,7
+140220,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,25
+140221,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1661-1722)",rule,7
+140221,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1661-1722)",rule,25
+140223,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Southern Song dynasty (1127–1279)",rule,7
+140223,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Southern Song dynasty (1127–1279)",rule,25
+140224,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,7
+140224,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,25
+140225,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,7
+140225,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,25
+140226,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,7
+140226,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,25
+140227,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Hongzhi mark and reign (1488-1505)",rule,7
+140227,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Hongzhi mark and reign (1488-1505)",rule,25
+140228,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi mark and reign (1662–1722)",rule,7
+140228,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi mark and reign (1662–1722)",rule,25
+140229,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi mark and reign (1662–1722)",rule,7
+140229,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi mark and reign (1662–1722)",rule,25
+140230,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi mark and reign (1662–1722)",rule,7
+140230,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644–1911), Kangxi mark and reign (1662–1722)",rule,25
+140231,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911)",rule,7
+140231,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911)",rule,25
+140238,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi mark and period (1662-1722)",rule,7
+140238,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi mark and period (1662-1722)",rule,25
+140239,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi mark and period (1662-1722)",rule,7
+140239,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi mark and period (1662-1722)",rule,25
+140240,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Hongwu period (1368-98)",rule,7
+140240,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Hongwu period (1368-98)",rule,25
+140241,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,7
+140241,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,25
+140242,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+140242,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+140243,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,7
+140243,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,25
+140244,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen, Qing dynasty (1644–1911), Yongzheng mark and period (1723–35)",rule,7
+140244,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen, Qing dynasty (1644–1911), Yongzheng mark and period (1723–35)",rule,25
+140245,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), ""Transitional Period,"" Shunzi period (1644-61)",rule,7
+140245,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), ""Transitional Period,"" Shunzi period (1644-61)",rule,25
+140268,place:beijing,culture[0],Beijing,"China, Beijing palace workshops, Qing Dynasty (1644-1911), Qianlong reign (1736-1795)",rule,7
+140269,place:beijing,culture[0],Beijing,"China, Beijing palace workshops, Qing Dynasty (1644-1911), Qianlong reign (1736-1795)",rule,7
+140270,place:beijing,culture[0],Beijing,"China, Beijing palace workshops, Qing dynasty (1644-1911), Qianlong reign (1736-1795)",rule,7
+140271,place:beijing,culture[0],Beijing,"China, Beijing palace workshops, Qing Dynasty (1644-1911), Qianlong reign (1736-1795)",rule,7
+141756,place:tibet,culture[0],Tibet,"Tibet, Ming dynasty (1368-1644)",rule,0
+142280,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,7
+142280,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,25
+142281,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,7
+142281,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,25
+142282,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,7
+142282,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,25
+142317,place:hunan,culture[0],Hunan,"China, Hunan province, Tongguan, Tang dynasty (618–907)",rule,7
+142503,place:shaanxi,culture[0],Shaanxi,"China, Shaanxi province, Northern Song dynasty (960-1127)",rule,7
+143603,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368–1644), Chenghua mark and period (1465–87)",rule,7
+143603,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368–1644), Chenghua mark and period (1465–87)",rule,25
+143894,place:tibet,culture[0],Tibet,Tibet,rule,0
+144682,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Yuan dynasty (1271–1368)",rule,7
+144683,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Yuan dynasty (1271-1368)",rule,7
+144895,place:taiwan,culture[0],Taiwan,Taiwan,rule,0
+144931,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Yongzheng reign (1723-1735)",rule,7
+144931,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Yongzheng reign (1723-1735)",rule,25
+145937,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and period (1736-95)",rule,7
+145937,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and period (1736-95)",rule,25
+146031,place:gansu,culture[0],Gansu,"China, type-site at Qijiaping, Gansu province, Neolithic period, Qijia Culture",rule,31
+146698,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,7
+146698,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,25
+146721,place:hebei,culture[0],Hebei,"China, Hebei province, Southern Xiangtangshan caves, Northern Qi dynasty (550-577)",rule,7
+147081,place:zhejiang,culture[0],Zhejiang,"China, Shang-lin-hu kilns, Yu-yao District, Zhejiang province, Five dynasties (907-960)",rule,44
+147082,place:zhejiang,culture[0],Zhejiang,"China, Shang-lin-hu kilns, Yu-yao District, Zhejiang province, Five dynasties (907-960)",rule,44
+147083,place:zhejiang,culture[0],Zhejiang,"China, Shang-lin-hu kilns, Yu-yao District, Zhejiang province, Five dynasties (907-960)",rule,44
+147587,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Southern Dynasties period (420-589)",rule,7
+148192,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+148192,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+149952,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Southern Song dynasty (1127-1279)",rule,7
+149952,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Southern Song dynasty (1127-1279)",rule,25
+149953,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen, Southern Song dynasty (1127–1279)",rule,7
+149953,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen, Southern Song dynasty (1127–1279)",rule,25
+149955,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Yonghezhen, Yuan dynasty (1271–1368)",rule,7
+150059,place:jiangsu,culture[0],Jiangsu,"China, Jiangsu province, Yixing, Qing dynasty (1644–1911), Qianlong reign  (1736–95)",rule,7
+150060,place:jiangsu,culture[0],Jiangsu,"China, Jiangsu province, Yixing, Qing dynasty (1644–1911), Qianlong reign  (1736–95)",rule,7
+150061,place:jiangsu,culture[0],Jiangsu,"China, Jiangsu province, Yixing, Qing dynasty (1644–1911), Qianlong reign  (1736–95)",rule,7
+150155,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,7
+150155,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,25
+151530,place:shanxi,culture[0],Shanxi,"China, Shanxi province, Taiyuan, Tianlongshan caves, Cave 6, Tang dynasty (618-907)",rule,7
+151974,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151974,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151975,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151975,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151976,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151976,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151977,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151977,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151978,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151978,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151979,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151979,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151980,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151980,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151981,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151981,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151982,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151982,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151983,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151983,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151984,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151984,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151985,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151985,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151986,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151986,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151987,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151987,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151988,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151988,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151989,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151989,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+151990,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+151990,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+152016,place:gansu,culture[0],Gansu,"China, Gansu province, Xindian Culture",rule,7
+152172,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Longquan region, Yuan dynasty (1271-1368)",rule,7
+152259,place:central asia,culture[0],Central Asia,"Central Asia, Kizil",rule,0
+152270,place:central asia,culture[0],Central Asia,"Central Asia, Kizil",rule,0
+152835,place:shandong,culture[0],Shandong,"China, style of Wu Family Shrines, Jiaxiang district, Shandong province, Eastern Han dynasty (25–220 CE)",rule,54
+153142,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jizhou kilns, Southern Song Dynasty (1127–1279) - Yuan Dynasty (1271–1368)",rule,7
+154204,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi mark and reign (1662-1722)",rule,7
+154204,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi mark and reign (1662-1722)",rule,25
+154293,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Eastern Han dynasty (25–220 CE)",rule,7
+154675,place:hangzhou,culture[0],Hangzhou,"China, Zhejiang province, Hangzhou, Southern Song dynasty (1127-1279)",rule,26
+154675,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Hangzhou, Southern Song dynasty (1127-1279)",rule,7
+154676,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Southern Song dynasty (1127-1279)",rule,7
+154678,place:shaanxi,culture[0],Shaanxi,"China, Shaanxi province, Northern Song dynasty (960-1127)",rule,7
+154679,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Ji'an, Southern Song dynasty (1127–1279)",rule,7
+154680,place:hebei,culture[0],Hebei,"China, Hebei province, Chuyang xian, Jin dynasty (1115-1234)",rule,7
+154682,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Yuan dynasty (1271-1368)",rule,7
+154683,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Yuan dynasty (1271–1368)",rule,7
+154683,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Yuan dynasty (1271–1368)",rule,25
+154684,place:fujian,culture[0],Fujian,"China, Fujian province, Anxi xian, Yuan dynasty (1271-1368)",rule,7
+154686,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Yuan dynasty (1271–1368)",rule,7
+154687,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Yuan dynasty (1271-1368)",rule,7
+154687,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Yuan dynasty (1271-1368)",rule,25
+154688,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Yuan dynasty (1271–1368)",rule,7
+154688,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Yuan dynasty (1271–1368)",rule,25
+154689,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Yuan dynasty (1271-1368)",rule,7
+154689,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Yuan dynasty (1271-1368)",rule,25
+154690,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Yuan dynasty (1271-1368)",rule,7
+154691,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Yuan dynasty (1271-1368)",rule,7
+154692,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Yuan dynasty (1271-1368)",rule,7
+154693,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Xuande mark and period (1426-1435)",rule,7
+154693,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Xuande mark and period (1426-1435)",rule,25
+154694,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Xuande mark and period (1425-1435)",rule,7
+154694,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Xuande mark and period (1425-1435)",rule,25
+154695,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Xuande mark and period (1426-1435)",rule,7
+154695,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Xuande mark and period (1426-1435)",rule,25
+154696,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Chenghua mark and period (1465-1487)",rule,7
+154696,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368-1644), Chenghua mark and period (1465-1487)",rule,25
+154697,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368–1644), Hongzhi mark and period (1488–1505)",rule,7
+154697,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Ming dynasty (1368–1644), Hongzhi mark and period (1488–1505)",rule,25
+154699,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Zhengde mark and reign (1506-21)",rule,7
+154699,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Zhengde mark and reign (1506-21)",rule,25
+154700,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,7
+154700,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,25
+154701,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,7
+154701,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Jiajing mark and reign (1522-66)",rule,25
+154702,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1573-1620)",rule,7
+154702,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1573-1620)",rule,25
+154703,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli mark and reign (1573-1619)",rule,7
+154703,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli mark and reign (1573-1619)",rule,25
+154704,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, ""Transitional period"", Ming dynasty (1368-1644), Tianqi reign (1621-1627)",rule,7
+154704,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, ""Transitional period"", Ming dynasty (1368-1644), Tianqi reign (1621-1627)",rule,25
+154705,place:fujian,culture[0],Fujian,"Chinese, Fujian province, Dehua, Ming dynasty (1368-1644)",rule,9
+154706,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Ming dynasty (1368–1644)",rule,7
+154706,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Ming dynasty (1368–1644)",rule,25
+154710,place:shaanxi,culture[0],Shaanxi,"China, Shaanxi province, Meixian, Western Zhou dynasty (c.",rule,7
+154715,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi mark and period (1662-1722)",rule,7
+154715,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Kangxi mark and period (1662-1722)",rule,25
+154718,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+154718,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+154719,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+154719,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+154720,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+154720,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+154721,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+154721,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+154722,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+154722,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+154723,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,7
+154723,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Kangxi reign (1662-1722)",rule,25
+154724,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Yongzheng mark and reign (1723–35)",rule,7
+154724,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi Province, Jingdezhen kilns, Qing dynasty (1644–1911), Yongzheng mark and reign (1723–35)",rule,25
+154725,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,7
+154725,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,25
+154726,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,7
+154726,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,25
+154728,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,7
+154728,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,25
+154729,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,7
+154729,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,25
+154731,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,7
+154731,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,25
+154732,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,7
+154732,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng mark and reign (1723-35)",rule,25
+154733,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1723-35)",rule,7
+154733,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Yongzheng reign (1723-35)",rule,25
+154734,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,7
+154734,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911), Qianlong mark and reign (1736-95)",rule,25
+154735,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911)",rule,7
+154735,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Qing dynasty (1644-1911)",rule,25
+154740,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Qianlong mark and reign (1736-1795)",rule,7
+154740,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644-1911), Qianlong mark and reign (1736-1795)",rule,25
+154911,place:tibet,culture[0],Tibet,"Sino-Tibet, Yuan dynasty (1271-1368)",rule,5
+155582,place:henan,culture[0],Henan,"China, Henan province, Western Zhou dynasty (c.",rule,7
+155644,place:gansu,culture[0],Gansu,"China, Gansu province, Northern Wei dynasty (386-534)",rule,7
+156156,place:henan,culture[0],Henan,"China, Henan province, Eastern Zhou dynasty (770–256 BCE), Warring States period (475–221 BCE)",rule,7
+156157,place:henan,culture[0],Henan,"China, Henan province, Eastern Zhou dynasty (770–256 BCE), Warring States period (475–221 BCE)",rule,7
+156158,place:henan,culture[0],Henan,"China, Henan province, Eastern Zhou dynasty (770–256 BCE), Warring States period (475–221 BCE)",rule,7
+156861,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,7
+156861,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,25
+156862,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,7
+156862,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,25
+156863,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,7
+156863,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368-1644), Wanli reign (1572-1620)",rule,25
+159184,place:huzhou,culture[0],Huzhou,"China, Huzhou, Ming dynasty (1368-1644)",rule,7
+159203,place:shanxi,culture[0],Shanxi,"China, Shanxi province, Hezhong, Yuan dynasty (1271–1368)",rule,7
+160290,place:suzhou,culture[0],Suzhou,"China, Suzhou, Ming dynasty (1368-1644)",rule,7
+160724,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160725,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160726,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160727,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160728,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160729,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160730,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160731,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160732,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160733,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160734,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160735,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160736,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160737,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160738,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160739,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160740,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160741,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Ming dynasty (1368–1644)",rule,7
+160762,place:suzhou,culture[0],Suzhou,"China, Suzhou, Ming dynasty (1368-1644)",rule,7
+160838,place:jiaxing,culture[0],Jiaxing,"China, Jiaxing, Qing dynasty (1644–1911)",rule,7
+161286,place:yangzhou,culture[0],Yangzhou,"China, Yangzhou, Qing dynasty (1644–1911)",rule,7
+161766,place:shaanxi,culture[0],Shaanxi,"China, Shaanxi province, Tongchuan, Huangbaozhen, Jin dynasty (1115-1234)",rule,7
+163079,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi Province, Northern Song dynasty (960–1127)",rule,7
+163794,place:inner mongolia,culture[0],Inner Mongolia,"China, Inner Mongolia, lower stratum of the Xiajiadian culture (2200–1600 BCE)",rule,7
+164434,place:hunan,culture[0],Hunan,"China, Hunan province, Tang dynasty (618-907)",rule,7
+166772,place:taiwan,culture[0],Taiwan,Taiwan,rule,0
+167661,place:fujian,culture[0],Fujian,"China, Fuzhou, Fujian Province, Yuan dynasty (1271-1368)",rule,15
+167662,place:fujian,culture[0],Fujian,"China, Fuzhou, Fujian Province, Yuan dynasty (1271-1368)",rule,15
+167663,place:fujian,culture[0],Fujian,"China, Fuzhou, Fujian Province, Yuan dynasty (1271-1368)",rule,15
+167664,place:fujian,culture[0],Fujian,"China, Fuzhou, Fujian Province, Yuan dynasty (1271-1368)",rule,15
+308764,place:fujian,culture[0],Fujian,"China, Fujian province, Anxi xian, Yuan dynasty (1271-1368)",rule,7
+308765,place:fujian,culture[0],Fujian,"China, Fujian province, Anxi xian, Yuan dynasty (1271-1368)",rule,7
+309354,place:hangzhou,culture[0],Hangzhou,"China, Hangzhou, Suburban Altar Kiln, Southern Song dynasty (1127-1279)",rule,7
+309355,place:hangzhou,culture[0],Hangzhou,"China, Hangzhou, Suburban Altar Kiln, Southern Song dynasty (1127-1279)",rule,7
+312454,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+312454,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+312456,place:jiangsu,culture[0],Jiangsu,"Southeast China, Jiangsu Province, Nanjing",rule,17
+312456,place:nanjing,culture[0],Nanjing,"Southeast China, Jiangsu Province, Nanjing",rule,35
+312739,place:changsha,culture[0],Changsha,"China, Hunan province, Changsha",rule,23
+312739,place:hunan,culture[0],Hunan,"China, Hunan province, Changsha",rule,7
+312934,place:changsha,culture[0],Changsha,"China, Hunan province, Changsha",rule,23
+312934,place:hunan,culture[0],Hunan,"China, Hunan province, Changsha",rule,7
+312935,place:changsha,culture[0],Changsha,"China, Hunan province, Changsha",rule,23
+312935,place:hunan,culture[0],Hunan,"China, Hunan province, Changsha",rule,7
+312936,place:changsha,culture[0],Changsha,"China, Hunan province, Changsha",rule,23
+312936,place:hunan,culture[0],Hunan,"China, Hunan province, Changsha",rule,7
+312937,place:changsha,culture[0],Changsha,"China, Hunan province, Changsha",rule,23
+312937,place:hunan,culture[0],Hunan,"China, Hunan province, Changsha",rule,7
+380090,place:zhejiang,culture[0],Zhejiang,"China, Zhejiang province, Longquan kilns, Ming dynasty (1368-1644)",rule,7
+381858,place:henan,culture[0],Henan,"China, Henan province, Western Han dynasty (206 BCE–8 CE)",rule,7
+381860,place:henan,culture[0],Henan,"China, Henan province, Western Han dynasty (206 BCE–8 CE)",rule,7
+398727,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911)",rule,17
+398803,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,17
+441664,place:jiangxi,culture[0],Jiangxi,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644–1911), Yongzheng reign (1723–35)",rule,7
+441664,place:jingdezhen,culture[0],Jingdezhen,"China, Jiangxi province, Jingdezhen, Qing dynasty (1644–1911), Yongzheng reign (1723–35)",rule,25
+445278,place:jiangsu,culture[0],Jiangsu,"China, Jiangsu province, Wuxi",rule,7
+522544,place:france,culture[0],France,"France, Paris",rule,0
+522544,place:paris,culture[0],Paris,"France, Paris",rule,8
+540825,place:sichuan,culture[0],Sichuan,"China, Sichuan province, Eastern Han dynasty (25–220 CE)",rule,7
+541305,place:sichuan,culture[0],Sichuan,"China, Sichuan province, Eastern Han dynasty (25–220 CE)",rule,7
+541307,place:sichuan,culture[0],Sichuan,"China, Sichuan province, Eastern Han dynasty (25–220 CE)",rule,7
+678436,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,17
+678437,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,17
+678438,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,17
+678440,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,17
+678529,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,17
+678537,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,17
+679060,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou Qing dynasty (1644–1911), Qianlong period (1736–95)",rule,17
+679061,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou Qing dynasty (1644–1911), Qianlong period (1736–95)",rule,17
+679062,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou Qing dynasty (1644–1911), Qianlong period (1736–95)",rule,17
+679063,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou Qing dynasty (1644–1911), Qianlong period (1736–95)",rule,17
+679064,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou Qing dynasty (1644–1911), Qianlong period (1736–95)",rule,17
+679065,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou Qing dynasty (1644–1911), Qianlong period (1736–95)",rule,17
+679081,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,17
+679111,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,17
+679112,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,17
+679113,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,17
+679114,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,17
+679115,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong reign (1736–95)",rule,17
+679119,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,17
+679120,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Kangxi reign (1662–1722)",rule,17
+679266,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911), Qianlong period (1736–95)",rule,17
+679345,place:suzhou,culture[0],Suzhou,"China, Suzhou, Qing dynasty (1644–1911)",rule,7
+679346,place:suzhou,culture[0],Suzhou,"China, Suzhou, Qing dynasty (1644–1911)",rule,7
+679347,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911)",rule,17
+679348,place:suzhou,culture[0],Suzhou,"China, Suzhou, Qing dynasty (1644–1911)",rule,7
+679352,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911)",rule,17
+679353,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911)",rule,17
+679354,place:suzhou,culture[0],Suzhou,"China, Suzhou, Qing dynasty (1644–1911)",rule,7
+679355,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911)",rule,17
+679365,place:suzhou,culture[0],Suzhou,"China, Suzhou, Qing dynasty (1644–1911)",rule,7
+679366,place:suzhou,culture[0],Suzhou,"China, Suzhou, Qing dynasty (1644–1911)",rule,7
+679367,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911)",rule,17
+679368,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911)",rule,17
+679369,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911)",rule,17
+679370,place:suzhou,culture[0],Suzhou,"China, Suzhou, Qing dynasty (1644–1911)",rule,7
+679371,place:suzhou,culture[0],Suzhou,"China, Suzhou, Qing dynasty (1644–1911)",rule,7
+679372,place:suzhou,culture[0],Suzhou,"China, Suzhou, Qing dynasty (1644–1911)",rule,7
+679373,place:suzhou,culture[0],Suzhou,"China, Suzhou, Qing dynasty (1644–1911)",rule,7
+679374,place:suzhou,culture[0],Suzhou,"China, Suzhou, Qing dynasty (1644–1911)",rule,7
+679375,place:suzhou,culture[0],Suzhou,"China, Suzhou, Qing dynasty (1644–1911)",rule,7
+679376,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911)",rule,17
+679377,place:suzhou,culture[0],Suzhou,"Southeast China, Suzhou, Qing dynasty (1644–1911)",rule,17
+696754,place:shaanxi,culture[0],Shaanxi,"North China, Shaanxi province, Yan'an",rule,13
+696754,place:yan'an,culture[0],Yan'an,"North China, Shaanxi province, Yan'an",rule,31
+696795,place:shaanxi,culture[0],Shaanxi,"North China, Shaanxi province, Yan'an",rule,13
+696795,place:yan'an,culture[0],Yan'an,"North China, Shaanxi province, Yan'an",rule,31
+696799,place:shaanxi,culture[0],Shaanxi,"North China, Shaanxi province, Yan'an",rule,13
+696799,place:yan'an,culture[0],Yan'an,"North China, Shaanxi province, Yan'an",rule,31
+696803,place:shaanxi,culture[0],Shaanxi,"North China, Shaanxi province, Yan'an",rule,13
+696803,place:yan'an,culture[0],Yan'an,"North China, Shaanxi province, Yan'an",rule,31
+696884,place:shaanxi,culture[0],Shaanxi,"North China, Shaanxi province, Yan'an",rule,13
+696884,place:yan'an,culture[0],Yan'an,"North China, Shaanxi province, Yan'an",rule,31
+696919,place:shaanxi,culture[0],Shaanxi,"North China, Shaanxi province, Yan'an",rule,13
+696919,place:yan'an,culture[0],Yan'an,"North China, Shaanxi province, Yan'an",rule,31
+696930,place:shaanxi,culture[0],Shaanxi,"North China, Shaanxi province, Yan'an",rule,13
+696930,place:yan'an,culture[0],Yan'an,"North China, Shaanxi province, Yan'an",rule,31
+696934,place:shaanxi,culture[0],Shaanxi,"North China, Shaanxi province, Yan'an",rule,13
+696934,place:yan'an,culture[0],Yan'an,"North China, Shaanxi province, Yan'an",rule,31
+696935,place:shaanxi,culture[0],Shaanxi,"North China, Shaanxi province, Yan'an",rule,13
+696935,place:yan'an,culture[0],Yan'an,"North China, Shaanxi province, Yan'an",rule,31
+696939,place:shaanxi,culture[0],Shaanxi,"North China, Shaanxi province, Yan'an",rule,13
+696939,place:yan'an,culture[0],Yan'an,"North China, Shaanxi province, Yan'an",rule,31
+697002,place:shaanxi,culture[0],Shaanxi,"North China, Shaanxi province, Yan'an",rule,13
+697002,place:yan'an,culture[0],Yan'an,"North China, Shaanxi province, Yan'an",rule,31
+697024,place:beijing,culture[0],Beijing,"North China, Hebei province, Beijing",rule,29
+697024,place:hebei,culture[0],Hebei,"North China, Hebei province, Beijing",rule,13
+697052,place:sichuan,culture[0],Sichuan,"Southwest China, Sichuan province, Chongqing",rule,17

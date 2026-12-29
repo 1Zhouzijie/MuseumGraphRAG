@@ -1,0 +1,144 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "3c2283fb87bd31211a2f2b0755f82e77e341660aa25ac349b0ed2c9bf1edea18",
+    "8e3c6228e1b54778992917e45bf7fba56ad9ea65df8fc6bda61a43a9e6518ac9",
+    "3fa9b30cf9ebd092157528de1ca43eb6db03784faa926bb6752acd1c79d7105e",
+    "af2e8f94528232e253df161c9306c2295cdf4492e2ae844e49b8f62c7370bfbf",
+    "c2e5e19dd90e59f9b624c74f0b26fa0b243d352fd761a086f3cd2e87e4b82baa",
+    "67236d7ee5f0167f7e2a6ef1d2f16f3b264643b0e30c09d646a4ceb0d7d7736a",
+    "d12a465209547e00ed0685149e0ed8ef1510ba7b13bb50e10325c769a1f82fdc",
+    "4b20b88ce93531233af5dbffc329cc9cf8c287e31cabcca0f54e1fb6bd38c192",
+    "368a9ab94aaccc6971621a8fb8dd85183db2d33459885c4f98234acfd36b5b5d"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Guanyin",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Shakyamuni",
+        ""
+      ]
+    ],
+    "2": [],
+    "3": [
+      [
+        "P",
+        "Chen Hongshou",
+        ""
+      ],
+      [
+        "P",
+        "Dong Yuan",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Zhu Da",
+        ""
+      ],
+      [
+        "P",
+        "Daoji",
+        ""
+      ],
+      [
+        "P",
+        "Hongren",
+        ""
+      ],
+      [
+        "P",
+        "Kuncan",
+        ""
+      ],
+      [
+        "P",
+        "Cheng Zhengkui",
+        ""
+      ],
+      [
+        "C",
+        "Chan"
+      ]
+    ],
+    "5": [
+      [
+        "C",
+        "literati"
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Yun Shouping",
+        ""
+      ],
+      [
+        "L",
+        "Piling",
+        ""
+      ],
+      [
+        "L",
+        "Changzhou",
+        ""
+      ],
+      [
+        "L",
+        "Jiangsu province",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "C",
+        "Chan Buddhism"
+      ],
+      [
+        "P",
+        "Daoxin",
+        ""
+      ],
+      [
+        "P",
+        "Zaisong daozhe",
+        ""
+      ],
+      [
+        "P",
+        "Pine Planter",
+        ""
+      ],
+      [
+        "P",
+        "Yintuoluo",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Zhao Zhong",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1428,
+      "output": 198,
+      "cost_upper_cny": 0.00444
+    }
+  ]
+}

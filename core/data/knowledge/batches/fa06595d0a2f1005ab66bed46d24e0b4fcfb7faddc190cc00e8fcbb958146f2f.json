@@ -1,0 +1,86 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "4953bd7dcbfb2020db101db7b7e869be120798b90477b942d770ac97593f380e",
+    "cb8c45d25b43522057fe90da2884dbebf3c9c38c46c2f4f20ea57df7b12fdfec",
+    "5fef96133960957b14dfca7ca8fbd2abee3aa5abf3e34263f72b5164bac4a7bb",
+    "388d3cd314026eb3b8e4dd075734256494d2a2f24fc00af90348c9172763f90e",
+    "f25c95a7bfcd315d47feb7ebf5e3acfaf7a74715bb051df7f9eee02ee3bcbb27",
+    "f109254ab9141d2f53644f01494792b97e2e535e8bd2383dae1b8f8bf6f98297",
+    "5cc80c1174673dea869bb7b270d3ff77adfa8a02b7d79edb32da2c3ee9bcedca",
+    "dd80cd8e3c7bab9476c2adc4faf088bcb7d8ff57edc53269b688cc185aa63680",
+    "17b5e1f9c2981cc3d03f4be9d54392bf5fa69edd1c92eb44c22383b0abbf1ae4",
+    "cef3dc1bfa3147dc15f4751ae96adb60c8dbbdb011533d4e8689b05449dd3fc2",
+    "4bd7ff638cdfeaa3f5999957a2968e2bf4abc72ee4c14f6cbffbb32bdaf7a9e1",
+    "f7e82a7546b361ad06e706dff307b2c10416802f77288cf87cdeafc5dca6bde6",
+    "cceefb5178ff55d5fe83ab5a113416243568eade57a391be1b2d82f6e8c3166b",
+    "3c32cdccfabb430c7d4fdc6717a0876257984292be0706130f0cb3c47123a21c",
+    "eca3fae78b1d298650ed8dd30ae6f178f19c07d863c879f98f9b9262a2e79c8f",
+    "1e2b6b3b76f2d87b0c7956e42323ca8038f7b4692f111f9b30451e1a296c2c84"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "L",
+        "Greece",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Middle East",
+        ""
+      ]
+    ],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "P",
+        "Buddha",
+        ""
+      ]
+    ],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [
+      [
+        "L",
+        "Afghanistan",
+        ""
+      ],
+      [
+        "L",
+        "Pakistan",
+        ""
+      ],
+      [
+        "L",
+        "Brazil",
+        ""
+      ]
+    ],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 696,
+      "output": 110,
+      "cost_upper_cny": 0.002272
+    }
+  ]
+}

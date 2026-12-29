@@ -1,0 +1,187 @@
+{
+ "spec": {
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "task": "name9",
+  "system": "任务是跨语言艺术人名匹配。仅依据每一对中文姓名与英文或拼音姓名判断能否互为译名。允许繁简、次序差异、传统转写和可靠别号，不要仅凭同姓、同朝代认同。用 yes、no、unknown 之一。输入没有人物编号、来源与参考答案。逐行输出 JSON {\"rows\":[[序号,\"yes|no|unknown\"]]}，不准漏行。",
+  "data": {
+   "pairs": [
+    [
+     1,
+     "李雨萱",
+     "Li Yuxuan"
+    ],
+    [
+     2,
+     "梁楷",
+     "Liang Kai"
+    ],
+    [
+     3,
+     "梁啓超",
+     "Liang Qichao"
+    ],
+    [
+     4,
+     "林良",
+     "Lin Liang"
+    ],
+    [
+     5,
+     "劉度",
+     "Liu Du"
+    ],
+    [
+     6,
+     "劉節",
+     "Liu Jie"
+    ],
+    [
+     7,
+     "劉國松",
+     "Liu Kuo-sung"
+    ],
+    [
+     8,
+     "劉 燾",
+     "Liu Tao"
+    ],
+    [
+     9,
+     "劉峴",
+     "Liu Xian"
+    ],
+    [
+     10,
+     "陸治",
+     "Lu Zhi"
+    ],
+    [
+     11,
+     "羅聘",
+     "Luo Ping"
+    ],
+    [
+     12,
+     "馬德升",
+     "Ma Desheng"
+    ],
+    [
+     13,
+     "馬麟",
+     "Ma Lin"
+    ],
+    [
+     14,
+     "馬遠",
+     "Ma Yuan"
+    ],
+    [
+     15,
+     "梅清",
+     "Mei Qing"
+    ],
+    [
+     16,
+     "米友仁",
+     "Mi Youren"
+    ],
+    [
+     17,
+     "秋麥",
+     "Michael Cherney"
+    ],
+    [
+     18,
+     "閔貞",
+     "Min Zhen"
+    ]
+   ]
+  },
+  "limit": 580
+ },
+ "result": {
+  "rows": [
+   [
+    1,
+    "yes"
+   ],
+   [
+    2,
+    "yes"
+   ],
+   [
+    3,
+    "yes"
+   ],
+   [
+    4,
+    "yes"
+   ],
+   [
+    5,
+    "yes"
+   ],
+   [
+    6,
+    "yes"
+   ],
+   [
+    7,
+    "yes"
+   ],
+   [
+    8,
+    "yes"
+   ],
+   [
+    9,
+    "yes"
+   ],
+   [
+    10,
+    "yes"
+   ],
+   [
+    11,
+    "yes"
+   ],
+   [
+    12,
+    "yes"
+   ],
+   [
+    13,
+    "yes"
+   ],
+   [
+    14,
+    "yes"
+   ],
+   [
+    15,
+    "yes"
+   ],
+   [
+    16,
+    "yes"
+   ],
+   [
+    17,
+    "yes"
+   ],
+   [
+    18,
+    "yes"
+   ]
+  ]
+ },
+ "result_sha": "44dc05fa67bb3638dd622e263892f2f3f37b682fc301473d4ca6a48b394e81a3",
+ "usage": {
+  "stage": "name9",
+  "model": "deepseek-flash",
+  "input": 310,
+  "output": 95,
+  "cost_upper_cny": 0.00138
+ }
+}

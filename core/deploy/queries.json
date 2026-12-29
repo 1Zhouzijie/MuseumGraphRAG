@@ -1,0 +1,510 @@
+[
+  {
+    "name": "Object identifier",
+    "hops": 0,
+    "script": "MATCH (a:Artwork {id:142642}) RETURN a.id,a.accession_number,a.title",
+    "rows": [
+      [
+        142642,
+        "1966.367",
+        "Spring Landscape"
+      ]
+    ],
+    "n": 1
+  },
+  {
+    "name": "Catalogue dates",
+    "hops": 0,
+    "script": "MATCH (a:Artwork {id:142642}) RETURN a.id,a.creation_date,a.year_start,a.year_end",
+    "rows": [
+      [
+        142642,
+        "1666",
+        1666,
+        1666
+      ]
+    ],
+    "n": 1
+  },
+  {
+    "name": "Type",
+    "hops": 1,
+    "script": "MATCH (a:Artwork {id:142642})-[:HAS_TYPE]->(t:ObjectType) RETURN a.id,t.name",
+    "rows": [
+      [
+        142642,
+        "Painting"
+      ]
+    ],
+    "n": 1
+  },
+  {
+    "name": "Original technique",
+    "hops": 1,
+    "script": "MATCH (a:Artwork {id:142642})-[r:USES_TECHNIQUE]->(t:Technique) RETURN a.id,r.raw_term",
+    "rows": [
+      [
+        142642,
+        "double album leaf mounted as a handscroll; ink and color on paper"
+      ]
+    ],
+    "n": 1
+  },
+  {
+    "name": "Creator and qualifier",
+    "hops": 1,
+    "script": "MATCH (a:Artwork {id:142642})-[r:CREDITS_CREATOR]->(m:Creator) RETURN a.id,m.id,r.role",
+    "rows": [
+      [
+        142642,
+        31221,
+        "artist"
+      ]
+    ],
+    "n": 1
+  },
+  {
+    "name": "Exhibition",
+    "hops": 1,
+    "script": "MATCH (a:Artwork {id:146836})-[:EXHIBITED_IN]->(e:Exhibition) RETURN a.id,e.id",
+    "rows": [
+      [
+        146836,
+        301752
+      ]
+    ],
+    "n": 1
+  },
+  {
+    "name": "Parent set",
+    "hops": 1,
+    "script": "MATCH (a:Artwork {id:146837})-[:PART_OF]->(p:Artwork) RETURN a.id,p.id",
+    "rows": [
+      [
+        146837,
+        146836
+      ]
+    ],
+    "n": 1
+  },
+  {
+    "name": "Direct components",
+    "hops": 1,
+    "script": "MATCH (a:Artwork {id:160718})<-[:PART_OF]-(b:Artwork) RETURN a.id,b.id",
+    "rows": [
+      [
+        160718,
+        160719
+      ],
+      [
+        160718,
+        160720
+      ],
+      [
+        160718,
+        160721
+      ],
+      [
+        160718,
+        160722
+      ]
+    ],
+    "n": 4
+  },
+  {
+    "name": "Parent set exhibitions",
+    "hops": 2,
+    "script": "MATCH (a:Artwork {id:146837})-[:PART_OF]->(p:Artwork)-[:EXHIBITED_IN]->(e:Exhibition) RETURN a.id,p.id,e.id",
+    "rows": [
+      [
+        146837,
+        146836,
+        301752
+      ]
+    ],
+    "n": 1
+  },
+  {
+    "name": "Siblings",
+    "hops": 2,
+    "script": "MATCH (a:Artwork {id:160719})-[:PART_OF]->(p:Artwork)<-[:PART_OF]-(b:Artwork) WHERE a.id <> b.id RETURN a.id,p.id,b.id",
+    "rows": [
+      [
+        160719,
+        160718,
+        160720
+      ],
+      [
+        160719,
+        160718,
+        160721
+      ],
+      [
+        160719,
+        160718,
+        160722
+      ]
+    ],
+    "n": 3
+  },
+  {
+    "name": "Techniques of components",
+    "hops": 2,
+    "script": "MATCH (a:Artwork {id:160718})<-[:PART_OF]-(b:Artwork)-[r:USES_TECHNIQUE]->(t:Technique) RETURN a.id,b.id,r.raw_term",
+    "rows": [
+      [
+        160718,
+        160719,
+        "bronze"
+      ],
+      [
+        160718,
+        160720,
+        "bronze"
+      ],
+      [
+        160718,
+        160721,
+        "bronze"
+      ],
+      [
+        160718,
+        160722,
+        "bronze"
+      ]
+    ],
+    "n": 4
+  },
+  {
+    "name": "Sibling exhibitions",
+    "hops": 3,
+    "script": "MATCH (a:Artwork {id:160719})-[:PART_OF]->(p:Artwork)<-[:PART_OF]-(b:Artwork)-[:EXHIBITED_IN]->(e:Exhibition) WHERE a.id <> b.id RETURN a.id,p.id,b.id,e.id",
+    "rows": [
+      [
+        160719,
+        160718,
+        160720,
+        705279
+      ]
+    ],
+    "n": 1
+  },
+  {
+    "name": "Count sibling types",
+    "hops": 3,
+    "script": "MATCH (a:Artwork {id:160719})-[:PART_OF]->(p:Artwork)<-[:PART_OF]-(b:Artwork)-[:HAS_TYPE]->(t:ObjectType) WHERE a.id <> b.id RETURN a.id,p.id,b.id,t.name",
+    "rows": [
+      [
+        160719,
+        160718,
+        160720,
+        "Metalwork"
+      ],
+      [
+        160719,
+        160718,
+        160721,
+        "Metalwork"
+      ],
+      [
+        160719,
+        160718,
+        160722,
+        "Metalwork"
+      ]
+    ],
+    "n": 3
+  },
+  {
+    "name": "Exhibition bridge between sets",
+    "hops": 4,
+    "script": "MATCH (a:Artwork {id:135431})-[:PART_OF]->(p:Artwork)-[:EXHIBITED_IN]->(e:Exhibition)<-[:EXHIBITED_IN]-(q:Artwork)<-[:PART_OF]-(b:Artwork) WHERE b.id = 663153 RETURN a.id,p.id,e.id,q.id,b.id",
+    "rows": [
+      [
+        135431,
+        135430,
+        310291,
+        144690,
+        663153
+      ]
+    ],
+    "n": 1
+  },
+  {
+    "name": "Four-hop witness",
+    "hops": 4,
+    "script": "MATCH (a:Artwork {id:152016})-[:EXHIBITED_IN]->(e:Exhibition)<-[:EXHIBITED_IN]-(m:Artwork)-[:EXHIBITED_IN]->(f:Exhibition)<-[:EXHIBITED_IN]-(b:Artwork) WHERE b.id=119880 AND a.id <> m.id AND m.id <> b.id AND e.id <> f.id RETURN a.id,e.id,m.id,f.id,b.id ORDER BY m.id,e.id,f.id LIMIT 1",
+    "rows": [
+      [
+        152016,
+        309849,
+        151974,
+        310119,
+        119880
+      ]
+    ],
+    "n": 1
+  },
+  {
+    "name": "Co-exhibitors of two starting points",
+    "hops": 2,
+    "script": "MATCH (a:Artwork)-[:EXHIBITED_IN]->(e:Exhibition)<-[:EXHIBITED_IN]-(m:Artwork) WHERE a.id IN [152016,119880] RETURN a.id,e.id,m.id",
+    "rows": [
+      [
+        119880,
+        310119,
+        95177
+      ],
+      [
+        119880,
+        310119,
+        98278
+      ],
+      [
+        119880,
+        310119,
+        120873
+      ],
+      [
+        119880,
+        310119,
+        121930
+      ],
+      [
+        119880,
+        310119,
+        121931
+      ],
+      [
+        119880,
+        310119,
+        125989
+      ],
+      [
+        119880,
+        310119,
+        130130
+      ],
+      [
+        119880,
+        310119,
+        134226
+      ],
+      [
+        119880,
+        310119,
+        136668
+      ],
+      [
+        119880,
+        310119,
+        137125
+      ],
+      [
+        119880,
+        310119,
+        137337
+      ],
+      [
+        119880,
+        310119,
+        144960
+      ],
+      [
+        119880,
+        310119,
+        146030
+      ],
+      [
+        119880,
+        310119,
+        147413
+      ],
+      [
+        119880,
+        310119,
+        148671
+      ],
+      [
+        119880,
+        310119,
+        148812
+      ],
+      [
+        119880,
+        310119,
+        149146
+      ],
+      [
+        119880,
+        310119,
+        149603
+      ],
+      [
+        119880,
+        310119,
+        149608
+      ],
+      [
+        119880,
+        310119,
+        151373
+      ],
+      [
+        119880,
+        310119,
+        151974
+      ],
+      [
+        119880,
+        442330,
+        140436
+      ],
+      [
+        119880,
+        442330,
+        144223
+      ],
+      [
+        119880,
+        442330,
+        144932
+      ],
+      [
+        119880,
+        442330,
+        144933
+      ],
+      [
+        119880,
+        442330,
+        144934
+      ],
+      [
+        119880,
+        442330,
+        144935
+      ],
+      [
+        119880,
+        442330,
+        144936
+      ],
+      [
+        119880,
+        442330,
+        149141
+      ],
+      [
+        119880,
+        442330,
+        149170
+      ],
+      [
+        152016,
+        309849,
+        151836
+      ],
+      [
+        152016,
+        309849,
+        151970
+      ],
+      [
+        152016,
+        309849,
+        151974
+      ],
+      [
+        152016,
+        309849,
+        151995
+      ],
+      [
+        152016,
+        309849,
+        152007
+      ],
+      [
+        152016,
+        309849,
+        152021
+      ],
+      [
+        152016,
+        309849,
+        152022
+      ],
+      [
+        152016,
+        309849,
+        152259
+      ],
+      [
+        152016,
+        309849,
+        152270
+      ]
+    ],
+    "n": 39
+  },
+  {
+    "name": "Two date ranges",
+    "hops": 0,
+    "script": "MATCH (a:Artwork) WHERE a.id IN [99772,159120] RETURN a.id,a.creation_date,a.year_start,a.year_end",
+    "rows": [
+      [
+        99772,
+        "916–1125",
+        916,
+        1125
+      ],
+      [
+        159120,
+        "late 300s BCE–50 CE",
+        -206,
+        8
+      ]
+    ],
+    "n": 2
+  },
+  {
+    "name": "Partial exhibition evidence",
+    "hops": 1,
+    "script": "MATCH (a:Artwork)-[:EXHIBITED_IN]->(e:Exhibition) WHERE a.id IN [99772,159120] RETURN a.id,e.id,e.title",
+    "rows": [
+      [
+        99772,
+        444987,
+        "Ceramics in the Liao Dynasty"
+      ]
+    ],
+    "n": 1
+  },
+  {
+    "name": "Conditional technique lookup",
+    "hops": 1,
+    "script": "MATCH (a:Artwork)-[u:USES_TECHNIQUE]->(t:Technique) WHERE a.id IN [159120] RETURN a.id,t.id,u.raw_term",
+    "rows": [
+      [
+        159120,
+        "bronze",
+        "bronze"
+      ]
+    ],
+    "n": 1
+  },
+  {
+    "name": "Shared exhibition IDs",
+    "hops": 2,
+    "script": "MATCH (a:Artwork {id:159153})-[:EXHIBITED_IN]->(e:Exhibition)<-[:EXHIBITED_IN]-(b:Artwork) WHERE b.id=159175 RETURN a.id,e.id,b.id ORDER BY e.id",
+    "rows": [
+      [
+        159153,
+        193152,
+        159175
+      ]
+    ],
+    "n": 1
+  }
+]

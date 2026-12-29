@@ -1,0 +1,136 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "d47c547c82743df4c655b3b89b950570d39161a55649b0b60c3d55eef552d4ed",
+    "8b2fb5b4bd4025a230c1932838d7e03dfdb0a9cf32e4f5dcdbb8a095f8c7b359",
+    "2beb247374975e3bd6a7ae8f0e8c6371d5505010735bd8e01150438643fe8cbc",
+    "95ddc02598ad70e9a26cae6fba7fa63556e1c6377ffc6a860ddf1ea6dad83060",
+    "79f590cd8fc9b3cb838e3f523d61c973b40509f9c73c6f8eaac83cfc68bfc005",
+    "d72a59a73915525a8eeacce9e3baee30a29cc8525d41af1f38ecc75b9d695df3",
+    "318466dac4dd7548dce0af9bb11a8536319e195f302c5f137f3f464bb5aca098",
+    "9d5cc4116e58d55263ffc6e8146ec994fae97cbe461afb74b224788cfaa106bc",
+    "cc21e58e869898b916d38a0e63132a565e67b385e9440c43cbdd056427e32e4e",
+    "209e3ba350878551e1cb1c4f607e54ed1d7938cd2c481cf15f32ba8c4b423d60"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Shitao",
+        "石涛"
+      ],
+      [
+        "P",
+        "Kangxi emperor",
+        "康熙帝"
+      ],
+      [
+        "L",
+        "Qinhuai River",
+        "秦淮河"
+      ],
+      [
+        "L",
+        "Nanjing",
+        "南京"
+      ],
+      [
+        "L",
+        "Yangzhou",
+        "扬州"
+      ],
+      [
+        "L",
+        "Anhui province",
+        "安徽省"
+      ]
+    ],
+    "1": [
+      [
+        "C",
+        "literati"
+      ],
+      [
+        "C",
+        "literati studio",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Qianlong Emperor",
+        "乾隆帝"
+      ],
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "L",
+        "Chonghua Palace",
+        "重华宫"
+      ],
+      [
+        "L",
+        "Forbidden City",
+        "紫禁城"
+      ]
+    ],
+    "3": [
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "C",
+        "Taoist"
+      ]
+    ],
+    "4": [
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "C",
+        "Taoist"
+      ]
+    ],
+    "5": [
+      [
+        "C",
+        "literati"
+      ]
+    ],
+    "6": [
+      [
+        "C",
+        "literati"
+      ]
+    ],
+    "7": [
+      [
+        "C",
+        "literati"
+      ]
+    ],
+    "8": [
+      [
+        "C",
+        "literati"
+      ]
+    ],
+    "9": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1518,
+      "output": 200,
+      "cost_upper_cny": 0.004636
+    }
+  ]
+}

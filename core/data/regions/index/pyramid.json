@@ -1,0 +1,24 @@
+{
+  "model": "83141175ec78b4ff9a2bb58a4c7c264ba0054d1c2e122e5a8114b79a8d4179ea",
+  "files": {
+    "gallery-pca.npz": "fb197e50339c806a7bc69f3009d3e0e22b0016334b306f947da5007784acefd8",
+    "regions-00.npz": "8cd9aefcf6a3050a2cd9eca646f195deaec26e82bac7d64c878d2215879c9d71",
+    "regions-01.npz": "d0b3296c9595f7348f86e480621753d79a3093973bc4a150ccda38f5cece1f15",
+    "regions-02.npz": "7029d1306381cb9a388ebff1006fdbc4047b6845f40a1e75625855e5c1c2d103",
+    "regions-03.npz": "025a70df77500e3ffb9e220443c0e0415efd450ec06f858c18ca894b65033cff"
+  },
+  "n": 2516,
+  "policy": "f082ae79cb8d7822e07a47eb9866608160136d97d9594f06da9831dbd10060b9",
+  "gallery": "cf7c305f1eafddd75ba90d526634a1f5e09c5f3d58dc7c0bce5bd46054d67c24",
+  "scales": [
+    1,
+    0.68,
+    0.5
+  ],
+  "tiles": 6,
+  "patches": 256,
+  "dimension": 96,
+  "pca_cases": 161024,
+  "variance": 0.817765,
+  "source_policy": "53e10d66843230bdb3ea421223b87be05b26a5838bc8f9b340951e8bec69e497"
+}

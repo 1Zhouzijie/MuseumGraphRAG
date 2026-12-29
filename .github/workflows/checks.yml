@@ -1,0 +1,29 @@
+name: Offline checks
+
+"on": [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Verify runtime and data integrity
+        run: |
+          python3 -B -S tools/lock.py
+          python3 -B -S manage.py check
+      - name: Test scheduler contracts and packaging
+        run: python3 -B -S manage.py test
+      - name: Compare the scheduler with the service trace and inject omissions
+        run: python3 -B -S -m examples.verify
+      - name: Verify frozen splits and rescore the five systems
+        run: |
+          python3 -B -S experiments/sample.py
+          python3 -B -S experiments/score.py
+      - name: Scan the checkout for sensitive files
+        run: python3 -B -S tools/audit.py --scope working

@@ -1,0 +1,346 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "8bb3a444d2af6d568fcdde3a700c27eb2814c94ce91719838dc1fbb4ca760ad8",
+    "9b8c88199cafa49d260d6bf886b5dc4ccf5e10e94c65e89fec949b9fbd1096bf",
+    "6d733ee6a94ff8fd9c2242b0eed41d218028f4d89773e3d30c6b4b3ceffdbce2",
+    "d6e251856c19da2f12f68ae258aa00f7836aef225f29ec3965dc2a86f001302a",
+    "1d28434ca966af53a6233812bbf6c05aae8cf1f26d82fbde52a5d7bc8b272556",
+    "e28da17fbd4a09debe07cea8d511d71d31620690abfa9fb4cc0fbb4bfb57b006",
+    "d3557ea0e157c9513c1d54d8a0ab3075d212ead7ccce72a303e0b808aa74c67b",
+    "2d15a3162841d5c4cadc10bce40393730faa84ef59f8e84d34d8ef8f9dc9d448",
+    "108c0494738b0d6d758b23cd837515cd3bfd2396b1aaa8c94c5de4c8e4bbb4c2",
+    "1fb374b0f56da77db2c4693652768f831ca379ea73beffb95853bb237f45198e",
+    "9d727a9decf38708b2a083f88c21461faf55e4196ec6dbdb9eca2edc40bb898e",
+    "d42aca75b167a256edaae01f6eea6900ff727db787d3e0c4ca918f9d4d90cdf7"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Liu Hou",
+        "劉後"
+      ],
+      [
+        "P",
+        "Yang Biao",
+        "楊滮"
+      ],
+      [
+        "P",
+        "Ning Shikua",
+        "甯世夸"
+      ],
+      [
+        "P",
+        "Bi Zongyuan",
+        "畢宗遠"
+      ],
+      [
+        "P",
+        "Gou Leiji",
+        "苟雷吉"
+      ],
+      [
+        "P",
+        "Ren",
+        "任"
+      ],
+      [
+        "C",
+        "Daoist"
+      ]
+    ],
+    "1": [
+      [
+        "C",
+        "Daoist"
+      ],
+      [
+        "P",
+        "Zhong Kui",
+        "鍾馗"
+      ],
+      [
+        "S",
+        "Erlang’s Campaign to Rid Mount Guankou of Dangerous Beasts"
+      ],
+      [
+        "S",
+        "soushan tu 搜山圖"
+      ],
+      [
+        "L",
+        "Mount Guankou"
+      ]
+    ],
+    "2": [
+      [
+        "C",
+        "Daoist"
+      ],
+      [
+        "S",
+        "Erlang’s Campaign to Rid Mount Guankou of Dangerous Beasts"
+      ],
+      [
+        "S",
+        "soushan tu 搜山圖"
+      ],
+      [
+        "L",
+        "Mount Guankou"
+      ],
+      [
+        "P",
+        "Zhu Yanshi",
+        "朱彥矢"
+      ],
+      [
+        "P",
+        "Zhang An",
+        "張安"
+      ],
+      [
+        "P",
+        "Xin Jiang",
+        "辛江"
+      ],
+      [
+        "P",
+        "Deng Cheng",
+        "鄧成"
+      ],
+      [
+        "P",
+        "Peng Qiao",
+        "龐喬"
+      ],
+      [
+        "P",
+        "Lu",
+        "呂元帥"
+      ]
+    ],
+    "3": [
+      [
+        "C",
+        "Daoist"
+      ],
+      [
+        "P",
+        "Tang Hong",
+        "唐宏"
+      ],
+      [
+        "P",
+        "Ge Yong",
+        "真君"
+      ],
+      [
+        "P",
+        "Zhou Bin",
+        "周斌"
+      ]
+    ],
+    "4": [
+      [
+        "C",
+        "Daoist"
+      ],
+      [
+        "S",
+        "Erlang’s Campaign to Rid Mount Guankou of Dangerous Beasts"
+      ],
+      [
+        "S",
+        "soushan tu 搜山圖"
+      ],
+      [
+        "L",
+        "Mount Guankou"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "P",
+        "Yuebei",
+        ""
+      ],
+      [
+        "P",
+        "Luohou",
+        ""
+      ],
+      [
+        "P",
+        "Jidu",
+        ""
+      ],
+      [
+        "P",
+        "Ziqu",
+        ""
+      ],
+      [
+        "P",
+        "Jupiter",
+        ""
+      ],
+      [
+        "P",
+        "Mercury",
+        ""
+      ],
+      [
+        "P",
+        "Saturn",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "C",
+        "Daoist"
+      ],
+      [
+        "S",
+        "Erlang’s Campaign to Rid Mount Guankou of Dangerous Beasts"
+      ],
+      [
+        "S",
+        "soushan tu 搜山圖"
+      ],
+      [
+        "L",
+        "Mount Guankou"
+      ],
+      [
+        "P",
+        "Guangji",
+        "廣濟王"
+      ],
+      [
+        "P",
+        "Guangcheng",
+        "廣成王"
+      ],
+      [
+        "P",
+        "Guangyou",
+        "廣祐王"
+      ],
+      [
+        "P",
+        "Guanghui",
+        "廣惠王"
+      ],
+      [
+        "P",
+        "Guangze",
+        "廣澤王"
+      ],
+      [
+        "P",
+        "Guocheng",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "C",
+        "Daoist"
+      ]
+    ],
+    "7": [
+      [
+        "C",
+        "Daoist"
+      ]
+    ],
+    "8": [],
+    "9": [
+      [
+        "C",
+        "Daoist"
+      ],
+      [
+        "S",
+        "Erlang’s Campaign to Rid Mount Guankou of Dangerous Beasts"
+      ],
+      [
+        "S",
+        "soushan tu 搜山圖"
+      ],
+      [
+        "L",
+        "Mount Guankou"
+      ],
+      [
+        "P",
+        "Superior General",
+        "上將"
+      ],
+      [
+        "P",
+        "Lieutenant General",
+        "次將"
+      ],
+      [
+        "P",
+        "Noble Minister",
+        "貴相"
+      ],
+      [
+        "P",
+        "Director of Destiny",
+        "司命"
+      ],
+      [
+        "P",
+        "Director of Office",
+        "司中"
+      ],
+      [
+        "P",
+        "Director of Emolument",
+        "司錄"
+      ]
+    ],
+    "10": [
+      [
+        "C",
+        "Buddhist"
+      ]
+    ],
+    "11": [
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "C",
+        "Confucian"
+      ],
+      [
+        "L",
+        "Taishan"
+      ],
+      [
+        "L",
+        "Mt. Tai"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1717,
+      "output": 673,
+      "cost_upper_cny": 0.008818
+    }
+  ]
+}

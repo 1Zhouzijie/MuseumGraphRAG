@@ -1,0 +1,13 @@
+{
+  "facts_sha256": "92c388471552193bc920841c2d8789d9d621f96071b366a4437a390d0ab313a1",
+  "withheld_sha256": "af9a355ef138db14a3e7c25780207721b5e3bfa437016e83b0a31afd4e5e7b52",
+  "total": 5620,
+  "withheld": 150,
+  "published": 5470,
+  "by_rel": {
+    "MENTIONS_PLACE": 91,
+    "MENTIONS_PERSON": 56,
+    "MENTIONS_STORY": 3
+  },
+  "checks": "id,field,surface,start,quote,unique triple"
+}

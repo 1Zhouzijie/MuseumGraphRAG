@@ -1,0 +1,724 @@
+[
+  {
+    "id": "D001",
+    "task": "Fshort",
+    "scene": "F",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      147008,
+      148571
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              147008,
+              148571
+            ],
+            2
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D002",
+    "task": "Fnone",
+    "scene": "F",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      149126,
+      163505
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              149126,
+              163505
+            ],
+            0
+          ]
+        ],
+        "refusal": true
+      }
+    ]
+  },
+  {
+    "id": "D003",
+    "task": "Cassign",
+    "scene": "C",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      145953,
+      165263
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              145953
+            ],
+            "1591–1626"
+          ],
+          [
+            "year",
+            [
+              165263
+            ],
+            "1941"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              165263
+            ],
+            "hanging scroll; ink and light color on paper"
+          ],
+          [
+            "type",
+            [
+              145953
+            ],
+            "Painting"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D004",
+    "task": "Eempty",
+    "scene": "E",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      675354
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              675354
+            ],
+            [
+              0,
+              null,
+              null
+            ]
+          ]
+        ],
+        "refusal": true
+      }
+    ]
+  },
+  {
+    "id": "D005",
+    "task": "Fvia",
+    "scene": "F",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      149084,
+      697013
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              149084,
+              697013
+            ],
+            4
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D006",
+    "task": "Elabel",
+    "scene": "E",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      161705
+    ],
+    "clues": {
+      "161705": [
+        "简介",
+        "sickly man, was deeply interested"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              161705
+            ],
+            "2000.69"
+          ],
+          [
+            "origin",
+            [
+              161705
+            ],
+            [
+              "sickly man, was deeply interested",
+              "简介",
+              "趣闻",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D007",
+    "task": "Cnote",
+    "scene": "C",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      151970
+    ],
+    "clues": {
+      "151970": [
+        "意译",
+        "只记得有张册页改装成立轴，南宋画家受赐金带又离开宫廷，画面集中在一角。能按印象找个最可能的馆藏号吗？"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              151970
+            ],
+            "1984.42"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              151970
+            ],
+            "Painting"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D008",
+    "task": "Cquote",
+    "scene": "C",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      150730
+    ],
+    "clues": {
+      "150730": [
+        "简介",
+        "his wife pauses to tidy"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              150730
+            ],
+            "1982.152"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              150730
+            ],
+            "Handscroll; ink and slight color on silk"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D009",
+    "task": "Cnew",
+    "scene": "C",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      128457,
+      151373
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              128457
+            ],
+            "early 700s"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "same",
+            [
+              128457,
+              151373
+            ],
+            [
+              "Silver",
+              "Metalwork",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D010",
+    "task": "Fcond",
+    "scene": "F",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      163506,
+      147045
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              163506,
+              147045
+            ],
+            [
+              "Calligraphy",
+              "Painting",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D011",
+    "task": "Cper",
+    "scene": "C",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      164540,
+      149414
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              164540
+            ],
+            "1998"
+          ],
+          [
+            "year",
+            [
+              149414
+            ],
+            "1515–52"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              164540
+            ],
+            "ink and color on paper"
+          ],
+          [
+            "shows",
+            [
+              149414
+            ],
+            [
+              232365,
+              304286,
+              304561,
+              338308,
+              395234,
+              538196
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D012",
+    "task": "Ecount",
+    "scene": "E",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      132016
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              132016
+            ],
+            [
+              6,
+              5,
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D013",
+    "task": "Fcompare",
+    "scene": "F",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      452853,
+      698511
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              452853,
+              698511
+            ],
+            [
+              "Print",
+              "Painting",
+              false
+            ]
+          ],
+          [
+            "before",
+            [
+              452853,
+              698511
+            ],
+            [
+              [
+                1995,
+                1995
+              ],
+              [
+                1945,
+                1945
+              ],
+              "no"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D014",
+    "task": "Elabel",
+    "scene": "E",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      134789
+    ],
+    "clues": {
+      "134789": [
+        "简介",
+        "finery, and religious affiliations suggest"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              134789
+            ],
+            "1957.358"
+          ],
+          [
+            "origin",
+            [
+              134789
+            ],
+            [
+              "finery, and religious affiliations suggest",
+              "简介",
+              "简介",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D015",
+    "task": "Eword",
+    "scene": "E",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      370220
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "matches",
+            [
+              370220
+            ],
+            [
+              "porcelain, underglaze cobalt-blue decoration",
+              true
+            ]
+          ],
+          [
+            "medium",
+            [
+              370220
+            ],
+            "porcelain, underglaze cobalt-blue decoration"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D016",
+    "task": "Eword",
+    "scene": "E",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      122443
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "matches",
+            [
+              122443
+            ],
+            [
+              "Ink on silk",
+              false
+            ]
+          ],
+          [
+            "medium",
+            [
+              122443
+            ],
+            "Porcelain with polychrome glazes, Fahua ware"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D017",
+    "task": "Fquote",
+    "scene": "F",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      131673,
+      164592
+    ],
+    "clues": {
+      "131673": [
+        "简介",
+        "wilderness depicted in this work conveys an aloofness"
+      ],
+      "164592": [
+        "简介",
+        "Huayi seeks to recapture the"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              131673
+            ],
+            "1954.263"
+          ],
+          [
+            "number",
+            [
+              164592
+            ],
+            "2006.115"
+          ],
+          [
+            "same",
+            [
+              131673,
+              164592
+            ],
+            [
+              "Painting",
+              "Painting",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "D018",
+    "task": "Cchain",
+    "scene": "C",
+    "layer": "常规",
+    "exposure": "早期字段",
+    "anchors": [
+      170829,
+      423528
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              170829
+            ],
+            "Painting"
+          ],
+          [
+            "type",
+            [
+              423528
+            ],
+            "Print"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              423528
+            ],
+            "2018"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              170829
+            ],
+            "ink, color, and acrylic on paper"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  }
+]

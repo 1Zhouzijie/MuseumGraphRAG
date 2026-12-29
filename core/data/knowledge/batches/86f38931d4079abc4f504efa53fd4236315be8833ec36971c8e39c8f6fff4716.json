@@ -1,0 +1,205 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "dccb8b13ffed592364f85c9ee1740ef6085e54bf37281eb3bdcc53ca1a1bc957",
+    "6345eb76f78b7995d158178d5e0bcbd029fb1a7b409d05bea8691f45690ca7ec",
+    "57f02c04eb13cb30b3560b4aa9501af6e3103954dbd4dccc5fe99dce66745aa4",
+    "cdc38692c7bab3fc52b5cba36b743efb60aba5d19d449b2be13852f2712f5b13",
+    "f84a49960b7f0875824216aa4810b7df6eeef833492410d41defc4c88d49fde8",
+    "a0385845120161642ff706e55adc5143af1e35373366f6a9ed9d30667ad76230",
+    "1b37739a1286bc9f9473036de71a1da3f2f9317226d2c88be3fd0c39aa6c6b46",
+    "567f0309d7a4a62620a3c7ef9646ad30cd640d6c02f704ec95642062445ad5e8"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Song Xu",
+        "宋旭"
+      ],
+      [
+        "P",
+        "Lü Meng",
+        "吕蒙"
+      ],
+      [
+        "L",
+        "Wuxing",
+        "吴兴"
+      ],
+      [
+        "L",
+        "Lüshan",
+        "吕山"
+      ],
+      [
+        "L",
+        "Mount Lü",
+        "吕山"
+      ],
+      [
+        "L",
+        "Bian Mountain",
+        "弁山"
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Song Xu",
+        "宋旭"
+      ],
+      [
+        "L",
+        "Wuxing",
+        "吴兴"
+      ],
+      [
+        "L",
+        "Green Cliff Mountain",
+        "青崖山"
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Song Xu",
+        "宋旭"
+      ],
+      [
+        "L",
+        "Wuxing",
+        "吴兴"
+      ],
+      [
+        "L",
+        "Grotto Mountain",
+        "洞山"
+      ],
+      [
+        "L",
+        "Hexi",
+        "合溪"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Yang Yisun",
+        "杨沂孙"
+      ],
+      [
+        "P",
+        "Zhongchang Tong",
+        "仲长统"
+      ],
+      [
+        "L",
+        "Beijing",
+        "北京"
+      ],
+      [
+        "L",
+        "Jiangnan",
+        "江南"
+      ],
+      [
+        "S",
+        "On Happiness",
+        "乐志论"
+      ],
+      [
+        "S",
+        "Taiping rebellion",
+        "太平天国"
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Yang Yisun",
+        "杨沂孙"
+      ],
+      [
+        "P",
+        "Zhongchang Tong",
+        "仲长统"
+      ],
+      [
+        "L",
+        "Beijing",
+        "北京"
+      ],
+      [
+        "L",
+        "Jiangnan",
+        "江南"
+      ],
+      [
+        "S",
+        "On Happiness",
+        "乐志论"
+      ],
+      [
+        "S",
+        "Taiping rebellion",
+        "太平天国"
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Yang Yisun",
+        "杨沂孙"
+      ],
+      [
+        "P",
+        "Zhongchang Tong",
+        "仲长统"
+      ],
+      [
+        "L",
+        "Beijing",
+        "北京"
+      ],
+      [
+        "L",
+        "Jiangnan",
+        "江南"
+      ],
+      [
+        "S",
+        "On Happiness",
+        "乐志论"
+      ],
+      [
+        "S",
+        "Taiping rebellion",
+        "太平天国"
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Guo Min",
+        "郭敏"
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Guo Min",
+        "郭敏"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1596,
+      "output": 353,
+      "cost_upper_cny": 0.006016
+    }
+  ]
+}

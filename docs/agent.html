@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Follow the decisions of a bounded GraphRAG agent in four recorded dialogues, a controller comparison and one controlled repair.">
+<title>Agent walkthrough · MuseumGraphRAG</title>
+<link rel="icon" href="../core/inquiry/static/seal.svg">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#133731;--paper:#f8f6ef;--jade:#0c3732;--muted:#48605a;--line:#ccd5cd;--warm:#ebc692;--rust:#923e26;--mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;--book:"Iowan Old Style",Baskerville,Georgia,serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button,a{color:inherit;cursor:pointer;font:inherit}
+button{background:none;border:0;padding:0}
+a{text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--rust)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #bd702b;outline-offset:4px}
+svg{display:block;flex-shrink:0}
+header,main,footer{width:min(1320px,92vw);margin-inline:auto}
+header,footer,.logo,.links,nav,.eyebrow,.intro,.controls,.meter,.operation,.exhibition,.eyebrow span,.actions{display:flex;align-items:center}
+header,footer,.eyebrow,.intro,.operation{justify-content:space-between}
+header{height:85px;border-bottom:1px solid var(--line);gap:10px}
+.logo{font:600 23px/1.2 Georgia,serif;letter-spacing:-.8px;gap:12px;text-decoration:none}
+.links{gap:28px;font-size:14px;font-weight:500}
+.links a{text-decoration:none}
+nav{flex-wrap:wrap;gap:6px clamp(15px,2.4vw,39px);padding:16px 0 19px}
+nav button{font-size:15px;line-height:1.5;color:var(--muted);font-weight:500;border-bottom:2px solid transparent;padding:6px 0;white-space:nowrap}
+nav button[aria-current=true]{border-color:var(--rust);color:var(--ink)}
+nav button:hover{color:var(--rust)}
+#hero{background:radial-gradient(ellipse at 45% 43%,#184f46 0%,#0e3c36 45%,#092e2a 95%);color:#fff9ed;border-radius:9px;overflow:hidden;--pad:clamp(26px,3.6vw,55px);--height:clamp(115px,11.55vw,165px);--node:clamp(52px,5.2vw,74px)}
+.top{padding:clamp(23px,2.4vw,35px) var(--pad) 0}
+.eyebrow{gap:13px}
+.eyebrow span{gap:12px;color:var(--warm);font-size:clamp(12px,1.05vw,16px);font-weight:650;letter-spacing:.13em;text-transform:uppercase}
+#cost{font:500 clamp(12px,1.05vw,16px)/1.4 var(--mono);color:#d0e6dc;letter-spacing:-.02em;text-align:right}
+h1,h2,h3,p,figure,ul{margin:0}
+h1{font:400 clamp(38px,4.2vw,64px)/1.09 var(--book);letter-spacing:-.033em;text-wrap:balance;margin:18px 0 10px}
+#lede{color:#def0e8;font-size:clamp(16px,1.6vw,23px);line-height:1.4;letter-spacing:-.01em}
+#diagram{padding:clamp(25px,2.4vw,36px) var(--pad);min-width:0}
+.chain{display:grid;grid-template-columns:23% 15.5% 23% 15.5% 23%;align-items:start}
+figure,.exhibition{text-align:center;min-width:0}
+.artwork{display:block;position:relative;text-decoration:none;color:#fff9ed}
+.artwork:hover{color:var(--warm)}
+.artwork img{display:block;width:100%;height:var(--height);object-fit:cover;background:#d8d0bb;border-radius:4px;outline:1px solid #fef7e33b;outline-offset:-1px}
+.artwork:hover img{outline:2px solid var(--warm)}
+figcaption{margin:13px -12% 0;font:400 clamp(19px,1.98vw,30px)/1.1 var(--book);letter-spacing:-.018em}
+figcaption small,.exhibition span{display:block;font:500 clamp(13px,1.2vw,18px)/1.2 var(--mono);color:#bcd8ce;margin-top:7px}
+.exhibition{flex-direction:column;position:relative;justify-content:center;height:var(--height)}
+.exhibition:before{content:"";position:absolute;width:100%;top:50%;border-top:1.5px solid #dbbc8b}
+.exhibition i{display:grid;position:relative;place-items:center;background:#123c35;border:1.5px solid #e0bf8b;border-radius:50%;width:var(--node);height:var(--node);color:var(--warm)}
+.exhibition i:before,.exhibition i:after{content:"";position:absolute;background:#edcc98;width:7px;height:7px;border-radius:50%;top:calc(50% - 3px)}
+.exhibition i:before{left:-4px}.exhibition i:after{right:-4px}
+.exhibition i svg{width:50%}
+.exhibition span{position:absolute;top:calc(50% + var(--node)/2 + 4px);color:var(--warm)}
+.exhibition em{position:absolute;bottom:calc(50% + var(--node)/2 + 11px);font-size:clamp(12px,1.12vw,16px);line-height:1;font-style:normal;color:var(--warm)}
+#hero[data-progress="search"] .interior{opacity:.28}
+#hero[data-progress="extend"] .interior{opacity:.6}
+#hero[data-progress="extend"] .exhibition:before{border-top-style:dashed}
+#hero[data-progress="verify"] .interior img{outline:2px solid var(--warm);outline-offset:3px}
+.interior{transition:opacity .2s}
+#rail{display:flex;align-items:stretch;background:#000e0b39;border-top:1px solid #afc9bf50;padding:0 calc(var(--pad) * .68)}
+#rail button{flex:1;position:relative;align-self:stretch;text-align:left;min-width:0;padding:clamp(16px,1.6vw,24px) clamp(9px,1.15vw,19px);line-height:1.25}
+#rail button+button:before{content:"";position:absolute;left:0;top:21%;height:58%;width:1px;background:#a2bdb137}
+#rail button:hover,#rail button[aria-current=step]{background:#fffae808}
+#rail button[aria-current=step]:after{content:"";height:3px;position:absolute;top:-1px;left:0;right:0;background:var(--warm)}
+#rail strong{display:block;font-size:clamp(16px,1.52vw,22px);font-weight:580;letter-spacing:-.015em}
+#rail b{font:500 .83em var(--mono);margin-right:9px;color:var(--warm)}
+#rail small{display:block;margin-top:7px;color:#bed9d1;font-size:clamp(13px,1.19vw,18px)}
+.facts{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:20px;min-height:calc(var(--height) + 68px)}
+.fact{padding:25px;border:1px solid #aecfc33b;border-radius:5px;display:flex;flex-direction:column;justify-content:center;background:#03211c40}
+.fact.active{border-color:#edcc98ae;background:#edcc980b}
+.fact b{color:var(--warm);font:500 15px/1.35 var(--mono)}
+.fact strong{display:block;font:400 clamp(24px,2.6vw,36px)/1.1 var(--book);margin:16px 0 12px;text-wrap:balance}
+.fact small{font-size:16px;color:#c8e4d8}
+.reading{padding:clamp(22px,2.4vw,36px) 0}
+.intro{gap:12px;margin-bottom:17px}
+.meter{gap:12px;color:var(--rust);font-size:12px;font-weight:650;letter-spacing:.12em;text-transform:uppercase}
+.meter:before{content:"";height:1px;width:22px;background:currentColor}
+.controls{gap:9px}
+.controls button{font-size:14px;font-weight:550;line-height:1;border-radius:24px;border:1px solid #aabdb5;padding:12px 19px}
+.controls button:last-child{background:#16493e;border-color:#16493e;color:#fff}
+.controls button:hover{background:#e7ece5}
+.controls button:last-child:hover{background:#246555}
+.controls button:disabled{opacity:.45;cursor:default}
+.commentary{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(25px,5vw,82px)}
+h2{font:400 clamp(28px,2.65vw,42px)/1.12 var(--book);letter-spacing:-.026em;margin-bottom:9px}
+#explanation{font-size:clamp(16px,1.26vw,18px);color:#354e48;line-height:1.56;max-width:68ch}
+.kernel{align-self:start;border-left:2px solid #aabfb2;padding:4px 0 4px 24px}
+.operation{gap:16px;margin-bottom:10px}
+#tool{font:600 15px/1.5 var(--mono);overflow-wrap:anywhere}
+#outcome{font:600 13px/1.35 var(--mono);letter-spacing:.03em;color:var(--rust)}
+#invariant{color:var(--muted);font-size:15px}
+.actions{gap:16px;flex-wrap:wrap;margin-top:12px}
+.actions a,summary{font-size:14px;font-weight:550}
+details{border-top:1px solid var(--line);padding:16px 0 19px}
+summary{cursor:pointer}
+#detail{display:grid;grid-template-columns:1.2fr 1fr;gap:26px;margin-top:18px}
+#detail p{font-size:15px;line-height:1.6;color:var(--muted);max-width:75ch}
+#detail code{display:block;font:14px/1.65 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+footer{align-items:start;border-top:1px solid var(--line);padding:19px 0 36px;gap:24px;font-size:13px;color:var(--muted)}
+footer p{max-width:76ch}
+footer a{white-space:nowrap}
+@media(max-width:940px){
+ header{height:72px}.links{gap:14px}.logo{font-size:20px}header .links a:last-child{display:none}
+ nav{gap:20px}nav button{font-size:14px}
+ #hero{--pad:25px;--node:46px;--height:11.8vw}
+ .exhibition em{bottom:calc(50% + 30px)}.exhibition span{top:calc(50% + 25px)}
+ figcaption{font-size:clamp(16px,2.2vw,18px)}#rail{padding:0 6px}#rail b{margin-right:5px}
+ #rail small{font-size:12px}#rail strong{font-size:15px}
+ .facts{gap:12px}.fact{padding:19px}.fact b{font-size:13px}.fact small{font-size:14px}
+}
+@media(max-width:740px){
+ header,main,footer{width:min(92vw,640px)}header{height:67px}.logo{font-size:19px;gap:8px}.logo img{width:30px;height:30px}
+ header .links a:not(:first-child){display:none}.links{font-size:13px}
+ nav{display:flex;gap:5px 18px;flex-wrap:wrap;padding:11px 0 14px}nav button{font-size:13px;padding:4px 0}
+ #hero{--pad:20px;--height:clamp(60px,15.6vw,95px);--node:29px}
+ .eyebrow{align-items:start;flex-direction:column;gap:6px}.eyebrow span{font-size:11px;gap:9px}.eyebrow svg{width:20px;height:20px}
+ #cost{text-align:left;font-size:11.5px}
+ .top{padding-top:20px}h1{font-size:clamp(32px,7vw,40px);margin:13px 0 9px}
+ #lede{font-size:15px}#diagram{padding:21px var(--pad)}
+ .chain{grid-template-columns:1fr;position:relative}
+ .artwork{display:grid;grid-template-columns:41% 1fr;align-items:center;gap:15px}
+ figcaption{text-align:left;margin:0;font-size:clamp(17px,4.8vw,24px)}figcaption small{font-size:12px;margin-top:5px}
+ .exhibition{flex-direction:row;justify-content:flex-start;height:46px;padding-left:calc(20.5% - var(--node)/2);gap:8px}
+ .exhibition em,.exhibition span{position:static;font-size:12px;margin:0}
+ .exhibition em{margin-left:calc(20.5% - var(--node)/2 + 9px)}
+ .exhibition:before{left:20.5%;height:100%;top:0;width:0;border:0;border-left:1.5px solid #dbbc8b}
+ .exhibition i{flex-shrink:0}.exhibition i:before,.exhibition i:after{display:none}
+ #hero[data-progress="extend"] .exhibition:before{border-left-style:dashed}
+ #rail{padding:0}#rail button{padding:13px 2px;text-align:center}
+ #rail b{display:block;font-size:12px;margin:0 0 4px}#rail strong{font-size:clamp(11px,2.95vw,14px)}
+ #rail small{display:none}.commentary,#detail,.facts{grid-template-columns:1fr;gap:17px}
+ .facts{gap:9px}.fact{padding:15px}.fact strong{margin:6px 0;font-size:23px}
+ .kernel{padding-left:16px}.meter:before{display:none}.meter{font-size:11px}
+ .controls{gap:6px}.controls button{font-size:13px;padding:10px 15px}
+ footer{flex-direction:column;gap:10px}footer .links{flex-wrap:wrap;gap:12px 20px}footer .links a{display:inline}
+}
+@media(max-width:365px){.logo{font-size:16px}#hero{--pad:14px}.controls button{padding:10px 11px}.meter{font-size:10px}.exhibition em{margin-left:13px}}
+@media(prefers-reduced-motion:reduce){.interior{transition:none}}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="building" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M2 11 16 4l14 7H2Zm2 14h24M2 28h28M7 14v8m6-8v8m6-8v8m6-8v8"/></g></symbol>
+</svg>
+<header>
+ <a class="logo" href="../README.md"><img alt="" src="../core/inquiry/static/seal.svg" width="35" height="35">MuseumGraphRAG</a>
+ <div class="links"><a href="tour.html">Visitor tour ↗</a><a href="media/architecture.svg">Architecture</a><a href="benchmarks.md">Evaluation</a></div>
+</header>
+<main>
+ <nav aria-label="Case studies and comparisons" id="cases"></nav>
+ <section id="hero" aria-labelledby="heading">
+  <div class="top">
+   <div class="eyebrow">
+    <span><svg aria-hidden="true" width="26" height="26" viewBox="0 0 26 26" stroke="currentColor" stroke-width="1.6" fill="none"><path d="M5 14 12 5l10 5-6 11L5 14l17-4M12 5l4 16"/><g fill="#123c35"><circle cx="5" cy="14" r="3"/><circle cx="12" cy="5" r="3"/><circle cx="22" cy="10" r="3"/><circle cx="16" cy="21" r="3" fill="currentColor"/></g></svg><span id="label">Agent trace</span></span>
+    <p id="cost"></p>
+   </div>
+   <h1 id="heading">What connects a painting and a dish?</h1>
+   <p id="lede"></p>
+  </div>
+  <div id="diagram">
+   <div id="chain" class="chain" aria-label="Four exhibition edges between two works">
+    <figure><a class="artwork" href="https://clevelandart.org/art/1915.110" target="_blank" rel="noreferrer">
+     <img src="media/1915.110.jpg" alt="Children in a garden, painted on silk" width="1263" height="692"><figcaption>Children at Play<small>1915.110</small></figcaption></a></figure>
+    <div class="exhibition interior"><i><svg aria-hidden="true" viewBox="0 0 32 32"><use href="#building"/></svg></i><em>Exhibition</em><span>383281</span></div>
+    <figure class="interior"><a class="artwork" href="https://clevelandart.org/art/1964.228" target="_blank" rel="noreferrer">
+     <img src="media/1964.228.jpg" alt="Low table with dragons carved into its apron" width="900" height="400"><figcaption>Low Table<small>1964.228</small></figcaption></a></figure>
+    <div class="exhibition interior"><i><svg aria-hidden="true" viewBox="0 0 32 32"><use href="#building"/></svg></i><em>Exhibition</em><span>310300</span></div>
+    <figure><a class="artwork" href="https://clevelandart.org/art/1989.306" target="_blank" rel="noreferrer">
+     <img src="media/1989.306.jpg" alt="A ceramic dish with a dark floral exterior" width="1263" height="648"><figcaption>Dish with Zhang Guolao<small>1989.306</small></figcaption></a></figure>
+   </div>
+   <div id="facts"></div>
+  </div>
+  <div id="rail" role="group" aria-label="Select a decision"></div>
+ </section>
+ <noscript>Enable JavaScript to browse the steps or read the <a href="architecture.md">architecture notes</a>.</noscript>
+ <section class="reading" aria-label="Decision details">
+  <div class="intro">
+   <p id="meter" class="meter"></p>
+   <div class="controls"><button id="back" type="button">Previous</button><button id="next" type="button">Replay</button></div>
+  </div>
+  <div class="commentary" aria-live="polite" aria-atomic="true">
+   <div><h2 id="title"></h2><p id="explanation"></p></div>
+   <div class="kernel">
+    <div class="operation"><code id="tool"></code><span id="outcome"></span></div>
+    <p id="invariant"></p>
+    <div class="actions"><a id="source" href="../core/gallery/kernel.py">View implementation</a><a id="proof" href="traces.json">Recorded trace</a></div>
+   </div>
+  </div>
+ </section>
+ <details id="record"><summary>Question and execution record</summary><div id="detail"><p lang="zh" id="request"></p><code id="log"></code></div></details>
+</main>
+<footer>
+ <p>English commentary on recorded Chinese queries. The repair case uses an injected omission. Use ← and → to step through a case. Object photographs link to the Cleveland Museum of Art.</p>
+ <div class="links"><a href="resources.md">Credits</a><a href="../examples/trace.py">Python demo</a><a href="benchmarks.md">Results</a></div>
+</footer>
+<script src="agent.js"></script>
+</body>
+</html>

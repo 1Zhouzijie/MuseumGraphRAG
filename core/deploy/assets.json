@@ -1,0 +1,43 @@
+{
+  "weights": {
+    "advanced/clip/config.json": "493ef57ff783e42d1530c91b53469b7fdf8db8a9c1408e86998fcb7899a4f495",
+    "advanced/clip/preprocessor_config.json": "6f638fb9401a6d6296feff533ee7efe657b787c49f954f82f5906b36ef2a1b1f",
+    "advanced/clip/text_model_quantized.onnx": "73baab855d406190da9faa498cfedf65f15cf309f4cc7385b7b032e6d08e5c3a",
+    "advanced/clip/tokenizer.json": "f7f3b7af117d467b58374797691a6438d3e6b9e9cef800dfd5dced7f697a90cd",
+    "advanced/clip/vision_model_quantized.onnx": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+    "advanced/nli/config.json": "79862295be1538a947e0f56d495ef8d658c3eaebcfb42c7ad96229d195ca745d",
+    "advanced/nli/model.onnx": "79f8cda2b1230585a95ea0514a6f1bd21c5c986ba0529bb3261213a3e195fa6e",
+    "advanced/nli/tokenizer.json": "b2116c05e7305eea30394284760789681c5b3440dd4cd9a8c77539da68f9e8a6",
+    "advanced/rank/config.json": "cc2cfe51aa3fd759d21d21acf5dfd6994aa67a3c9210636d22e143699d336c77",
+    "advanced/rank/model_qint8_arm64.onnx": "1825907d6c1a9001ff78124780bbde20a614a8c3df3b63409cf3c72c6fe5c8b4",
+    "advanced/rank/tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626",
+    "e5/model_quantized.onnx": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193",
+    "e5/tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+    "frontier/models/dinov2-with-registers-base/config.json": "6af60aa760138fc90db0ba37b7701730b140b9bf1742514412d03050e72bf7e0",
+    "frontier/models/dinov2-with-registers-base/model.safetensors": "7a6f7b3b9fa4b8732e707476a03cd6cdce210048582f21aafb7991c17d98e362",
+    "frontier/models/grounding-dino-tiny/added_tokens.json": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2",
+    "frontier/models/grounding-dino-tiny/config.json": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a",
+    "frontier/models/grounding-dino-tiny/model.safetensors": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+    "frontier/models/grounding-dino-tiny/preprocessor_config.json": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+    "frontier/models/grounding-dino-tiny/special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "frontier/models/grounding-dino-tiny/tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "frontier/models/grounding-dino-tiny/tokenizer_config.json": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+    "frontier/models/grounding-dino-tiny/vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "frontier/models/sam2.1-hiera-tiny/config.json": "860aff9751b139d83a4ad7df1e5535416fded533e0ead02625edbefcb9953cce",
+    "frontier/models/sam2.1-hiera-tiny/model.safetensors": "48c14467e5cf9e51870511feb72c89688e82dd74523142c0538b663e193ac2a7",
+    "frontier/models/sam2.1-hiera-tiny/preprocessor_config.json": "6ebf229ee259368ce4a8d4f2fe893a72b053023710853e257253939e601f583d",
+    "frontier/models/sam2.1-hiera-tiny/processor_config.json": "f8a68e865cfad115c1c2763f3d93eca7b1c622da06da2a9273eb437fb2389b6d",
+    "lab11/Qwen3VL-4B-Instruct-Q4_K_M.gguf": "66358cb18bb6b3b1b6675aa412c7a88ef01d228f481184d13668e5201c730a0a",
+    "lab11/dino.onnx": "83141175ec78b4ff9a2bb58a4c7c264ba0054d1c2e122e5a8114b79a8d4179ea",
+    "lab11/macos-arm64.tar.gz": "51f936d10509efdfce0ceb6f438037e240de186cd1c598c8df38e20519866bef",
+    "lab11/mmproj-Qwen3VL-4B-Instruct-F16.gguf": "256f3a43bd4205ffef48d6b92715e1e70b5b0e9aef06522584967513a9985331"
+  },
+  "indexes": {
+    "phase2-e5.npz": "e495e6faa7468bd4f8af83b23b519d8fad2dbf98abb1af170aca0b4629ac57b6",
+    "phase4-metadata.npz": "21fdba28089aa9cb61957151224c69a7f46ba253a8461e2839b357c401c137d6",
+    "advanced/clip.npz": "71721b23f37c1494a698aa7a4e9191e81eb5d6bca501df5b5cc5c1aad8cfca77",
+    "lab11/dino.npz": "65a4c09a5ef1b33839317f5202650ba8e18304e07437c51d537f690bf87292bf",
+    "lab11/profiles.npz": "995d49f75f28ffc856bc591e5cae6d231ed66f63f00efc7de587532e7919198d"
+  },
+  "llama_server": "b98ac18a32c1f421253cdf26b304884469a9f40f585d1bab8579544ca3a3108f"
+}

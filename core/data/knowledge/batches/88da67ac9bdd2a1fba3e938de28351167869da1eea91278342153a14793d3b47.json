@@ -1,0 +1,330 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "547e95af272d76cb74249d8db79c77cb3edd42a5c41d3ce931f73d9986469647",
+    "0cd174e6a79537428b5fe191a6c66a4a5cb31023cce4211030a22e80e1c1c3f5",
+    "4d44fc80d517fc81f9c3af6e414a373e3cdcb21a8633023e776a532ab29860ea",
+    "ef262fb6fa86802f0ffeb6d46b7ee6c59a0397d21decc565c51323054eb23e47",
+    "717886b11336dd3f773c13cde432e20fd5841c32449492db1d0597f6c5b34a15",
+    "d37e4405401e590ebc0e4f17fe97083e4c8f59d09bd9a840e3913863c0597f4f",
+    "36984546a9e4b1903b13abe54142fb1309d785c581e5c20c72500cf11c060bbb",
+    "8efcb98b1ce1e522e58344cd294522fc04a3e20ac8e76cf0b3e94b392e6beb40",
+    "9e6d73c816a645eb24aaaa35696e65d142bd9ef08ae7cddb57db32fa693a6b11",
+    "ff36bf34810a48d2682d6921e1da5cb35020b990367ac4876536f12dd4526ba9"
+  ],
+  "response": {
+    "0": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Hua Yan",
+        ""
+      ],
+      [
+        "P",
+        "Tao Qian",
+        ""
+      ],
+      [
+        "P",
+        "Tao Yuanming",
+        ""
+      ],
+      [
+        "C",
+        "recluse",
+        ""
+      ],
+      [
+        "S",
+        "Drinking Wine",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Hua Yan",
+        ""
+      ],
+      [
+        "L",
+        "Taihu",
+        ""
+      ],
+      [
+        "L",
+        "Lake Tai",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "S",
+        "Ten Bamboo Studio Collection of Calligraphy and Painting",
+        ""
+      ],
+      [
+        "L",
+        "Nanjing",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ],
+      [
+        "L",
+        "Korea",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "S",
+        "Ten Bamboo Studio Collection of Calligraphy and Painting",
+        ""
+      ],
+      [
+        "S",
+        "Mustard Seed Garden Manual of Painting",
+        ""
+      ],
+      [
+        "L",
+        "Nanjing",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ],
+      [
+        "L",
+        "Korea",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Min Zhen",
+        ""
+      ],
+      [
+        "P",
+        "Tang Yin",
+        ""
+      ],
+      [
+        "L",
+        "Jingdezhen",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ],
+      [
+        "P",
+        "Huang Shen",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Min Zhen",
+        ""
+      ],
+      [
+        "P",
+        "Tang Yin",
+        ""
+      ],
+      [
+        "L",
+        "Jingdezhen",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ],
+      [
+        "P",
+        "Huang Shen",
+        ""
+      ],
+      [
+        "P",
+        "Dailili Shanren",
+        ""
+      ],
+      [
+        "S",
+        "Elephant, Horse, and Hare",
+        ""
+      ],
+      [
+        "C",
+        "Buddhism",
+        ""
+      ],
+      [
+        "C",
+        "Confucianism",
+        ""
+      ],
+      [
+        "C",
+        "Daoism",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Min Zhen",
+        ""
+      ],
+      [
+        "P",
+        "Tang Yin",
+        ""
+      ],
+      [
+        "L",
+        "Jingdezhen",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ],
+      [
+        "P",
+        "Huang Shen",
+        ""
+      ],
+      [
+        "P",
+        "Dailili Shanren",
+        ""
+      ],
+      [
+        "S",
+        "Cat and Butterfly",
+        ""
+      ],
+      [
+        "S",
+        "Banana Plant",
+        ""
+      ],
+      [
+        "C",
+        "literati",
+        ""
+      ],
+      [
+        "C",
+        "Buddhism",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Min Zhen",
+        ""
+      ],
+      [
+        "P",
+        "Tang Yin",
+        ""
+      ],
+      [
+        "L",
+        "Jingdezhen",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ],
+      [
+        "P",
+        "Huang Shen",
+        ""
+      ],
+      [
+        "P",
+        "Dailili Shanren",
+        ""
+      ],
+      [
+        "S",
+        "Cat and Butterfly",
+        ""
+      ],
+      [
+        "S",
+        "Banana Plant",
+        ""
+      ],
+      [
+        "C",
+        "literati",
+        ""
+      ],
+      [
+        "C",
+        "Buddhism",
+        ""
+      ]
+    ],
+    "9": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1571,
+      "output": 492,
+      "cost_upper_cny": 0.007078
+    }
+  ]
+}

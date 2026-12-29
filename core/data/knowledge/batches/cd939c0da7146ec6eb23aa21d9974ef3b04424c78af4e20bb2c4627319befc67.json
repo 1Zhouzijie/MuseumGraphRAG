@@ -1,0 +1,70 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "45adc2ede67c64aea56d8328dd8f9211e21c81b1e2a90ad209a3cda851e3cf87",
+    "7e8c02ba243dd5e5726c52c74fede828e75835d105524dfbafedc1c80d8d56a2",
+    "436ea17a780b485669bdd243e1d659662f1dbf99b2b0e716b28b3a21d659ad41",
+    "e8f7307c6ba1b4733dfa948b86b865ab63a1624582c7d488e400b4bf2b95563f",
+    "c3c853c29f628346b1b3a4809b028e4f07016ccd3bfc847861a7c99d93c19eb6",
+    "6f62dc3d2a2a5efa22aef928e2abe3d115c15cd81530bd62cb790308061f3ac8",
+    "dd084ebabc1878d8ad2322660bb568d0430c0bfbdefedfc3c374e16029fd4c03",
+    "ea99ed4ecdd0def1a9703c850d746ef89f58704576e7473dd0498fb570aadd50",
+    "fff9e59aff190d02f27020b5fee9abebfdb4a966f4fa4bc40df2a5ef36b84e8f",
+    "de03f49436d062bddbb1119b58513d0427843bba09514f329e4de93c766e9c5e",
+    "edb9d3176dbcc9d2e92b56e4e62720072a7665a2915647945cf8c45eb9563f49",
+    "8deeaf838fe3cb4719784a8ce084d9260d81f32285b5b8287978663483c52069",
+    "a9ff684835545f181c0784bab98245403c41dc822543948271ebc5a58751959f",
+    "df7a829a7c578c8687728ad03bbee52a97dbbbeb6305cf0654eabfe43ece7f6e",
+    "889a22ed456485f269781b51204e36782f2f26914b4cdc8ff1f040c2c3b34415",
+    "e53bc2995259e1d42b7d92c28001eccdecc4d81aa33fee16f7a90b3251450296"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "S",
+        "Mustard Seed Garden Painter's Manual",
+        ""
+      ]
+    ],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [
+      [
+        "P",
+        "Buddha",
+        ""
+      ],
+      [
+        "L",
+        "Shanghai",
+        ""
+      ],
+      [
+        "L",
+        "Dali",
+        ""
+      ]
+    ],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 718,
+      "output": 98,
+      "cost_upper_cny": 0.00222
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" role="img" aria-labelledby="title desc" width="1120" height="456" viewBox="0 0 1120 456">
+  <title id="title">How MuseumGraphRAG handles questions and photos</title>
+  <desc id="desc">The agent resolves text requests with tools backed by the catalogue. Local photo search uses a separate route. Both return object references to the visitor interface.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1 8 5 1 9" fill="none" stroke="#186654" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="rust" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1 8 5 1 9" fill="none" stroke="#a34a2f" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      text { font-family: "Helvetica Neue",Arial,"Liberation Sans",sans-serif; fill: #142f2d; font-size: 21px }
+      .key { font-size: 18px; font-weight: 700; letter-spacing: 1.35px; fill: #226252 }
+      .lead { font-size: 26px; font-weight: 700; letter-spacing: -.35px }
+      .note { font-size: 20px; fill: #415954 }
+      .white { fill: #fff }
+      .mint { fill: #bbe6d5 }
+      .ochre { fill: #934221 }
+      .link { fill: none; stroke: #186654; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; marker-end: url(#arrow) }
+      .branch { stroke: #a34a2f; marker-end: url(#rust) }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1118" height="454" rx="18" fill="#f6f8f5" stroke="#d4dfd9" stroke-width="2"/>
+  <g transform="translate(24 24)">
+    <rect width="300" height="164" rx="14" fill="#ffffff" stroke="#c8d9d1" stroke-width="2"/>
+    <g transform="translate(20 21) scale(.92)" stroke="#16705c" stroke-width="2.55" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h21a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H15l-9 6v-6a4 4 0 0 1-4-4V6a4 4 0 0 1 4-4Z M9 10h15M9 16h10"/></g>
+    <text class="lead" x="63" y="45">Question</text>
+    <line x1="21" y1="66" x2="279" y2="66" stroke="#d5e2db" stroke-width="1.6"/>
+    <text class="note" x="21" y="103">Resolve references</text>
+    <text class="note" x="21" y="135">Keep order and focus</text>
+  </g>
+  <g transform="translate(380 24)">
+    <rect width="360" height="164" rx="14" fill="#0a493e" stroke="#0a493e" stroke-width="2"/>
+    <g transform="translate(20 21) scale(.92)" stroke="#b6efda" stroke-width="2.55" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="11" y="1" width="10" height="8" rx="2"/><rect x="1" y="23" width="10" height="8" rx="2"/><rect x="21" y="23" width="10" height="8" rx="2"/><path d="M16 9v7M6 23v-7h20v7"/></g>
+    <text class="lead white" x="63" y="45">Agent runtime</text>
+    <line x1="21" y1="66" x2="339" y2="66" stroke="#518779" stroke-width="1.6"/>
+    <text class="note white" x="21" y="103">Validate typed goals</text>
+    <text class="note white" x="21" y="135">Update the task graph</text>
+  </g>
+  <g transform="translate(796 24)">
+    <rect width="300" height="164" rx="14" fill="#ffffff" stroke="#c8d9d1" stroke-width="2"/>
+    <g transform="translate(20 21) scale(.92)" stroke="#16705c" stroke-width="2.55" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M25 16v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16 M10 10h5m-5 6h3m-3 6h8M18 9l4 4 9-10"/></g>
+    <text class="lead" x="63" y="45">Response</text>
+    <line x1="21" y1="66" x2="279" y2="66" stroke="#d5e2db" stroke-width="1.6"/>
+    <text class="note" x="21" y="103">Check claims and scope</text>
+    <text class="note" x="21" y="135">Cite, clarify or abstain</text>
+  </g>
+  <g transform="translate(24 268)">
+    <rect width="300" height="164" rx="14" fill="#ffffff" stroke="#c8d9d1" stroke-width="2"/>
+    <g transform="translate(20 21) scale(.92)" stroke="#16705c" stroke-width="2.55" fill="none" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="16" cy="6" rx="13" ry="5"/><path d="M3 6v20c0 6.5 26 6.5 26 0V6M3 16c0 6.5 26 6.5 26 0"/></g>
+    <text class="lead" x="63" y="45">Catalogue</text>
+    <line x1="21" y1="66" x2="279" y2="66" stroke="#d5e2db" stroke-width="1.6"/>
+    <text class="note" x="21" y="103">Extract and link records</text>
+    <text class="note" x="21" y="135">Index by object ID</text>
+  </g>
+  <g transform="translate(380 268)">
+    <rect width="360" height="164" rx="14" fill="#e5f2eb" stroke="#c8d9d1" stroke-width="2"/>
+    <g transform="translate(20 21) scale(.92)" stroke="#16705c" stroke-width="2.55" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="20" r="4"/><circle cx="15" cy="5" r="4"/><circle cx="27" cy="13" r="4"/><circle cx="21" cy="27" r="4"/><path d="m9 16 4-7m6-2 5 4m1 6-3 6m-5 2-6-3m0-3 12-5"/></g>
+    <text class="lead" x="63" y="45">Graph and text tools</text>
+    <line x1="21" y1="66" x2="339" y2="66" stroke="#d5e2db" stroke-width="1.6"/>
+    <text class="note" x="21" y="103">Rank candidate records</text>
+    <text class="note" x="21" y="135">Verify paths in TuGraph</text>
+  </g>
+  <g transform="translate(796 268)">
+    <rect width="300" height="164" rx="14" fill="#fff8f2" stroke="#e0c3b1" stroke-width="2"/>
+    <g transform="translate(20 21) scale(.92)" stroke="#a34a2f" stroke-width="2.55" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="30" height="26" rx="3"/><circle cx="22" cy="11" r="3"/><path d="m2 22 9-10 8 9 4-4 8 8"/></g>
+    <text class="lead" x="63" y="45">Photo search</text>
+    <line x1="21" y1="66" x2="279" y2="66" stroke="#e8d3c4" stroke-width="1.6"/>
+    <text class="note" x="21" y="103">Match images locally</text>
+    <text class="note" x="21" y="135">Check local geometry</text>
+  </g>
+  <g class="link">
+    <path d="M334 106h36"/>
+    <path d="M750 106h36"/>
+    <path d="M334 350h36"/>
+    <path d="M412 198v60"/>
+    <path d="M708 258v-60"/>
+  </g>
+  <text x="430" y="235" class="note">Tool calls</text>
+  <text x="690" y="235" text-anchor="end" class="note">Evidence</text>
+  <path d="M828 258v-60" class="link branch"/>
+  <text x="846" y="235" class="note ochre">Local matches</text>
+</svg>

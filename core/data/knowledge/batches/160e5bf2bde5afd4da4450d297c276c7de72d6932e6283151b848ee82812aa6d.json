@@ -1,0 +1,71 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "e7b7e480ad2edc4da9ae0b1cfaa4b7f23d6185e4f1c8bdc2aad3ed46000e0d6e",
+    "84752d940794f1744a46e023e1b54fd04016be3ca4779d3fe5525470098ecc37",
+    "cbbb16cd3b7b1f51387b2272ea7a1739559a4ad699cdb860a3d6f1413ee3eec5",
+    "fc843193d1b3543ec14a2001bf0dfc83cb3a14e6b130af937623689742030316",
+    "063c58d8f199e778f6d19e02d414a69693121215996c5bf881f3dd7bc3798137",
+    "f0cf79e03c4469ea26ca04726caf7deed554e1990bef315d71e2be09bf46eb6b",
+    "ca664bdb95d4da8e52c172ca67148e7ca700062343d247b4fc9727ed0bf9d26f",
+    "8d41d63cd19356c907632c16800281ab870faae26bd2004e16199564bcd52b8b",
+    "ef0ad563da556b02fbe7ed92f5ddcc51e251effa621c41ccc48f6ba6cc295c49",
+    "d47a048cc99881b8bfbe95183057b9db981429662b86f8d0334b2fafd0f165b5",
+    "7fa0451b162ae6dd2e6e5cb94246e6788928e4e9bcdd97a018b454f32472d0a0",
+    "2d8c1f9bee5c2abe07b06e569530ced278b7422e6d0b27706e9bf81fb56054ff",
+    "14789efef30dffe2c60327d401f09abe36556af1fea99bb24b6b70c31df0c9b4",
+    "669ede6761db75705c6bd28b72e39d8fa9a675c65255c41230e41abffcb82fdb",
+    "a4a6b7593557ee46c90ae51a6a42bdafa1a021c356b9659a88f9cb30a513e458",
+    "11ce19bb69c6bc869427372c95478106cfe3c88068bd70842a4596b7da6a00a1"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "P",
+        "Guanyin",
+        "观音"
+      ]
+    ],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [
+      [
+        "P",
+        "Qiu Ying",
+        "仇英"
+      ]
+    ],
+    "7": [],
+    "8": [],
+    "9": [
+      [
+        "P",
+        "Xu Shudong",
+        "徐曙东"
+      ],
+      [
+        "L",
+        "Jiaxing",
+        "嘉兴"
+      ]
+    ],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 752,
+      "output": 102,
+      "cost_upper_cny": 0.00232
+    }
+  ]
+}

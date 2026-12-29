@@ -1,0 +1,182 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "8c1a899395ec805e103cc2d21ebdd75b01432fb55522c2be954b5f7d407ea58e",
+    "e7867c0876d9c3d17362a4abcf6a5b15ee769226e8b64dd1b50fcee04052525d",
+    "8b8366766775d898632a590fe9232647a0f0c2a083b70a6b04c7f5b39eff120f",
+    "55f26cfe20ebadf7798d4a7be363e88706cd9320d3a60913b7ca904a0691a8a0",
+    "c0a518526b46be25d8830f270ea07abdfe1805e762d6f536a9bd1bb1c52c5afe",
+    "9d39aa04f666ec72f174a42084ea8214bc0e46d3de8c7ae7610f0c0f7c4ef13e",
+    "d25d3726b42030c1e95e1bc7f5fd0635e68e371411d12af3beb7d765e7709294",
+    "ce1faefae65be40058ee4c08a21b9f0f1e99ea63b779459d6a4721e14e657b7d",
+    "b4c1bd802133f7d2660b6a47bfa8fd212a823ef7a84e469e93464ed7bec8415f",
+    "5b440a78e9bd254af72314dac54c69ffb3721f06a84f8395e7ec35eea1a703b1",
+    "58a771f9b7fb401791b3767a64b9699eeacbe36a0b0fb118068f4e2ddbee15f8"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "L",
+        "Samarra",
+        ""
+      ],
+      [
+        "L",
+        "Iraq",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "L",
+        "North Africa",
+        ""
+      ],
+      [
+        "L",
+        "Korea",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ],
+      [
+        "L",
+        "Southeast Asia",
+        ""
+      ],
+      [
+        "L",
+        "Middle East",
+        ""
+      ]
+    ],
+    "4": [],
+    "5": [
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "L",
+        "Jizhou",
+        ""
+      ],
+      [
+        "L",
+        "Jizhou",
+        ""
+      ],
+      [
+        "L",
+        "Jian",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Kangxi emperor",
+        ""
+      ],
+      [
+        "P",
+        "Pierre Bonnard",
+        ""
+      ],
+      [
+        "S",
+        "Fruit and Fruit Dishes",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "L",
+        "Liao",
+        ""
+      ],
+      [
+        "P",
+        "Princess Chen",
+        ""
+      ],
+      [
+        "P",
+        "Xiao Shaoju",
+        ""
+      ],
+      [
+        "L",
+        "Inner Mongolia",
+        ""
+      ],
+      [
+        "L",
+        "Qinglongshan",
+        ""
+      ],
+      [
+        "L",
+        "Naiman Banner",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "Yuan'ning",
+        ""
+      ],
+      [
+        "L",
+        "Gaoping",
+        ""
+      ],
+      [
+        "L",
+        "Ye",
+        ""
+      ],
+      [
+        "L",
+        "Hebei",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1611,
+      "output": 241,
+      "cost_upper_cny": 0.00515
+    }
+  ]
+}

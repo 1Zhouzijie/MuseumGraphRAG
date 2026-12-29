@@ -1,0 +1,832 @@
+{
+  "N001": {
+    "scene": "C",
+    "task": "paraphrase",
+    "objects": [
+      "2017.13"
+    ],
+    "values": [
+      [
+        "2017.13"
+      ],
+      [
+        "Ceramic"
+      ]
+    ]
+  },
+  "N002": {
+    "scene": "C",
+    "task": "paraphrase",
+    "objects": [
+      "1997.92"
+    ],
+    "values": [
+      [
+        "1997.92"
+      ],
+      [
+        "mid-1300s"
+      ]
+    ]
+  },
+  "N003": {
+    "scene": "C",
+    "task": "paraphrase",
+    "objects": [
+      "1953.629"
+    ],
+    "values": [
+      [
+        "1953.629"
+      ],
+      [
+        "Painting"
+      ]
+    ]
+  },
+  "N004": {
+    "scene": "C",
+    "task": "paraphrase",
+    "objects": [
+      "1964.177"
+    ],
+    "values": [
+      [
+        "1964.177"
+      ],
+      [
+        "1662–1722"
+      ]
+    ]
+  },
+  "N005": {
+    "scene": "C",
+    "task": "quotation",
+    "objects": [
+      "1995.298"
+    ],
+    "values": [
+      [
+        "1995.298"
+      ],
+      [
+        "Metalwork"
+      ]
+    ]
+  },
+  "N006": {
+    "scene": "C",
+    "task": "quotation",
+    "objects": [
+      "1980.80"
+    ],
+    "values": [
+      [
+        "1980.80"
+      ],
+      [
+        "1127–1279"
+      ]
+    ]
+  },
+  "N007": {
+    "scene": "C",
+    "task": "quotation",
+    "objects": [
+      "1972.96"
+    ],
+    "values": [
+      [
+        "1972.96"
+      ],
+      [
+        "Sculpture"
+      ]
+    ]
+  },
+  "N008": {
+    "scene": "C",
+    "task": "quotation",
+    "objects": [
+      "1978.68"
+    ],
+    "values": [
+      [
+        "1978.68"
+      ],
+      [
+        "1150–1200"
+      ]
+    ]
+  },
+  "N009": {
+    "scene": "C",
+    "task": "quotation",
+    "objects": [
+      "1964.198"
+    ],
+    "values": [
+      [
+        "1964.198"
+      ],
+      [
+        "Ceramic"
+      ]
+    ]
+  },
+  "N010": {
+    "scene": "C",
+    "task": "quotation",
+    "objects": [
+      "1918.544"
+    ],
+    "values": [
+      [
+        "1918.544"
+      ],
+      [
+        "1368–1644"
+      ]
+    ]
+  },
+  "N011": {
+    "scene": "C",
+    "task": "ordinal",
+    "objects": [
+      "1941.280",
+      "1995.355"
+    ],
+    "values": [
+      [
+        "Print",
+        "Metalwork"
+      ],
+      [
+        "late 600s"
+      ]
+    ]
+  },
+  "N012": {
+    "scene": "C",
+    "task": "ordinal",
+    "objects": [
+      "2025.20",
+      "1942.489"
+    ],
+    "values": [
+      [
+        "1700s",
+        "1644–1911"
+      ],
+      [
+        "Hanging scroll; polychrome woodblock print; ink and color on paper"
+      ]
+    ]
+  },
+  "N013": {
+    "scene": "C",
+    "task": "ordinal",
+    "objects": [
+      "2025.128",
+      "1969.305"
+    ],
+    "values": [
+      [
+        "Print",
+        "Painting"
+      ],
+      [
+        "late 1100s–early 1200s"
+      ]
+    ]
+  },
+  "N014": {
+    "scene": "C",
+    "task": "ordinal",
+    "objects": [
+      "1992.391",
+      "1972.37"
+    ],
+    "values": [
+      [
+        "1644–1911",
+        "700s"
+      ],
+      [
+        "glazed porcelain"
+      ]
+    ]
+  },
+  "N015": {
+    "scene": "C",
+    "task": "ordinal",
+    "objects": [
+      "2025.565",
+      "1915.708"
+    ],
+    "values": [
+      [
+        "Print",
+        "Painting"
+      ],
+      [
+        "1368–1644(?)"
+      ]
+    ]
+  },
+  "N016": {
+    "scene": "C",
+    "task": "ordinal",
+    "objects": [
+      "1989.277",
+      "1985.374"
+    ],
+    "values": [
+      [
+        "early 14th Century",
+        "618–907"
+      ],
+      [
+        "glazed porcelain with unglazed molded decoration"
+      ]
+    ]
+  },
+  "N017": {
+    "scene": "C",
+    "task": "ordinal",
+    "objects": [
+      "1947.620",
+      "1956.708"
+    ],
+    "values": [
+      [
+        "Jewelry",
+        "Ceramic"
+      ],
+      [
+        "1662–1722"
+      ]
+    ]
+  },
+  "N018": {
+    "scene": "C",
+    "task": "ordinal",
+    "objects": [
+      "1940.52",
+      "1995.387"
+    ],
+    "values": [
+      [
+        "1100s",
+        "early 1100s–early 1200s"
+      ],
+      [
+        "Buff stoneware with carved underglaze slip decoration, Cizhou ware"
+      ]
+    ]
+  },
+  "N019": {
+    "scene": "C",
+    "task": "ordinal",
+    "objects": [
+      "1915.562",
+      "2025.570"
+    ],
+    "values": [
+      [
+        "Sculpture",
+        "Print"
+      ],
+      [
+        "1949–76"
+      ]
+    ]
+  },
+  "N020": {
+    "scene": "C",
+    "task": "ordinal",
+    "objects": [
+      "1940.942",
+      "1964.156"
+    ],
+    "values": [
+      [
+        "1662–1722",
+        "1366"
+      ],
+      [
+        "porcelain, Lang ware"
+      ]
+    ]
+  },
+  "N021": {
+    "scene": "E",
+    "task": "origin",
+    "objects": [
+      "2018.293"
+    ],
+    "values": [
+      [
+        "2018.293",
+        "did_you_know"
+      ]
+    ]
+  },
+  "N022": {
+    "scene": "E",
+    "task": "origin",
+    "objects": [
+      "1964.194"
+    ],
+    "values": [
+      [
+        "1964.194",
+        "description"
+      ]
+    ]
+  },
+  "N023": {
+    "scene": "E",
+    "task": "origin",
+    "objects": [
+      "1947.605"
+    ],
+    "values": [
+      [
+        "1947.605",
+        "did_you_know"
+      ]
+    ]
+  },
+  "N024": {
+    "scene": "E",
+    "task": "origin",
+    "objects": [
+      "1964.238"
+    ],
+    "values": [
+      [
+        "1964.238",
+        "description"
+      ]
+    ]
+  },
+  "N025": {
+    "scene": "E",
+    "task": "origin",
+    "objects": [
+      "2020.189"
+    ],
+    "values": [
+      [
+        "2020.189",
+        "did_you_know"
+      ]
+    ]
+  },
+  "N026": {
+    "scene": "E",
+    "task": "origin",
+    "objects": [
+      "1995.334"
+    ],
+    "values": [
+      [
+        "1995.334",
+        "description"
+      ]
+    ]
+  },
+  "N027": {
+    "scene": "E",
+    "task": "count",
+    "objects": [
+      "1948.224"
+    ],
+    "values": [
+      [
+        "1"
+      ]
+    ]
+  },
+  "N028": {
+    "scene": "E",
+    "task": "count",
+    "objects": [
+      "1954.372"
+    ],
+    "values": [
+      [
+        "2"
+      ]
+    ]
+  },
+  "N029": {
+    "scene": "E",
+    "task": "count",
+    "objects": [
+      "1915.333"
+    ],
+    "values": [
+      [
+        "3"
+      ]
+    ]
+  },
+  "N030": {
+    "scene": "E",
+    "task": "count",
+    "objects": [
+      "1915.373"
+    ],
+    "values": [
+      [
+        "1"
+      ]
+    ]
+  },
+  "N031": {
+    "scene": "E",
+    "task": "count",
+    "objects": [
+      "1964.500"
+    ],
+    "values": [
+      [
+        "2"
+      ]
+    ]
+  },
+  "N032": {
+    "scene": "E",
+    "task": "count",
+    "objects": [
+      "1995.376"
+    ],
+    "values": [
+      [
+        "3"
+      ]
+    ]
+  },
+  "N033": {
+    "scene": "E",
+    "task": "transcription",
+    "objects": [
+      "1995.325"
+    ],
+    "values": [
+      [
+        "bronze"
+      ]
+    ]
+  },
+  "N034": {
+    "scene": "E",
+    "task": "transcription",
+    "objects": [
+      "1952.508"
+    ],
+    "values": [
+      [
+        "jade"
+      ]
+    ]
+  },
+  "N035": {
+    "scene": "E",
+    "task": "transcription",
+    "objects": [
+      "1995.310"
+    ],
+    "values": [
+      [
+        "bronze"
+      ]
+    ]
+  },
+  "N036": {
+    "scene": "E",
+    "task": "transcription",
+    "objects": [
+      "1995.272"
+    ],
+    "values": [
+      [
+        "bronze"
+      ]
+    ]
+  },
+  "N037": {
+    "scene": "E",
+    "task": "fallback",
+    "objects": [
+      "1918.788"
+    ],
+    "values": [
+      [
+        "enamel"
+      ]
+    ]
+  },
+  "N038": {
+    "scene": "E",
+    "task": "fallback",
+    "objects": [
+      "1964.202"
+    ],
+    "values": [
+      [
+        "310300"
+      ]
+    ]
+  },
+  "N039": {
+    "scene": "E",
+    "task": "fallback",
+    "objects": [
+      "1947.603"
+    ],
+    "values": [
+      [
+        "wood and ivory"
+      ]
+    ]
+  },
+  "N040": {
+    "scene": "E",
+    "task": "fallback",
+    "objects": [
+      "1930.639"
+    ],
+    "values": [
+      [
+        "300432",
+        "312081"
+      ]
+    ]
+  },
+  "N041": {
+    "scene": "F",
+    "task": "path-2",
+    "objects": [
+      "1965.473",
+      "1966.115"
+    ],
+    "values": [
+      [
+        "2"
+      ]
+    ]
+  },
+  "N042": {
+    "scene": "F",
+    "task": "path-2",
+    "objects": [
+      "1974.26",
+      "1976.91"
+    ],
+    "values": [
+      [
+        "2"
+      ]
+    ]
+  },
+  "N043": {
+    "scene": "F",
+    "task": "path-2",
+    "objects": [
+      "1989.329",
+      "1989.310"
+    ],
+    "values": [
+      [
+        "2"
+      ]
+    ]
+  },
+  "N044": {
+    "scene": "F",
+    "task": "path-2",
+    "objects": [
+      "1930.313",
+      "1948.221"
+    ],
+    "values": [
+      [
+        "2"
+      ]
+    ]
+  },
+  "N045": {
+    "scene": "F",
+    "task": "path-2",
+    "objects": [
+      "1981.34",
+      "1950.579"
+    ],
+    "values": [
+      [
+        "2"
+      ]
+    ]
+  },
+  "N046": {
+    "scene": "F",
+    "task": "path-2",
+    "objects": [
+      "1961.203",
+      "1961.19"
+    ],
+    "values": [
+      [
+        "2"
+      ]
+    ]
+  },
+  "N047": {
+    "scene": "F",
+    "task": "path-4",
+    "objects": [
+      "1964.178",
+      "1957.68"
+    ],
+    "values": [
+      [
+        "4"
+      ]
+    ]
+  },
+  "N048": {
+    "scene": "F",
+    "task": "path-4",
+    "objects": [
+      "1958.102",
+      "1961.92"
+    ],
+    "values": [
+      [
+        "4"
+      ]
+    ]
+  },
+  "N049": {
+    "scene": "F",
+    "task": "path-4",
+    "objects": [
+      "1995.359",
+      "1974.45"
+    ],
+    "values": [
+      [
+        "4"
+      ]
+    ]
+  },
+  "N050": {
+    "scene": "F",
+    "task": "path-4",
+    "objects": [
+      "1980.24",
+      "1952.588"
+    ],
+    "values": [
+      [
+        "4"
+      ]
+    ]
+  },
+  "N051": {
+    "scene": "F",
+    "task": "path-4",
+    "objects": [
+      "1995.336",
+      "1917.974"
+    ],
+    "values": [
+      [
+        "4"
+      ]
+    ]
+  },
+  "N052": {
+    "scene": "F",
+    "task": "path-4",
+    "objects": [
+      "1982.118",
+      "1988.20"
+    ],
+    "values": [
+      [
+        "4"
+      ]
+    ]
+  },
+  "N053": {
+    "scene": "F",
+    "task": "path-0",
+    "objects": [
+      "1930.306",
+      "1995.285"
+    ],
+    "values": [
+      [
+        "0"
+      ]
+    ]
+  },
+  "N054": {
+    "scene": "F",
+    "task": "path-0",
+    "objects": [
+      "1979.75",
+      "1989.288"
+    ],
+    "values": [
+      [
+        "0"
+      ]
+    ]
+  },
+  "N055": {
+    "scene": "F",
+    "task": "conditional",
+    "objects": [
+      "1915.388",
+      "1947.579"
+    ],
+    "values": [
+      [
+        "Ceramic",
+        "Miscellaneous"
+      ]
+    ]
+  },
+  "N056": {
+    "scene": "F",
+    "task": "conditional",
+    "objects": [
+      "1947.617",
+      "1947.543"
+    ],
+    "values": [
+      [
+        "336424"
+      ]
+    ]
+  },
+  "N057": {
+    "scene": "F",
+    "task": "conditional",
+    "objects": [
+      "1992.392",
+      "1955.666"
+    ],
+    "values": [
+      [
+        "Ceramic",
+        "Arms and Armor"
+      ]
+    ]
+  },
+  "N058": {
+    "scene": "F",
+    "task": "conditional",
+    "objects": [
+      "1991.8",
+      "1973.84"
+    ],
+    "values": [
+      [
+        "311620"
+      ]
+    ]
+  },
+  "N059": {
+    "scene": "F",
+    "task": "conditional",
+    "objects": [
+      "1957.72",
+      "1999.14"
+    ],
+    "values": [
+      [
+        "Ceramic",
+        "Painting"
+      ]
+    ]
+  },
+  "N060": {
+    "scene": "F",
+    "task": "conditional",
+    "objects": [
+      "1915.311",
+      "1979.18"
+    ],
+    "values": [
+      [
+        "309887"
+      ]
+    ]
+  }
+}

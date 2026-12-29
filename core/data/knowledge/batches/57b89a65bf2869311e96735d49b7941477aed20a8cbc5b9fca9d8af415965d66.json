@@ -1,0 +1,132 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "79dfc88699ce20bcb2f64277e591ddca5ddf8fbcd84098908984f06122b34de5",
+    "3c195ee1f57fbdb88cc22de9b20f593a503d3419443422c9eaff6ecc134155a1",
+    "2beb375a2186ae9ccecf5c0d1888671cf98752eb60321d34522e9df045e276de",
+    "85ceb453e841eaca2cca21a1424b0d6d33d6f58fd031b50d68eb65e59cb26a57",
+    "ead115981c9890092447b5994cfb03f0387870fabebc77a885752e4a9600fdc3",
+    "5dc09bb1d91cabf67f98a0c7ae7f402e4ba80c8e38cf6939ad10559b06f1c41e",
+    "fad9bae4bd77c85f743180e6f533263fd3d979e993e4e529372dfe6d26b38380",
+    "a0b1bc3393069907f600dc21cd015bd2f4521bc350e8b15979b6a29f17342d2c",
+    "2aadd1eab4baac2bb3d3bea13a0163e82ddb807dca0fd2b91618a264ad21f979",
+    "a5cc0311cf5725c938b19110d2b266bc762c375fdbab12ae113b39f7c47ca85d",
+    "b516e509faae57a2b9671fd36f9054c2f105637f7209410e96b878fab58ccb58",
+    "8e163d63f164235fc9488c8f641c9349cebefcd5d42957107f5d4bcc5e1ce05a",
+    "3fa6fe0a61a540beb4c0dab9d9f0344d06b5ff841d3b6b9f7fd4d35a85a47191",
+    "db2f9a808601164cfa4edb6b8affe6d3c6f218b267900f291f5ef5730ce392fd",
+    "2b21c7de73d7d998ee1de1c0bea924a8a9815094354ecfa9d8ffa029f0ed6adc"
+  ],
+  "response": {
+    "0": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "2": [],
+    "3": [
+      [
+        "P",
+        "Sima Guang",
+        "司马光"
+      ]
+    ],
+    "4": [],
+    "5": [
+      [
+        "P",
+        "Lü Dongbin",
+        "吕洞宾"
+      ],
+      [
+        "S",
+        "Mu Yuying Smashes the Gate of Heaven Formation",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Han Xiangzi",
+        "韩湘子"
+      ],
+      [
+        "P",
+        "Han Yu",
+        "韩愈"
+      ]
+    ],
+    "7": [],
+    "8": [
+      [
+        "L",
+        "Jingdezhen",
+        "景德镇"
+      ],
+      [
+        "L",
+        "Beijing",
+        "北京"
+      ]
+    ],
+    "9": [],
+    "10": [
+      [
+        "P",
+        "Kangxi emperor",
+        "康熙帝"
+      ]
+    ],
+    "11": [
+      [
+        "L",
+        "Nanjing",
+        "南京"
+      ]
+    ],
+    "12": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "13": [
+      [
+        "L",
+        "Jingdezhen",
+        "景德镇"
+      ],
+      [
+        "L",
+        "Jiangxi province",
+        "江西省"
+      ]
+    ],
+    "14": [
+      [
+        "L",
+        "Jingdezhen",
+        "景德镇"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1533,
+      "output": 200,
+      "cost_upper_cny": 0.004666
+    }
+  ]
+}

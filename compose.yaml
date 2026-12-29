@@ -1,0 +1,11 @@
+# Use manage.py to supply the edition's project name and loopback port.
+services:
+  tugraph:
+    image: tugraph/tugraph-runtime-centos7:4.5.0
+    platform: linux/amd64
+    ports:
+      - "127.0.0.1:${MUSEUM_DB_PORT:?Set the local REST port}:7070"
+    volumes:
+      - catalogue:/var/lib/lgraph/data
+volumes:
+  catalogue: {}

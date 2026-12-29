@@ -1,0 +1,184 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "4258e45c0d489f69364e972b704f47e9033e160e8f41871e07a68ef7838fe225",
+    "5be284bf8348ff1fe6dbde124e46fbca7d2904709cc3cfd4d0eae1c81b0e4e8e",
+    "12b768bd92cb490c4182fbb2f1a0efabe92da00cb6fa2c04476bf4b9f86c39be",
+    "aec534c421c05791c32a6e6e93ac6fc85e0d1a4e71d16937aa8a3cd5e74a2159",
+    "e6e64a49ffb77581a695e4cddf1f84c45ce5a17e8031f78b5e58b39c743ebbf2",
+    "888ed3b38e1c54cebe578166becf7390dc7b074e48c9df71fe6ee2c43403fbe1",
+    "9307a316469daf0d566d861aabe9bb47059ecf2926d3cc8d536c7fbe2c77c4b2",
+    "960d2ccc26231fc3bd31d5ef07a6fe0c7b5d1685da48f946abbcea743e2de010",
+    "c18526b370c8209e945016a655fe1f3a9bb27b1589514a9685724d6ac690ed9d",
+    "8197c9050f2a3d3adddf78e6f771da3d0d60b025f4b71b6eeabd616e6966001e",
+    "3ce85ff341e261adf32aa71e95ac72c388b556ca2efa9a7d54fd360bd204b22b",
+    "2c0f372f687216d746e56b1b29b9007cee4131fd03c6f6687633f2d0c7acc7c3",
+    "329681c61f4cf635a19ec179bec79ddfe9d5063a9084ed408bac9c8f164cbec5",
+    "a1222145e47b5cb6f42c2c41c470210d0b2c0021319c5887c6e049dba1bd81da",
+    "328dffffed178a4d74df287520c056752f49b79f079a84898211dd9a47942c3d",
+    "847800a0531299ecd73adb0904e0e81fb57c6517797bea8d4373ca21c2d7406c"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [
+      [
+        "P",
+        "Immortal",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Eastern Han",
+        ""
+      ]
+    ],
+    "3": [],
+    "4": [],
+    "5": [
+      [
+        "P",
+        "Pan",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Master Zhang",
+        ""
+      ],
+      [
+        "P",
+        "Hu",
+        ""
+      ],
+      [
+        "P",
+        "Qiang",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "BoYa",
+        ""
+      ]
+    ],
+    "8": [],
+    "9": [],
+    "10": [
+      [
+        "L",
+        "Wu",
+        ""
+      ],
+      [
+        "L",
+        "Yue",
+        ""
+      ],
+      [
+        "L",
+        "Lake Tai",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou Bay",
+        ""
+      ],
+      [
+        "L",
+        "Shaoxing",
+        ""
+      ],
+      [
+        "L",
+        "Zhejiang",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "C",
+        "Daoist"
+      ],
+      [
+        "P",
+        "King Father of the East",
+        ""
+      ],
+      [
+        "P",
+        "Dongwanggong",
+        ""
+      ],
+      [
+        "P",
+        "Queen Mother of the West",
+        ""
+      ],
+      [
+        "P",
+        "Xiwangmu"
+      ],
+      [
+        "P",
+        "White Tiger",
+        ""
+      ],
+      [
+        "P",
+        "Green Dragon",
+        ""
+      ],
+      [
+        "P",
+        "Red Bird",
+        ""
+      ],
+      [
+        "P",
+        "Dark Warrior",
+        ""
+      ]
+    ],
+    "12": [
+      [
+        "P",
+        "BoYa",
+        ""
+      ]
+    ],
+    "13": [
+      [
+        "P",
+        "King Father",
+        ""
+      ],
+      [
+        "P",
+        "Queen Mother of the West",
+        ""
+      ]
+    ],
+    "14": [],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1663,
+      "output": 251,
+      "cost_upper_cny": 0.005334
+    }
+  ]
+}

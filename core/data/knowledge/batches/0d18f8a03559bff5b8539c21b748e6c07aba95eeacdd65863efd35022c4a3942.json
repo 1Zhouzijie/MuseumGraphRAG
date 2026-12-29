@@ -1,0 +1,103 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "c744a9c7829d9081b180e506ee06fe7b1f8d665f42eaeaa537a5d97aa47f5d11",
+    "9cb0da9d5652477c6167e651ea22afa30eb4c65d73baa233d4e85af9e03caca2",
+    "3b9b7abd67a740953674246a2f28de008888e7cc112b7a5cf8c2cca6e38e57bb",
+    "db7875a1e47d7a9b9cd5045da414abd50d3b059465c107acccdd4e0eba427f00",
+    "3ab513c61c03dd4cbcb9899ce14fd4c7f61ddfc17650da16120c6457694f1fb2",
+    "7c8f8754157ec589da94ff8b7fedfc9b1598fd790ba84d3da15ec5e6b7de8d2e",
+    "83f7cf7855e9877fc398e5dbcb0fb41713e78a46fdb724de317be94c2808fe4c",
+    "4260666785c239584410eda83500d1e88ea94b0e36211183c09bbb300b507113",
+    "796597ed3e081fe7b83df0f7263f60f49d4a58f460bc5eedf0d79178ec0bce5e",
+    "50064caca1121879f12c1f12c3c478817cded7b44a028b873316b85f0276b57a",
+    "8f8d033471a8e3921ecdbb3cea1c35cc9c40373e293e61dd00c920b1bb3b59bd",
+    "3226dbf829a92475c786c83d9ee8c6d474a39b2638c16b1b989e0feddb3d3874",
+    "ea215e9623ed4be41a5831520b275c5de512d48b8c7f8abe79d163e07e243e2e",
+    "65f94591b92fda6e2a297c30ef8d6d64edd67625c66032f38cc4ee9e92f55136",
+    "4cde15eb32f7b16d2e069bd03a18cf55ff814365c4850d24bf7d63bc7773c234",
+    "ec5d75b5020e21b8f5e5b137b42dce404d57cbebe25322456a6fa5da1d6801ea"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [
+      [
+        "S",
+        "Images of [the Ten] Sights of the Westlake",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "L",
+        "Westlake",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [
+      [
+        "P",
+        "Xiao Yuncong",
+        "萧云从"
+      ]
+    ],
+    "11": [],
+    "12": [
+      [
+        "S",
+        "three friends",
+        ""
+      ]
+    ],
+    "13": [],
+    "14": [
+      [
+        "P",
+        "Zha Shibiao",
+        "查士标"
+      ],
+      [
+        "L",
+        "Anhui province",
+        ""
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ]
+    ],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 725,
+      "output": 154,
+      "cost_upper_cny": 0.002682
+    }
+  ]
+}

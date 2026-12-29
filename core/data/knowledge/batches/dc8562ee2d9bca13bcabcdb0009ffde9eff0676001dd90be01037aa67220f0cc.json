@@ -1,0 +1,82 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "c261cfcbb5af1e7cb1d2bb5c7d5408d47abf5aac4ca49faa514959ac1952103c",
+    "8457c991a315c6c1afd5cb9abc2f01ea33c8cf867d07c9914201a61053221554",
+    "63b904fbaa02bc9482c933c407a0c95df2d460e103c8ec0d4804f554fa627d0c",
+    "96146b3ca9b3d56a5d0ceb58530068600cbb43a0ad2dd36ca3619dffa87cc48b",
+    "64a90b55fcea6259ce71eb80df2a73d0d502cabd51851a616922fbdd0f2111d6",
+    "1be47a296e14f0a32b14c7a0be4c30db5a3574205989cf6b9f16b28d1f8cf550",
+    "20726369bc8f0ab2637659bbc6095bdf884efb38f482b6b75c149d4dec1c96c4",
+    "0d2cf1fd0a964e965b28550d5c516e9e9417d4d795276ae5c5e2630b247c43b0",
+    "f0c3f6427172e514b416cff75833b72c012020da79db6f919e232bb848bf50a5",
+    "d9a7176a3d8370b9e7cb58a5b1d5047f8de625860ef508a7f946f628ad847f26",
+    "0547049a051eac15472a017160e70ff50ecf7bd5622148015e8bba2a7198c1e4",
+    "79179dad191118a400edf837b24481cdea50110f8f6b1567d5f116e228bc0726",
+    "a8ab90d486749db1c3bd26d7e677e36bd4dc0a7973a4cfdbb3c3243bd95626cc",
+    "3a2ba4fe2d19a6e61bd49530c7c9f0d0313bb36198f6a78b61fb23e799210e88",
+    "c5d6c8633694d570abdcadaefc88e6cbd64e0d1cb502d33e40165812a9476eac",
+    "bef2e7a87675cf6e200ba28cbea45d3b6cb4d1de9f49f48205e1ff2485e78f47"
+  ],
+  "response": {
+    "0": [
+      [
+        "C",
+        "gentleman-scholar",
+        ""
+      ]
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "P",
+        "Yang Guifei",
+        "杨贵妃"
+      ]
+    ],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [
+      [
+        "L",
+        "West Lake",
+        "西湖"
+      ],
+      [
+        "L",
+        "Hangzhou",
+        "杭州"
+      ],
+      [
+        "P",
+        "Cao Ou",
+        "曹欧"
+      ]
+    ],
+    "14": [],
+    "15": [
+      [
+        "L",
+        "Longquan",
+        "龙泉"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 744,
+      "output": 120,
+      "cost_upper_cny": 0.002448
+    }
+  ]
+}

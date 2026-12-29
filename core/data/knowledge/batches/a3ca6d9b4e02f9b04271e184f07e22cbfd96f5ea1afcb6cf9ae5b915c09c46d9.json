@@ -1,0 +1,105 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "17b727a96d0848f3719e2188c65098e4833c2754fc09d30ca52a151b9b4d8517",
+    "ea07475eb66253592ac50a2cf43e42d9af04e6b7566fd2e787a3301c9e5f732b",
+    "94bd3ec09dceedc20cae3e67e9d827ad0e36eff1e813e220c1bd97755468330f",
+    "69e45a2858f00d0fac1588d2e3c9f682a04abf100de785ce95e51f05c4103928",
+    "8725c02a519d2b1af520b5f1b0c9f0a9ec3c84eb326e1044822837b1a145413b",
+    "8fe2d88ab36678b7fd76a2cd35c90dc81354478a41971112be215d5c1dc89b00",
+    "7ed1e6eb9a946638540cb95c80d6b662cf8b2f9659d39a2fb27f101cfb8c04d3",
+    "ec972c43adf487d019b6d13aa1610ef0bc55389efbf55990d1f9b8291cec18ce",
+    "5251861d75f972d2b0caffadd24d743f0aa2c8f223e5b7684df4a5929b8a4e3f",
+    "2be4aca485e50bf781fc4ad9437654a7a94995a90596d3ac87344c048d29a388",
+    "84b5c1220d6fecdfb63431f6e22985be58e553a0ebe4b4e2a30713b6b5a9f7e0",
+    "197f25785e39eb0ce103a6a580d9fb1d4f4b7887fcc66174a606942a86caf651",
+    "95cd60d6e92aaba544afeb17972ae924a89e16b8e98dcacb7dceb38d2d8d703a",
+    "ec0c54c730759c9009bcd249365a2ae77c08fad8e28354ac3f84af19e7f4e229",
+    "7d935de56359d7775240d1e1d82123e73f0aebf482b03bf78539bc6977b9477d",
+    "3496c2426bccaa5e610193f0418e59465eeb85ddddd1b47a198b35efdf09ed22"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Dai Jin",
+        "戴进"
+      ]
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [
+      [
+        "P",
+        "Marco Polo",
+        "马可·波罗"
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "S",
+        "Peach Blossom Spring",
+        "桃花源"
+      ]
+    ],
+    "6": [],
+    "7": [
+      [
+        "P",
+        "Qianlong",
+        "乾隆"
+      ],
+      [
+        "S",
+        "On the Seal of the Old Man of the Ten Accomplishments",
+        ""
+      ]
+    ],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [
+      [
+        "C",
+        "Daoist",
+        ""
+      ]
+    ],
+    "12": [
+      [
+        "P",
+        "Qianlong",
+        "乾隆"
+      ]
+    ],
+    "13": [],
+    "14": [
+      [
+        "P",
+        "Shitao",
+        "石涛"
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 777,
+      "output": 160,
+      "cost_upper_cny": 0.002834
+    }
+  ]
+}

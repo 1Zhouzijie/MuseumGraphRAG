@@ -1,0 +1,239 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "7704c3a4e1f8197f2deab96d152b87229782fb5cf20231b7498feb0285de1217",
+    "95d3a27a76457d2c9cfa47ac4ddb81ed540fa8fb3b988403ec57f035fb23bc39",
+    "5817ec9b0c8475951033e1200fdf6f8c2119d2f447403d3fcb695c742f0c6773",
+    "9a3b2ff73cca15928a7e9f6d8157c0a0d21b587e6296175c1b04f3aad275ae15",
+    "540b7bdb9e43fb5bb339abcb1a87342e8b352163aac74d8d14e435258f58ffb3",
+    "30b4c22de1337235cdaa17425cc83d8a8bc4b2b78a51d27531a98c7f477da9e6",
+    "7c9d6bd7bc537a1c453c068731e6411733f7abcf82f6538de6bdc56e148d397b",
+    "574d08a9c991106ffaf814c159a5df806f578c444315d9c9ccd31241da059f3e",
+    "b0b04913ab9a7c0826b7fb8ea41d67c444a57dbee9b9adba1e20308542ab1651",
+    "a0752a6611539caaf89a5eb251aa566001f1359e7daf9b72611a4a58934d3797",
+    "ff72e3b175b3ad1525e3443fd6da00186f548ad412e77c9accafec9776996de0",
+    "498c10a3a7441ad8fffb5227800aa32a19293a4b5f3956bec212e1829a70b2be",
+    "f4ae0fa2c340d22d26589efb092ac000b311a9a38fabd4b10fa6c0939dea5ac1",
+    "a1e614e2558c86f7c667b884645a0635d79a76c7cc590a85c13ac3d82485fc3d",
+    "d7f4458b77116116dcd0797f3ac9d0cd24237746988352ad25dddbca43311719"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Ding Liangxian",
+        "丁亮先"
+      ],
+      [
+        "P",
+        "Master Ding",
+        ""
+      ],
+      [
+        "L",
+        "Europe",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ]
+    ],
+    "1": [
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "L",
+        "Veltrusy castle",
+        ""
+      ],
+      [
+        "L",
+        "Czech Republic",
+        ""
+      ],
+      [
+        "L",
+        "Prague",
+        "布拉格"
+      ]
+    ],
+    "2": [],
+    "3": [],
+    "4": [
+      [
+        "S",
+        "Zhuangyuan hong",
+        "状元红"
+      ]
+    ],
+    "5": [
+      [
+        "S",
+        "Lian zhong san yuan",
+        "连中三元"
+      ]
+    ],
+    "6": [
+      [
+        "S",
+        "Three Friends of Winter",
+        "岁寒三友"
+      ],
+      [
+        "L",
+        "Southeast China",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Zhang Ju",
+        "张菊"
+      ],
+      [
+        "P",
+        "Lu Xun",
+        "鲁迅"
+      ],
+      [
+        "L",
+        "Yan’an",
+        "延安"
+      ],
+      [
+        "S",
+        "Book Peddler",
+        "卖书人"
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Yan’an",
+        "延安"
+      ],
+      [
+        "L",
+        "Shaanxi province",
+        ""
+      ],
+      [
+        "L",
+        "North China",
+        ""
+      ],
+      [
+        "S",
+        "Long March",
+        "长征"
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Liu Zhidan劉志丹",
+        "刘志丹"
+      ],
+      [
+        "L",
+        "Yan’an",
+        "延安"
+      ],
+      [
+        "L",
+        "Northwest China",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "Ma Xiwu",
+        "马锡五"
+      ]
+    ],
+    "11": [
+      [
+        "L",
+        "North China",
+        ""
+      ],
+      [
+        "S",
+        "Defiance",
+        ""
+      ]
+    ],
+    "12": [
+      [
+        "P",
+        "Vladimir Lenin",
+        "列宁"
+      ],
+      [
+        "P",
+        "Liu Xian",
+        "刘岘"
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ],
+      [
+        "L",
+        "Yan’an",
+        "延安"
+      ],
+      [
+        "L",
+        "Soviet Union",
+        ""
+      ]
+    ],
+    "13": [
+      [
+        "P",
+        "Chairman Mao",
+        "毛泽东"
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "14": [
+      [
+        "P",
+        "Chairman Mao",
+        "毛泽东"
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1602,
+      "output": 800,
+      "cost_upper_cny": 0.009604
+    }
+  ]
+}

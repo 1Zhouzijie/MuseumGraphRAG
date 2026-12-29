@@ -1,0 +1,202 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "0241d74cf2a17b9f2a047246bee78d0e3c54e5af28f2555446ce2d9aef388766",
+    "f1b66253fda0d8cb4a8e72467aa1e20353ccf872f72427477ba7df66602bac90",
+    "be6e22301ea821efb46fd9d3cb052d8d3eb3d39c581bd8d0ebfe1c53e8b8ae18",
+    "6406d659928c4753450520e153a38beaca38e79b3cbbb28c2ffb41178d672f4b",
+    "0e78a6dec86e3b2fe640b3015e151782141125761b399ac79f4692685c32b440",
+    "b6ba5dee5e6d11846a4675dc24ef0a2598f376ad3ca98ec7b3a6577a75ae136a",
+    "733a4e3afbe22753b6e80a8cd87b8bb9f492ec254ea5555cae088bd71aee28e5",
+    "719dd5bfbba82a94a543af18da062cd5beb0233e006a58be702558b671841385",
+    "1f566781945c44396fc6f0eb88b7ad9166197726a4d57de2af30a80c9bce938b",
+    "766e7dba4dc104e357860acfd5035c4b3aa651c8404e609b557fbc07ba9fb495",
+    "e65770aee6461027b09e65f6f2cdcef7b22d1228abbc632143689502854c4877"
+  ],
+  "response": {
+    "0": [
+      [
+        "C",
+        "literati"
+      ]
+    ],
+    "1": [
+      [
+        "C",
+        "literati"
+      ]
+    ],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [
+      [
+        "P",
+        "Qianlong",
+        ""
+      ],
+      [
+        "L",
+        "Western Regions",
+        ""
+      ],
+      [
+        "L",
+        "Xingjiang",
+        ""
+      ],
+      [
+        "L",
+        "Central Asia",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Qianlong",
+        ""
+      ],
+      [
+        "L",
+        "Western Regions",
+        ""
+      ],
+      [
+        "L",
+        "Xingjiang",
+        ""
+      ],
+      [
+        "L",
+        "Central Asia",
+        ""
+      ]
+    ],
+    "7": [],
+    "8": [
+      [
+        "L",
+        "Yangzi",
+        ""
+      ],
+      [
+        "L",
+        "Lake Tai",
+        ""
+      ],
+      [
+        "L",
+        "Changxing",
+        ""
+      ],
+      [
+        "L",
+        "Wuxing",
+        ""
+      ],
+      [
+        "L",
+        "Huzhou",
+        ""
+      ],
+      [
+        "P",
+        "Song Xu",
+        ""
+      ],
+      [
+        "L",
+        "Jiaxing",
+        ""
+      ],
+      [
+        "L",
+        "Songjiang",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "L",
+        "Wuxing",
+        ""
+      ],
+      [
+        "P",
+        "Song Xu",
+        ""
+      ],
+      [
+        "L",
+        "Mount Daochang",
+        ""
+      ],
+      [
+        "C",
+        "Chan"
+      ],
+      [
+        "P",
+        "Fuhu",
+        ""
+      ],
+      [
+        "P",
+        "Zhifeng",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ],
+      [
+        "L",
+        "Lake Tai",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "L",
+        "Wuxing",
+        ""
+      ],
+      [
+        "P",
+        "Song Xu",
+        ""
+      ],
+      [
+        "L",
+        "Baoyang Lake",
+        ""
+      ],
+      [
+        "L",
+        "Lake Tai",
+        ""
+      ],
+      [
+        "L",
+        "Xiangshan",
+        ""
+      ],
+      [
+        "L",
+        "Yixing",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1540,
+      "output": 277,
+      "cost_upper_cny": 0.005296
+    }
+  ]
+}

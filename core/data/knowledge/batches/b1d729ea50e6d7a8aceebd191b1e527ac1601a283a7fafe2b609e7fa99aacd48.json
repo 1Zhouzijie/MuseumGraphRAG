@@ -1,0 +1,137 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "e33c8f26cf2678038d51797c2ced03ced7bfcc89726ed0e05816cb70f33f3587",
+    "e28b8cebd29f85f3848c91ea462d0e859f3f5218b3697035fdef39bea9bb8d74",
+    "2fbd71bccbafae382bb861079c32f284fe527b5b50b228cd954bbc05f8aa5643",
+    "5a560adb4119a4b0a2b9c2bec57f86c0f42997ef23a231da6bb9884ffda49df3",
+    "9d9fc78b21cccab9cfb97d961b96e460fb7bf76798a25e68e55d8406dd102661",
+    "95f774ccbf26db4dec84bed90794cf64b79f245fdc340d0e88aa1fcdccabd7ca",
+    "661afd911fef7965d920627b535d813b592e20f3faf4e53d6b96bbe7df741913",
+    "3a2da11d0cbc0dba32e0a0eb216289164276cf3d6deec6c0f6a0e5e63347c3e3",
+    "b2801230e0a66bc6fb3fe21edfcc6da92212409d72dc2c85787cf7a3f2072e74",
+    "c44ec18091b2c7352a55a5b0fae758516a58148426662b0a528ea0004c7c41ac"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Yu Zhiding",
+        ""
+      ],
+      [
+        "P",
+        "Shi Shenyi",
+        "史申義"
+      ],
+      [
+        "P",
+        "Master Shi",
+        ""
+      ]
+    ],
+    "1": [],
+    "2": [
+      [
+        "P",
+        "Wei Shijie",
+        ""
+      ],
+      [
+        "P",
+        "Hua Yan",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Tiebao",
+        ""
+      ],
+      [
+        "P",
+        "Liu Yong",
+        ""
+      ],
+      [
+        "P",
+        "Weng Fanggang",
+        ""
+      ]
+    ],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Hung Hsien",
+        ""
+      ],
+      [
+        "P",
+        "Pu Xinyu",
+        ""
+      ],
+      [
+        "P",
+        "Pu Ru",
+        ""
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ],
+      [
+        "L",
+        "Taipei",
+        ""
+      ],
+      [
+        "L",
+        "Chicago",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "C",
+        "Buddhist",
+        ""
+      ],
+      [
+        "C",
+        "Chan",
+        ""
+      ],
+      [
+        "C",
+        "Zen",
+        ""
+      ],
+      [
+        "C",
+        "Buddhism",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1485,
+      "output": 185,
+      "cost_upper_cny": 0.00445
+    }
+  ]
+}

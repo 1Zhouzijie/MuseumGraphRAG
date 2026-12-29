@@ -1,0 +1,246 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "40354a542e7d0e7657a6b72a42870b6812db3c08bd8dad591c24564c9ff337cb",
+    "b641be2349689654f938579f889fe389b75544bae75c8081761367b582a2cb1f",
+    "d591285e755216923e202024252c34ca14fbcb9cb31aad918b2bf588b229b449",
+    "edbd3f32775bf6995779fc22670f20cbf5c5933641d45fa80a9924bc49f3fa80",
+    "88120c914b6bb66110c7d86134dbfbf465c990f987c45b22adbdfc118d0362af",
+    "3ac7b84c25ccaf9a947b92d6f5e4e4cf113365d852bbcf28a170c3d443969ecc",
+    "59f99e35382f0ea94e9ad38d9d47d8ace17d3c1dbae8cd63a5e3591bb8bb6456",
+    "8136985147d9f18dc3714adcea6ddd406078f3c522daf2a8446f260ff32a130c",
+    "710fb7fd697f3ec647da1f181d5653c22c861b3f0a4a37cec40577f676b4c58d",
+    "fbf9476bc7a94a4f755161f8feca16ee8387acfbc2bb8384233415b56a19270c",
+    "deec2607b087bf41858c6deef879d52fa311a72892751b0a4817106d57af419c",
+    "5773ec7ac1f7a6607b8bd2b7daae98588c3aab49ed5a571cffeec5b283d37ed0",
+    "d6fa5d0789857af94847c00580895d3d795f6cbd20465d159e5960253479b245"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Guo Min",
+        "郭敏"
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Bian Shoumin",
+        "邊壽民"
+      ]
+    ],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [
+      [
+        "P",
+        "Erlang Shen",
+        "二郎神"
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "C",
+        "Daoist",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Tianpeng",
+        "天蓬大元帥"
+      ],
+      [
+        "P",
+        "Tianyou",
+        "天猷副元帥"
+      ],
+      [
+        "P",
+        "Yisheng",
+        "翊聖寶德真君"
+      ],
+      [
+        "P",
+        "Yousheng",
+        "祐聖真君"
+      ],
+      [
+        "P",
+        "Cang Jie",
+        "蒼頡"
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Guan Yü",
+        "關羽"
+      ],
+      [
+        "P",
+        "Zhang Bo",
+        "張渤"
+      ],
+      [
+        "P",
+        "Ma Lingyao",
+        "馬靈耀"
+      ],
+      [
+        "P",
+        "Zhou Guangze",
+        "周廣澤"
+      ],
+      [
+        "P",
+        "Zhao Gongming",
+        "趙公明"
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "Pan",
+        "潘元帥"
+      ],
+      [
+        "P",
+        "Yin Jiao",
+        "殷郊"
+      ],
+      [
+        "P",
+        "Kang Xi",
+        "康席"
+      ],
+      [
+        "P",
+        "Shi Shenyu",
+        "石神毓"
+      ],
+      [
+        "P",
+        "Wang E",
+        "王惡"
+      ],
+      [
+        "P",
+        "Liu",
+        "劉元帥"
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "P",
+        "Li Feng",
+        "李封"
+      ],
+      [
+        "P",
+        "Tie Tou",
+        "鐵頭"
+      ],
+      [
+        "P",
+        "Gao Tong",
+        "高銅"
+      ],
+      [
+        "P",
+        "Wang Tie",
+        "王鐵"
+      ],
+      [
+        "P",
+        "Wen Xiong",
+        "溫瓊"
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ]
+    ],
+    "12": [
+      [
+        "P",
+        "Tian",
+        "田元帥"
+      ],
+      [
+        "P",
+        "Peng",
+        "彭元帥"
+      ],
+      [
+        "P",
+        "Tao Yuanxin",
+        "陶元信"
+      ],
+      [
+        "P",
+        "Zhang Xiansheng",
+        "張賢聖"
+      ],
+      [
+        "P",
+        "Hehe Grand Guardian",
+        "和合太保"
+      ],
+      [
+        "P",
+        "Xie Shirong",
+        "謝仕榮"
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1669,
+      "output": 443,
+      "cost_upper_cny": 0.006882
+    }
+  ]
+}

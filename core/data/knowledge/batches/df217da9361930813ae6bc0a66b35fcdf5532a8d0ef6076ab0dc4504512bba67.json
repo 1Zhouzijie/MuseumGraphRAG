@@ -1,0 +1,154 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "3e045059194cc9ce9c45e574ba0071939615ba90eeef1f8466f5f0d8cc65fcae",
+    "dd3ff439eaa8b7838c5381cd409b37da1771b7e18b039329dc6ed93704445f06",
+    "79392a5fb3f81bc7664580a4dd940cb407df67d174648d415cf0934d9e3f13ac",
+    "8bbfce41457006ce244ffc460bbbfa24e91b125f946a41494f3f166966569cab",
+    "5a7644d3fbbd2f449407986d04edaa6e1760bad03a4ec7a9e7bad25931767862",
+    "0957cc84861f616cc245238f591284718ca29a1742f65025d33300675fdc1d46",
+    "55575378313eb42cacf5d71161da4b38f5b7dabebefba3e596428bbab2fea604",
+    "34639ceec5f7cf5d63b1371b16a875bfd6362844702b3bf0df5011776fa8561c",
+    "e2a9517ffee6684cc36b0da11d2cd1798b0811db3671f830feb89e409419f609",
+    "7e90185fc0c333879b3f17a3cf7356faacdbdbe6ecfa04d845d337e013169d2c",
+    "648ef1cd6109c7547d2187c740cab6249269d67c9d84dfc521acf27bcb01318f"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [
+      [
+        "P",
+        "Majiayao",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Xuanzong",
+        ""
+      ],
+      [
+        "P",
+        "Yang Guifei",
+        ""
+      ]
+    ],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ],
+      [
+        "S",
+        "Road to Shu",
+        ""
+      ],
+      [
+        "L",
+        "Sichuan",
+        ""
+      ],
+      [
+        "P",
+        "Xuanzong",
+        ""
+      ],
+      [
+        "S",
+        "An Lushan Rebellion",
+        ""
+      ],
+      [
+        "L",
+        "Anhui",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Arnold Chang",
+        ""
+      ],
+      [
+        "P",
+        "Jackson Pollock",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Ni Zan",
+        ""
+      ],
+      [
+        "L",
+        "Xiang River",
+        ""
+      ],
+      [
+        "L",
+        "Yangzi",
+        ""
+      ],
+      [
+        "L",
+        "Hunan",
+        ""
+      ],
+      [
+        "P",
+        "Shun",
+        ""
+      ],
+      [
+        "S",
+        "Songs of the South",
+        ""
+      ],
+      [
+        "S",
+        "Chuci",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "Cao Ou",
+        ""
+      ],
+      [
+        "P",
+        "Wang Ximeng",
+        ""
+      ],
+      [
+        "S",
+        "A Thousand Li of Rivers and Mountains",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1546,
+      "output": 220,
+      "cost_upper_cny": 0.004852
+    }
+  ]
+}

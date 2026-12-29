@@ -1,0 +1,77 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "d7aadf4d67ae70950606ca70a8ff3e9fedf78e5d61c738a534efac0255bf2571",
+    "b90c0eaa2ddfbe36cef14a943bfae2261d135cf9b18205eef032511d7ff5ba9a",
+    "8edc650e3d21ba56d86a7141d0d62236d05c58f2b678467afef1678ad8149493",
+    "9204900a6da0f5de97632983a33c95730b97cfff38ce90fddf0cb5be6f79e651",
+    "943cee8aa5085f8176fc175d008088930b68f2cc61ce1e8584d2b5cbc8cf994c",
+    "420244b962993185e3ba6bcea7f33aa479bd32a9e98c4c1e9a25e3e4c8645286",
+    "c822ea3caa5db949b0ba90d94db6fa9eaf4d87ab585410226d8f06d7ca62e597",
+    "040b9b8990f8e5adc911ddc7e11fc82e762900bb2dded2b34099af55bd86a1a3",
+    "56441ff37c22d2ebfe6903868ce810d1b7ae579c21ea7d3c62d820f6dd1279fb",
+    "8e8c44f999e01f470d7be8eeb1cc12803a0f1e0e4c73d0af4c7379c6400eea44",
+    "7745e48904ed934e2d0e5a8faef95101f4b32ee245b3bc764b96e92689757522",
+    "d0942776bcfc9fece8f506ae8a1b6f8dd34468e719830cabd606c36ebde1a11b",
+    "bce128f29593807dba59245e93aa08f2f08569148eba639f85f7a3d431491177",
+    "79b172394e6fc0593f51280b0e91cf30a66cd9e3293a2684d15f2eb95c0b5a8a",
+    "53a67a62a3eca6157a310c699c9a8f1cb09d7055d6bc0dc140feb2f17c9beaa4",
+    "f29949d9974881a5c314b27400631f57d6bb6c26ded8c2dcbdf1c91c63bd8673"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [
+      [
+        "P",
+        "Hongzhi emperor",
+        "弘治帝"
+      ]
+    ],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "P",
+        "Manjushri",
+        "文殊菩萨"
+      ]
+    ],
+    "8": [],
+    "9": [],
+    "10": [
+      [
+        "P",
+        "Hanshan",
+        "寒山"
+      ],
+      [
+        "C",
+        "Chan Buddhism",
+        "禅宗"
+      ]
+    ],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [
+      [
+        "P",
+        "Shakyamuni",
+        "释迦牟尼"
+      ]
+    ],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 738,
+      "output": 116,
+      "cost_upper_cny": 0.002404
+    }
+  ]
+}

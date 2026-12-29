@@ -1,0 +1,55 @@
+{
+ "database": "cma_identity",
+ "base": [
+  6577,
+  20882
+ ],
+ "counts": [
+  1115,
+  1074
+ ],
+ "checks": [
+  {
+   "label": "WorkRef",
+   "query": "MATCH (n:WorkRef) RETURN n.artid,n.accession",
+   "total": 501,
+   "digest": "af37dd033334c03be480d0e8608d0f2dee5c6a8dae54b1bcaa6b6fd968a88660"
+  },
+  {
+   "label": "TextAnchor",
+   "query": "MATCH (n:TextAnchor) RETURN n.uid,n.canonical,n.term,n.kind",
+   "total": 418,
+   "digest": "9c4d00030cd4a872ce76a877f2aa0ee3221e69b2a596fe6a30f92116fed82856"
+  },
+  {
+   "label": "EntityGroup",
+   "query": "MATCH (n:EntityGroup) RETURN n.uid,n.title,n.kind",
+   "total": 69,
+   "digest": "589c90506e8f38760909f5caee219146ba2f110f435ee47663f28f2b51961bc8"
+  },
+  {
+   "label": "AuthorityName",
+   "query": "MATCH (n:AuthorityName) RETURN n.cid,n.zh,n.english",
+   "total": 127,
+   "digest": "218f03c80307c645705899da2861a9f2fb4b3cebd7200087a6e41b72beb9f8d6"
+  },
+  {
+   "label": "HAS_MENTION",
+   "query": "MATCH (a:WorkRef)-[n:HAS_MENTION]->(b:TextAnchor) RETURN a.artid,b.uid,n.origin,n.surface",
+   "total": 656,
+   "digest": "8a80c56e2132fc0ed60ce8e63ad89c9951724b905d2167a75bf88287c167ab2f"
+  },
+  {
+   "label": "GROUP_MEMBER",
+   "query": "MATCH (a:TextAnchor)-[n:GROUP_MEMBER]->(b:EntityGroup) RETURN a.uid,b.uid,n.basis",
+   "total": 291,
+   "digest": "d96130a2421e4e2a22a00e06848f61093ceebcfea16bb729e15f7932ea62e417"
+  },
+  {
+   "label": "IDENTITY_LEAD",
+   "query": "MATCH (a:TextAnchor)-[n:IDENTITY_LEAD]->(b:AuthorityName) RETURN a.uid,b.cid,n.basis",
+   "total": 127,
+   "digest": "fc6b40a2c5293f8e0aef4b56210e4ecd3dfaed9bafc0bc4602d64f33d1d50380"
+  }
+ ]
+}

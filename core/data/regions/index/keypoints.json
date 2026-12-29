@@ -1,0 +1,15 @@
+{
+  "policy": "e00dfd5fc7ecd59fc0020d358952c91adc8adc0ede8a8e91c7d4c745c87f6d9e",
+  "gallery": "cf7c305f1eafddd75ba90d526634a1f5e09c5f3d58dc7c0bce5bd46054d67c24",
+  "cv2": "4.12.0",
+  "images": 2516,
+  "keypoints": 889966,
+  "files": {
+    "sift-00.npz": "14c67730f4f0e6fa1369cdf16336e365d2032eba5ae8d010c671f32505a15814",
+    "sift-01.npz": "cd7d391dfd3763e201a8bab73da7a84e4b8ae63a454d02c1a48f9eb299f73a36",
+    "sift-02.npz": "d5a8d29599f39438d44dea73ce043e40ba71ad8be9157f486ccd476bd16417c8",
+    "sift-03.npz": "5a1c2f8b7e8f933412b9f93f4e3c88d576d30a05f220789ad6ad1bcddc19fd36",
+    "sift-04.npz": "2f1fe33cf3d061861020b444e49466f0f5e471e160cfa40ca09cbb52cafb3f39"
+  },
+  "source_policy": "00a510ca99fbb97f5f08dbac5bc1fc424e411e90c113975bed1e1e1fb1a09a44"
+}

@@ -1,0 +1,14 @@
+{
+  "test-questions.json": "52ad97a29cce56639d9c717096cd84ed9d977caf9fd0e66bf13b34b2fbd7b70a",
+  "test-reference.json": "eac012a4c21f80994adb1fa27344e3c7f01ca71e20175b89aaab7a4352f10cd5",
+  "test-ranks.json": "e79ddcdf38e5b248ca19a9b8a4d21167a3032b88fa9beb57ebcb3282dcd33f59",
+  "pilot-questions.json": "325c6aebc2f4355b4771f2d30e51b5f50ce089e53cf7216b983f0bc7a522b851",
+  "pilot-reference.json": "528b8e4b12527a8647937093888e9101eb40dedca91bea8f15f12931e25a651b",
+  "pilot-ranks.json": "f4137a91f5da0d03a73b60448b7f0041c779b83fed7c81cdb7a37d4e262a36ad",
+  "catalogue.py": "d4191dd349f8f5049389355d6efcf80c9adff04e9f056be7e9dc22b2b415e1a3",
+  "sample.py": "89ab575def2a4846b8e0be50a6fed68ec9916ae61d5907d1e7edfad02a63703e",
+  "retrieve.py": "a8b9c4f743882ffd7e0ca076475408b3349396d78d7866252bcd2c925895c7ee",
+  "run.py": "0965d2bba7cc48e107c373e1f1d2d688bb13d0e5fc81952d0f95324d2dd2a634",
+  "score.py": "c01350b608d4fe7fb4480365d013e51b577f75f82bd53881adc8a44040691c41",
+  "chinese_art.jsonl.gz": "6ce1e7e9d9babf41387b88b6f0724c56bfb1b323a62911e0cd790ffc3896ae18"
+}

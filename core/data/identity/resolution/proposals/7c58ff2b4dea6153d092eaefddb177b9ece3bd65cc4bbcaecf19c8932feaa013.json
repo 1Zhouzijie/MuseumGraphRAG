@@ -1,0 +1,187 @@
+{
+ "spec": {
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "task": "name9",
+  "system": "任务是跨语言艺术人名匹配。仅依据每一对中文姓名与英文或拼音姓名判断能否互为译名。允许繁简、次序差异、传统转写和可靠别号，不要仅凭同姓、同朝代认同。用 yes、no、unknown 之一。输入没有人物编号、来源与参考答案。逐行输出 JSON {\"rows\":[[序号,\"yes|no|unknown\"]]}，不准漏行。",
+  "data": {
+   "pairs": [
+    [
+     1,
+     "戴熙",
+     "Dai Xi"
+    ],
+    [
+     2,
+     "丁雲鵬",
+     "Ding Yunpeng"
+    ],
+    [
+     3,
+     "董其昌",
+     "Dong Qichang"
+    ],
+    [
+     4,
+     "杜堇",
+     "Du Jin"
+    ],
+    [
+     5,
+     "杜瓊",
+     "Du Qiong"
+    ],
+    [
+     6,
+     "法若真",
+     "Fa Ruozhen"
+    ],
+    [
+     7,
+     "法常 牧谿",
+     "Fachang Muqi"
+    ],
+    [
+     8,
+     "樊圻",
+     "Fan Qi"
+    ],
+    [
+     9,
+     "樊沂",
+     "Fan Yi"
+    ],
+    [
+     10,
+     "方從義",
+     "Fang Congyi"
+    ],
+    [
+     11,
+     "方于魯",
+     "Fang Yulu"
+    ],
+    [
+     12,
+     "馮超然",
+     "Feng Chaoran"
+    ],
+    [
+     13,
+     "傅抱石",
+     "Fu Baoshi"
+    ],
+    [
+     14,
+     "高鳳翰",
+     "Gao Fenghan"
+    ],
+    [
+     15,
+     "松田",
+     "Ge Shuying"
+    ],
+    [
+     16,
+     "郎世寧",
+     "Giuseppe Castiglione"
+    ],
+    [
+     17,
+     "龔賢",
+     "Gong Xian"
+    ],
+    [
+     18,
+     "顧天植",
+     "Gu Tianzhi"
+    ]
+   ]
+  },
+  "limit": 580
+ },
+ "result": {
+  "rows": [
+   [
+    1,
+    "yes"
+   ],
+   [
+    2,
+    "yes"
+   ],
+   [
+    3,
+    "yes"
+   ],
+   [
+    4,
+    "yes"
+   ],
+   [
+    5,
+    "yes"
+   ],
+   [
+    6,
+    "yes"
+   ],
+   [
+    7,
+    "yes"
+   ],
+   [
+    8,
+    "yes"
+   ],
+   [
+    9,
+    "yes"
+   ],
+   [
+    10,
+    "yes"
+   ],
+   [
+    11,
+    "yes"
+   ],
+   [
+    12,
+    "yes"
+   ],
+   [
+    13,
+    "yes"
+   ],
+   [
+    14,
+    "yes"
+   ],
+   [
+    15,
+    "no"
+   ],
+   [
+    16,
+    "yes"
+   ],
+   [
+    17,
+    "yes"
+   ],
+   [
+    18,
+    "yes"
+   ]
+  ]
+ },
+ "result_sha": "ad310576ccb2fd7ab3d20fca4ae3b3058f3777b360e2140201c1553af2f0cf2a",
+ "usage": {
+  "stage": "name9",
+  "model": "deepseek-flash",
+  "input": 334,
+  "output": 95,
+  "cost_upper_cny": 0.001428
+ }
+}

@@ -1,0 +1,3724 @@
+[
+  {
+    "id": "T001",
+    "scene": "C",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      160955
+    ],
+    "clues": {
+      "160955": [
+        "意译",
+        "这枚十字镜框宽大，镜钮旁有残缺的花枝纹，六朵花被枝叶环绕，几枝还调皮地探出圆边，像在跳舞"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              160955
+            ],
+            "1999.222"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              160955
+            ],
+            "960–1127"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T002",
+    "scene": "F",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      159728,
+      130083
+    ],
+    "clues": {
+      "159728": [
+        "意译",
+        "画中书生在船中洗脚，背景是高处俯瞰的宽阔江面，暗喻清浊时仕途进退，体现士人清高自守的品格"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              159728
+            ],
+            "1997.103"
+          ],
+          [
+            "same",
+            [
+              159728,
+              130083
+            ],
+            [
+              "Painting",
+              "Jade",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T003",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_value",
+    "anchors": [
+      95685
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "medium",
+            [
+              95685
+            ],
+            "gilt and enamel with with jade medallion in cover"
+          ],
+          [
+            "matches",
+            [
+              95685
+            ],
+            [
+              "wood",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T004",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_focus",
+    "anchors": [
+      173634,
+      130077
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              173634
+            ],
+            "960–1279"
+          ],
+          [
+            "year",
+            [
+              130077
+            ],
+            "206 BCE–220 CE"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              130077
+            ],
+            "Jade"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              173634
+            ],
+            "Album leaf, ink and color on silk"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T005",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_source",
+    "anchors": [
+      125684
+    ],
+    "clues": {
+      "125684": [
+        "趣闻",
+        "pipe is decorated with images of archaic ritual"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              125684
+            ],
+            "1947.584"
+          ],
+          [
+            "origin",
+            [
+              125684
+            ],
+            [
+              "pipe is decorated with images of archaic ritual",
+              "趣闻",
+              "趣闻",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T006",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_clue",
+    "anchors": [
+      103993,
+      125695
+    ],
+    "clues": {
+      "103993": [
+        "流传",
+        "Delia White given to the"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              103993
+            ],
+            "1922.17"
+          ],
+          [
+            "same",
+            [
+              103993,
+              125695
+            ],
+            [
+              "Miscellaneous",
+              "Miscellaneous",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T007",
+    "scene": "E",
+    "layer": "迁移组合",
+    "task": "E_bonus",
+    "anchors": [
+      154679
+    ],
+    "clues": {
+      "154679": [
+        "流传",
+        "Oscar Gerson, Berkeley, CA, sold"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              154679
+            ],
+            "1989.274"
+          ],
+          [
+            "year",
+            [
+              154679
+            ],
+            "1100s"
+          ],
+          [
+            "count",
+            [
+              154679
+            ],
+            [
+              1,
+              1,
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T008",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_joint",
+    "anchors": [
+      159177,
+      159085
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "joint",
+            [
+              159177,
+              159085
+            ],
+            [
+              193152
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T009",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_joint",
+    "anchors": [
+      107180,
+      135558
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "joint",
+            [
+              107180,
+              135558
+            ],
+            [
+              518597
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T010",
+    "scene": "C",
+    "layer": "迁移组合",
+    "task": "C_bonus",
+    "anchors": [
+      122618,
+      97902
+    ],
+    "clues": {
+      "122618": [
+        "流传",
+        "Sherwin, Cleveland, OH, given to"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              97902
+            ],
+            "Jade"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "number",
+            [
+              122618
+            ],
+            "1942.870"
+          ],
+          [
+            "same",
+            [
+              97902,
+              122618
+            ],
+            [
+              "Jade",
+              "Jewelry",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T011",
+    "scene": "E",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      120823
+    ],
+    "clues": {
+      "120823": [
+        "意译",
+        "这只猫头鹰头像坐在战斧上，大眼大耳，传说能护主避邪，用途是仪式还是战斗至今不明"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              120823
+            ],
+            "1941.549"
+          ],
+          [
+            "medium",
+            [
+              120823
+            ],
+            "bronze"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T012",
+    "scene": "F",
+    "layer": "迁移组合",
+    "task": "F_bridge",
+    "anchors": [
+      152007,
+      130112
+    ],
+    "clues": {
+      "152007": [
+        "题记",
+        "Incised on brow: 'wang' (in Chinese character)"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              152007
+            ],
+            "1984.6"
+          ],
+          [
+            "bridge",
+            [
+              152007,
+              130112
+            ],
+            4
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T013",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_double",
+    "anchors": [
+      111507,
+      138614
+    ],
+    "clues": {
+      "111507": [
+        "流传",
+        "Yamanaka and Company, Boston, MA"
+      ],
+      "138614": [
+        "别题",
+        "Kulan (Wild Ass): Pole Top"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              111507
+            ],
+            "1929.985"
+          ],
+          [
+            "number",
+            [
+              138614
+            ],
+            "1962.46"
+          ],
+          [
+            "joint",
+            [
+              111507,
+              138614
+            ],
+            [
+              302145
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T014",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_count",
+    "anchors": [
+      94842
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              94842
+            ],
+            [
+              1,
+              1,
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T015",
+    "scene": "F",
+    "layer": "迁移组合",
+    "task": "F_bridge",
+    "anchors": [
+      154703,
+      135004
+    ],
+    "clues": {
+      "154703": [
+        "题名",
+        "Bowl with Bands of Tibetan (Lança) Characters"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              154703
+            ],
+            "1989.294"
+          ],
+          [
+            "bridge",
+            [
+              154703,
+              135004
+            ],
+            4
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T016",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_dates",
+    "anchors": [
+      94601,
+      97610
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "before",
+            [
+              94601,
+              97610
+            ],
+            [
+              [
+                1644,
+                1911
+              ],
+              [
+                1200,
+                1399
+              ],
+              "no"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T017",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_clue",
+    "anchors": [
+      130387
+    ],
+    "clues": {
+      "130387": [
+        "书目",
+        "Gen Min-Sho No Sometsuki 元明初"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              130387
+            ],
+            "1953.15"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              130387
+            ],
+            "Ceramic"
+          ],
+          [
+            "year",
+            [
+              130387
+            ],
+            "1403–24"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T018",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_clue",
+    "anchors": [
+      156522,
+      159206
+    ],
+    "clues": {
+      "156522": [
+        "趣闻",
+        "canopy aloft on a chariot"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              156522
+            ],
+            "1992.233"
+          ],
+          [
+            "same",
+            [
+              156522,
+              159206
+            ],
+            [
+              "Metalwork",
+              "Metalwork",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T019",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_dates",
+    "anchors": [
+      125707,
+      120156
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "before",
+            [
+              125707,
+              120156
+            ],
+            [
+              [
+                1800,
+                1899
+              ],
+              [
+                1821,
+                1861
+              ],
+              "overlap"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T020",
+    "scene": "C",
+    "layer": "迁移组合",
+    "task": "C_bonus",
+    "anchors": [
+      120461,
+      113113
+    ],
+    "clues": {
+      "120461": [
+        "题名",
+        "Flowering Magnolia and Peach Blossoms"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              113113
+            ],
+            "Print"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "number",
+            [
+              120461
+            ],
+            "1941.284"
+          ],
+          [
+            "same",
+            [
+              113113,
+              120461
+            ],
+            [
+              "Print",
+              "Print",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T021",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_joint",
+    "anchors": [
+      159170,
+      146835
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              159170,
+              146835
+            ],
+            [
+              "Metalwork",
+              "Jade",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T022",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_value",
+    "anchors": [
+      125722
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "medium",
+            [
+              125722
+            ],
+            "silver gilt with filigree work, set with rose quartz"
+          ],
+          [
+            "matches",
+            [
+              125722
+            ],
+            [
+              "silver gilt with filigree work, set with rose quartz",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T023",
+    "scene": "C",
+    "layer": "迁移组合",
+    "task": "C_bonus",
+    "anchors": [
+      125654,
+      129222
+    ],
+    "clues": {
+      "125654": [
+        "趣闻",
+        "ivory stem has five sections"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              129222
+            ],
+            "Metalwork"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "number",
+            [
+              125654
+            ],
+            "1947.562"
+          ],
+          [
+            "same",
+            [
+              129222,
+              125654
+            ],
+            [
+              "Metalwork",
+              "Miscellaneous",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T024",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_count",
+    "anchors": [
+      153780
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              153780
+            ],
+            [
+              2,
+              1,
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T025",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_count",
+    "anchors": [
+      121696
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              121696
+            ],
+            [
+              1,
+              null,
+              null
+            ]
+          ]
+        ],
+        "refusal": true
+      }
+    ]
+  },
+  {
+    "id": "T026",
+    "scene": "E",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      103701
+    ],
+    "clues": {
+      "103701": [
+        "意译",
+        "这件白瓷盘是宋朝青白釉的，曾被高丽贵族视为珍品，釉色温润，造型典雅，带着历史的贵族气息"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              103701
+            ],
+            "1921.644"
+          ],
+          [
+            "medium",
+            [
+              103701
+            ],
+            "Pottery with pale bluish-white glaze and incised design, Qingbai (\"blue-white\") ware"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T027",
+    "scene": "E",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      132819
+    ],
+    "clues": {
+      "132819": [
+        "意译",
+        "这匹陶瓷马是陪葬马队中的一员，陪葬者身份尊贵，马匹象征死后仍能驰骋，是古时墓中必备的交通工具"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              132819
+            ],
+            "1955.295"
+          ],
+          [
+            "medium",
+            [
+              132819
+            ],
+            "glazed earthenware, sancai (three-color) ware"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T028",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_other",
+    "anchors": [
+      136676
+    ],
+    "clues": {
+      "136676": [
+        "别题",
+        "Tsun: Ceremonial Vessel"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              136676
+            ],
+            "1961.215"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              136676
+            ],
+            "Metalwork"
+          ],
+          [
+            "medium",
+            [
+              136676
+            ],
+            "bronze"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T029",
+    "scene": "C",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      107430
+    ],
+    "clues": {
+      "107430": [
+        "意译",
+        "这陶板画着老虎守护西方，本该拼成小炉子，但碎片不全，故事却完整地留在了这虎纹图案里"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              107430
+            ],
+            "1925.140"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              107430
+            ],
+            "202 BCE–220 CE"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T030",
+    "scene": "E",
+    "layer": "迁移组合",
+    "task": "E_bonus",
+    "anchors": [
+      135713
+    ],
+    "clues": {
+      "135713": [
+        "书目",
+        "Hindu Pantheon and their Origin"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              135713
+            ],
+            "1959.253"
+          ],
+          [
+            "year",
+            [
+              135713
+            ],
+            "618–907"
+          ],
+          [
+            "count",
+            [
+              135713
+            ],
+            [
+              1,
+              null,
+              null
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T031",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_pair",
+    "anchors": [
+      159122,
+      130210
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              159122
+            ],
+            "Metalwork"
+          ],
+          [
+            "type",
+            [
+              130210
+            ],
+            "Jade"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              159122
+            ],
+            "bronze"
+          ],
+          [
+            "year",
+            [
+              130210
+            ],
+            "475–221 BCE"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T032",
+    "scene": "F",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      152835,
+      97677
+    ],
+    "clues": {
+      "152835": [
+        "意译",
+        "石刻上马车队列穿行于野兽与猴子攀树的场景，上方云纹似通向天界，风格如武氏祠，原为汉代家族墓地所用"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              152835
+            ],
+            "1985.73"
+          ],
+          [
+            "same",
+            [
+              152835,
+              97677
+            ],
+            [
+              "Sculpture",
+              "Sculpture",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T033",
+    "scene": "C",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      159113
+    ],
+    "clues": {
+      "159113": [
+        "意译",
+        "这面镜子有同心圆纹，画着长生不老的仙人和吉祥动物，是汉代人用来祈福避邪的日常器物"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              159113
+            ],
+            "1995.304"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              159113
+            ],
+            "25–100 CE"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T034",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_double",
+    "anchors": [
+      154240,
+      140241
+    ],
+    "clues": {
+      "154240": [
+        "题名",
+        "Fluted Tray"
+      ],
+      "140241": [
+        "题名",
+        "Melon-Shaped Fluted Vase"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              154240
+            ],
+            "1988.55"
+          ],
+          [
+            "number",
+            [
+              140241
+            ],
+            "1964.223"
+          ],
+          [
+            "joint",
+            [
+              154240,
+              140241
+            ],
+            []
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T035",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_clue",
+    "anchors": [
+      146847
+    ],
+    "clues": {
+      "146847": [
+        "趣闻",
+        "Gourds auspiciously reference fertility due"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              146847
+            ],
+            "1972.258"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              146847
+            ],
+            "Jade"
+          ],
+          [
+            "year",
+            [
+              146847
+            ],
+            "late 1700s"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T036",
+    "scene": "E",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      134794
+    ],
+    "clues": {
+      "134794": [
+        "意译",
+        "香岩山洞窟里跪着的怪兽，脸和身子都怪异，原本蹲在墙角龛下，是当时最会想象的雕塑之一"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              134794
+            ],
+            "1957.360"
+          ],
+          [
+            "medium",
+            [
+              134794
+            ],
+            "limestone"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T037",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_value",
+    "anchors": [
+      284741
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "medium",
+            [
+              284741
+            ],
+            "glazed stoneware with molded and sculpted decoration"
+          ],
+          [
+            "matches",
+            [
+              284741
+            ],
+            [
+              "jade",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T038",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_source",
+    "anchors": [
+      130216
+    ],
+    "clues": {
+      "130216": [
+        "书目",
+        "Chinese Art Recently Acquired by"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              130216
+            ],
+            "1952.585"
+          ],
+          [
+            "origin",
+            [
+              130216
+            ],
+            [
+              "Chinese Art Recently Acquired by",
+              "书目",
+              "书目",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T039",
+    "scene": "E",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      156172
+    ],
+    "clues": {
+      "156172": [
+        "意译",
+        "卷轴右下角弟子围龙而立，表情各异显惊异，右上角佛陀静坐冥想，头顶鸟巢，安然不动，龙象征觉悟"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              156172
+            ],
+            "1991.9"
+          ],
+          [
+            "medium",
+            [
+              156172
+            ],
+            "Hanging scroll; ink, color, and gold on silk"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T040",
+    "scene": "C",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      125643
+    ],
+    "clues": {
+      "125643": [
+        "意译",
+        "男人戴在右手拇指上的玉环，既能帮弓箭手拉弦，又曾是晚清官员的时髦配饰"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              125643
+            ],
+            "1947.551"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              125643
+            ],
+            "1800s–1900s"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T041",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_pair",
+    "anchors": [
+      159125,
+      125744
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              159125
+            ],
+            "Metalwork"
+          ],
+          [
+            "type",
+            [
+              125744
+            ],
+            "Jewelry"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              159125
+            ],
+            "25–316 CE"
+          ],
+          [
+            "medium",
+            [
+              125744
+            ],
+            "brass set with green jade"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T042",
+    "scene": "F",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      679115,
+      123617
+    ],
+    "clues": {
+      "679115": [
+        "意译",
+        "这幅画有两条白线分隔三块木版，与秋饮冬吟成对，展现四季活动，色彩版在CMA收藏中"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              679115
+            ],
+            "2025.87"
+          ],
+          [
+            "same",
+            [
+              679115,
+              123617
+            ],
+            [
+              "Print",
+              "Ceramic",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T043",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_value",
+    "anchors": [
+      98673
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "medium",
+            [
+              98673
+            ],
+            "wood"
+          ],
+          [
+            "matches",
+            [
+              98673
+            ],
+            [
+              "wood",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T044",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_double",
+    "anchors": [
+      154751,
+      96687
+    ],
+    "clues": {
+      "154751": [
+        "流传",
+        "(John Sparks, London); Severance and Greta Millikin"
+      ],
+      "96687": [
+        "题名",
+        "Model of a Hat"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              154751
+            ],
+            "1989.331"
+          ],
+          [
+            "number",
+            [
+              96687
+            ],
+            "1916.410"
+          ],
+          [
+            "joint",
+            [
+              154751,
+              96687
+            ],
+            []
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T045",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_source",
+    "anchors": [
+      146136
+    ],
+    "clues": {
+      "146136": [
+        "题记",
+        "Red lacquer seal on base of plate."
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              146136
+            ],
+            "1971.39"
+          ],
+          [
+            "origin",
+            [
+              146136
+            ],
+            [
+              "Red lacquer seal on base of plate.",
+              "题记",
+              "流传",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T046",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_other",
+    "anchors": [
+      152556
+    ],
+    "clues": {
+      "152556": [
+        "简介",
+        "during the mild winters in"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              152556
+            ],
+            "1985.371"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              152556
+            ],
+            "Painting"
+          ],
+          [
+            "shows",
+            [
+              152556
+            ],
+            [
+              293212,
+              310240
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T047",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_path",
+    "anchors": [
+      98201,
+      134224
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              98201,
+              134224
+            ],
+            2
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T048",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_joint",
+    "anchors": [
+      159155,
+      156827
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              159155,
+              156827
+            ],
+            [
+              "Metalwork",
+              "Metalwork",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T049",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_clue",
+    "anchors": [
+      142651
+    ],
+    "clues": {
+      "142651": [
+        "题记",
+        "Inscribed with two red seals"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              142651
+            ],
+            "1966.375"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              142651
+            ],
+            "Painting"
+          ],
+          [
+            "year",
+            [
+              142651
+            ],
+            "late 1700s"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T050",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_dates",
+    "anchors": [
+      94841,
+      158997
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "before",
+            [
+              94841,
+              158997
+            ],
+            [
+              [
+                200,
+                1915
+              ],
+              [
+                -1300,
+                -1023
+              ],
+              "no"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T051",
+    "scene": "C",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      162711
+    ],
+    "clues": {
+      "162711": [
+        "意译",
+        "青花绿紫黄三色釉罐，鸳鸯对视于牡丹玉兰间，墨线勾勒岩石与叶脉，尽显清代瓷艺精妙"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              162711
+            ],
+            "2003.258"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              162711
+            ],
+            "1662–1722"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T052",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_other",
+    "anchors": [
+      134758
+    ],
+    "clues": {
+      "134758": [
+        "流传",
+        "Men-Chu Wang, NY, Seller's No"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              134758
+            ],
+            "1957.31"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              134758
+            ],
+            "Ceramic"
+          ],
+          [
+            "medium",
+            [
+              134758
+            ],
+            "white porcelain"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T053",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_value",
+    "anchors": [
+      121937
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "medium",
+            [
+              121937
+            ],
+            "ink cake"
+          ],
+          [
+            "matches",
+            [
+              121937
+            ],
+            [
+              "jade",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T054",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_count",
+    "anchors": [
+      130086
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              130086
+            ],
+            [
+              1,
+              null,
+              null
+            ]
+          ]
+        ],
+        "refusal": true
+      }
+    ]
+  },
+  {
+    "id": "T055",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_focus",
+    "anchors": [
+      125710,
+      123605
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              125710
+            ],
+            "1900s"
+          ],
+          [
+            "year",
+            [
+              123605
+            ],
+            "1662–1722"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              123605
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              125710
+            ],
+            "rose quartz and glass"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T056",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_source",
+    "anchors": [
+      154695
+    ],
+    "clues": {
+      "154695": [
+        "简介",
+        "blue\" to describe the mottling"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              154695
+            ],
+            "1989.287"
+          ],
+          [
+            "origin",
+            [
+              154695
+            ],
+            [
+              "blue\" to describe the mottling",
+              "简介",
+              "题记",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T057",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_joint",
+    "anchors": [
+      150091,
+      140231
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              150091,
+              140231
+            ],
+            [
+              "Glyptic",
+              "Ceramic",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T058",
+    "scene": "C",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      134790
+    ],
+    "clues": {
+      "134790": [
+        "意译",
+        "这件瓷器上有中东风格的缠枝花纹，曾被明武宗下令用于刻写伊斯兰经文，是宫廷与伊斯兰文化交融的见证"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              134790
+            ],
+            "1957.359"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              134790
+            ],
+            "1506–21"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T059",
+    "scene": "E",
+    "layer": "迁移组合",
+    "task": "E_bonus",
+    "anchors": [
+      130129
+    ],
+    "clues": {
+      "130129": [
+        "题名",
+        "Three-Lobed Dish"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              130129
+            ],
+            "1952.509"
+          ],
+          [
+            "year",
+            [
+              130129
+            ],
+            "18th Century"
+          ],
+          [
+            "count",
+            [
+              130129
+            ],
+            [
+              1,
+              null,
+              null
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T060",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_clue",
+    "anchors": [
+      126008
+    ],
+    "clues": {
+      "126008": [
+        "别题",
+        "Tea Bowl: Northern Black Ware"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              126008
+            ],
+            "1948.230"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              126008
+            ],
+            "Ceramic"
+          ],
+          [
+            "year",
+            [
+              126008
+            ],
+            "1100s"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T061",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_dates",
+    "anchors": [
+      120458,
+      120215
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "before",
+            [
+              120458,
+              120215
+            ],
+            [
+              [
+                1368,
+                1644
+              ],
+              [
+                1736,
+                1795
+              ],
+              "yes"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T062",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_focus",
+    "anchors": [
+      173644,
+      98645
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              173644
+            ],
+            "960–1279"
+          ],
+          [
+            "year",
+            [
+              98645
+            ],
+            "1800s"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              173644
+            ],
+            "Painting"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              98645
+            ],
+            "wood"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T063",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_source",
+    "anchors": [
+      135000
+    ],
+    "clues": {
+      "135000": [
+        "流传",
+        "Men-Chu Wang. Seller's No. 53"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              135000
+            ],
+            "1957.55"
+          ],
+          [
+            "origin",
+            [
+              135000
+            ],
+            [
+              "Men-Chu Wang. Seller's No. 53",
+              "流传",
+              "题记",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T064",
+    "scene": "C",
+    "layer": "迁移组合",
+    "task": "C_bonus",
+    "anchors": [
+      154675,
+      101674
+    ],
+    "clues": {
+      "154675": [
+        "简介",
+        "amount of oxygen at some"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              101674
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "number",
+            [
+              154675
+            ],
+            "1989.270"
+          ],
+          [
+            "same",
+            [
+              101674,
+              154675
+            ],
+            [
+              "Ceramic",
+              "Ceramic",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T065",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_other",
+    "anchors": [
+      142503
+    ],
+    "clues": {
+      "142503": [
+        "别题",
+        "Lion: Yueh ware"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              142503
+            ],
+            "1966.26"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              142503
+            ],
+            "Ceramic"
+          ],
+          [
+            "shows",
+            [
+              142503
+            ],
+            [
+              300917
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T066",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_double",
+    "anchors": [
+      151532,
+      151443
+    ],
+    "clues": {
+      "151532": [
+        "题名",
+        "Jar with Handles: Yue ware"
+      ],
+      "151443": [
+        "题名",
+        "Pillow with Mandarin Duck: Cizhou Ware"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              151532
+            ],
+            "1983.78"
+          ],
+          [
+            "number",
+            [
+              151443
+            ],
+            "1983.27"
+          ],
+          [
+            "joint",
+            [
+              151532,
+              151443
+            ],
+            [
+              309669
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T067",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_focus",
+    "anchors": [
+      120464,
+      101716
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              120464
+            ],
+            "1368–1644"
+          ],
+          [
+            "year",
+            [
+              101716
+            ],
+            "1644–1911"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              120464
+            ],
+            "Print"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              101716
+            ],
+            "glass"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T068",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_count",
+    "anchors": [
+      154404
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              154404
+            ],
+            [
+              1,
+              1,
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T069",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_clue",
+    "anchors": [
+      155587,
+      121932
+    ],
+    "clues": {
+      "155587": [
+        "题名",
+        "Brushwasher in Shape of Lotus Leaf"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              155587
+            ],
+            "1990.35"
+          ],
+          [
+            "same",
+            [
+              155587,
+              121932
+            ],
+            [
+              "Jade",
+              "Miscellaneous",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T070",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_double",
+    "anchors": [
+      159068,
+      159137
+    ],
+    "clues": {
+      "159068": [
+        "题名",
+        "Mirror with Quatrefoil and Feather Pattern"
+      ],
+      "159137": [
+        "简介",
+        "fine skill, I engraved [the"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              159068
+            ],
+            "1995.267"
+          ],
+          [
+            "number",
+            [
+              159137
+            ],
+            "1995.328"
+          ],
+          [
+            "joint",
+            [
+              159068,
+              159137
+            ],
+            [
+              193152
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T071",
+    "scene": "E",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      133035
+    ],
+    "clues": {
+      "133035": [
+        "意译",
+        "这尊新生佛像罕见，九条龙环绕沐浴，双手垂下，不像常见七步称王的造型，场景独特而庄严"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              133035
+            ],
+            "1955.46"
+          ],
+          [
+            "medium",
+            [
+              133035
+            ],
+            "gilt bronze with inlays of blue glass and turquoise"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T072",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_pair",
+    "anchors": [
+      129224,
+      120157
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              129224
+            ],
+            "Metalwork"
+          ],
+          [
+            "type",
+            [
+              120157
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              129224
+            ],
+            "gilt bronze"
+          ],
+          [
+            "year",
+            [
+              120157
+            ],
+            "1661–1722"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T073",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_path",
+    "anchors": [
+      125593,
+      122393
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              125593,
+              122393
+            ],
+            4
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T074",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_clue",
+    "anchors": [
+      134843,
+      140258
+    ],
+    "clues": {
+      "134843": [
+        "书目",
+        "A Handbook of Chinese Ceramics"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              134843
+            ],
+            "1957.40"
+          ],
+          [
+            "same",
+            [
+              134843,
+              140258
+            ],
+            [
+              "Ceramic",
+              "Jade",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T075",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_clue",
+    "anchors": [
+      97956,
+      98793
+    ],
+    "clues": {
+      "97956": [
+        "别题",
+        "Lotus Bud Jar: Chun Ware"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              97956
+            ],
+            "1917.60"
+          ],
+          [
+            "same",
+            [
+              97956,
+              98793
+            ],
+            [
+              "Ceramic",
+              "Ceramic",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T076",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_pair",
+    "anchors": [
+      159096,
+      120209
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              159096
+            ],
+            "Metalwork"
+          ],
+          [
+            "type",
+            [
+              120209
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              159096
+            ],
+            "late 300s BCE–50 CE"
+          ],
+          [
+            "medium",
+            [
+              120209
+            ],
+            "porcelain"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T077",
+    "scene": "F",
+    "layer": "迁移组合",
+    "task": "F_bridge",
+    "anchors": [
+      136677,
+      134218
+    ],
+    "clues": {
+      "136677": [
+        "流传",
+        "Warner Collection, Cleveland, OH, given"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              136677
+            ],
+            "1961.216"
+          ],
+          [
+            "bridge",
+            [
+              136677,
+              134218
+            ],
+            0
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T078",
+    "scene": "F",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      120195,
+      154678
+    ],
+    "clues": {
+      "120195": [
+        "意译",
+        "碗底双圈内有神秘铭文，虽标注明代嘉靖年制，实为康熙年间所造，图案古雅，历史错位引人深思"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              120195
+            ],
+            "1940.962"
+          ],
+          [
+            "same",
+            [
+              120195,
+              154678
+            ],
+            [
+              "Ceramic",
+              "Ceramic",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T079",
+    "scene": "F",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      144931,
+      144955
+    ],
+    "clues": {
+      "144931": [
+        "意译",
+        "叶形刷洗盆配木雕支架，造型别致，曾被精心陈列，显出它被珍视的使用与展示场景"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              144931
+            ],
+            "1970.136"
+          ],
+          [
+            "same",
+            [
+              144931,
+              144955
+            ],
+            [
+              "Ceramic",
+              "Ceramic",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T080",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_path",
+    "anchors": [
+      147912,
+      140210
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              147912,
+              140210
+            ],
+            0
+          ]
+        ],
+        "refusal": true
+      }
+    ]
+  },
+  {
+    "id": "T081",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_focus",
+    "anchors": [
+      120186,
+      125690
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              120186
+            ],
+            "1723–35"
+          ],
+          [
+            "year",
+            [
+              125690
+            ],
+            "1800s"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              125690
+            ],
+            "Miscellaneous"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              120186
+            ],
+            "porcelain with doucai decoration"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T082",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_pair",
+    "anchors": [
+      159124,
+      97924
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              159124
+            ],
+            "Metalwork"
+          ],
+          [
+            "type",
+            [
+              97924
+            ],
+            "Jade"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              159124
+            ],
+            "25–316 CE"
+          ],
+          [
+            "medium",
+            [
+              97924
+            ],
+            "jade"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T083",
+    "scene": "F",
+    "layer": "迁移组合",
+    "task": "F_bridge",
+    "anchors": [
+      140163,
+      140224
+    ],
+    "clues": {
+      "140163": [
+        "题名",
+        "Kneeling Woman"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              140163
+            ],
+            "1964.162"
+          ],
+          [
+            "bridge",
+            [
+              140163,
+              140224
+            ],
+            2
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T084",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_path",
+    "anchors": [
+      154742,
+      140249
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              154742,
+              140249
+            ],
+            2
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T085",
+    "scene": "E",
+    "layer": "常规题",
+    "task": "E_dates",
+    "anchors": [
+      121689,
+      125753
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "before",
+            [
+              121689,
+              125753
+            ],
+            [
+              [
+                1800,
+                1899
+              ],
+              [
+                1900,
+                1947
+              ],
+              "yes"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T086",
+    "scene": "F",
+    "layer": "中文意译",
+    "task": "natural",
+    "anchors": [
+      161013,
+      134999
+    ],
+    "clues": {
+      "161013": [
+        "意译",
+        "画中秋日迁徙的野雁、水波与芦苇，勾勒出文人离愁别绪的意境，仿佛能听见雁阵掠过水面的哀鸣"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              161013
+            ],
+            "1999.260"
+          ],
+          [
+            "same",
+            [
+              161013,
+              134999
+            ],
+            [
+              "Painting",
+              "Ceramic",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T087",
+    "scene": "E",
+    "layer": "迁移组合",
+    "task": "E_bonus",
+    "anchors": [
+      125981
+    ],
+    "clues": {
+      "125981": [
+        "别题",
+        "Lamp: Tz'u-chou ware"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              125981
+            ],
+            "1948.209"
+          ],
+          [
+            "year",
+            [
+              125981
+            ],
+            "1271–1368"
+          ],
+          [
+            "count",
+            [
+              125981
+            ],
+            [
+              3,
+              2,
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T088",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_other",
+    "anchors": [
+      113104
+    ],
+    "clues": {
+      "113104": [
+        "趣闻",
+        "Ming dynasty artists’ primer called"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              113104
+            ],
+            "1932.125"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              113104
+            ],
+            "Print"
+          ],
+          [
+            "medium",
+            [
+              113104
+            ],
+            "color woodblock print"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T089",
+    "scene": "C",
+    "layer": "常规题",
+    "task": "C_clue",
+    "anchors": [
+      111515
+    ],
+    "clues": {
+      "111515": [
+        "简介",
+        "called \"tear-stains\" by the Chinese"
+      ]
+    },
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              111515
+            ],
+            "1929.995"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              111515
+            ],
+            "Ceramic"
+          ],
+          [
+            "year",
+            [
+              111515
+            ],
+            "1100s"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "id": "T090",
+    "scene": "F",
+    "layer": "常规题",
+    "task": "F_path",
+    "anchors": [
+      125872,
+      123576
+    ],
+    "clues": {},
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              125872,
+              123576
+            ],
+            4
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,286 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "7bf0f38059aa17ae8657b1dd8a29f8047ca2450d9d7ed22b387b6ef07c8ffbcb",
+    "95fba1bb27af2074a50c86d06b83b892189baf4643ae506a62e498bb075586b0",
+    "795df3db03bda6abacd236793e1af197de4a43d37490772687f69dec03a01db8",
+    "6d9877332ec9e261a24dc1e325b9ab9df26850668c43bc76ed0311a491bf408d",
+    "fb415b7cb66f8043ced3de86259263bc2853733b964570229152de8f4187badf",
+    "7776409692b67f96707d06bdb11ee7e850e420d56335010708c7f9df58240b35",
+    "6d09313db42c07219a28d857d92858aa618f52ba434e75ee0265de0bdc323ce0",
+    "8638cf92fbc62abc8fd9f67fb4ab7da4cf7220eedf2a88a8a214e43aab960324",
+    "75bba84b6bf56f74b39c5ada534bf0bf64ac6860ec8d56d64fb3178c09965fbb",
+    "1c5dc4a9a2f45166c128269d515ddb598847095ddf10ee1c168d29927d157478"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "An Qi",
+        "安岐"
+      ],
+      [
+        "P",
+        "Wang Hui",
+        "王翚"
+      ],
+      [
+        "C",
+        "Daoist recluse",
+        ""
+      ],
+      [
+        "C",
+        "literati-scholars",
+        ""
+      ],
+      [
+        "C",
+        "seclusion",
+        ""
+      ],
+      [
+        "L",
+        "Taihu",
+        "太湖"
+      ],
+      [
+        "S",
+        "Six Dynasties period",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Tao Hong",
+        "陶泓"
+      ],
+      [
+        "P",
+        "Gong Xian",
+        "龚贤"
+      ],
+      [
+        "L",
+        "Nanking",
+        "南京"
+      ],
+      [
+        "L",
+        "Nanjing",
+        "南京"
+      ],
+      [
+        "L",
+        "Yunnan province",
+        "云南省"
+      ],
+      [
+        "L",
+        "Yunnan",
+        "云南"
+      ],
+      [
+        "L",
+        "Burma",
+        "缅甸"
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Lan Yin",
+        "蓝瑛"
+      ],
+      [
+        "P",
+        "Mi Fu",
+        "米芾"
+      ],
+      [
+        "P",
+        "Liu Du",
+        "刘度"
+      ],
+      [
+        "P",
+        "Chen Hongshou",
+        "陈洪绶"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Shakyamuni",
+        "释迦牟尼"
+      ],
+      [
+        "S",
+        "bodhi tree",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "S",
+        "Jiajing-era",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Avalokitesvara",
+        "观音"
+      ],
+      [
+        "P",
+        "Guanyin",
+        "观音"
+      ],
+      [
+        "P",
+        "Qian Liu",
+        "钱镠"
+      ],
+      [
+        "L",
+        "Potalaka",
+        "普陀洛迦"
+      ],
+      [
+        "L",
+        "Southern Sea",
+        "南海"
+      ],
+      [
+        "L",
+        "Mount Tianzhu",
+        "天竺山"
+      ],
+      [
+        "L",
+        "Hangzhou",
+        "杭州"
+      ],
+      [
+        "L",
+        "Wuyue kingdom",
+        "吴越国"
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ],
+      [
+        "C",
+        "Chan Buddhist",
+        ""
+      ],
+      [
+        "S",
+        "White-Robed Guanyin",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Mahakasyapa",
+        "摩诃迦叶"
+      ],
+      [
+        "P",
+        "Shakyamuni",
+        "释迦牟尼"
+      ]
+    ],
+    "7": [
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "south China",
+        ""
+      ],
+      [
+        "L",
+        "Zhou Dynasty",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Sassanian",
+        ""
+      ],
+      [
+        "L",
+        "Central Asian",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Silk Road",
+        ""
+      ],
+      [
+        "L",
+        "Tang China",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Bodhidharma",
+        "菩提达摩"
+      ],
+      [
+        "P",
+        "Huike",
+        "慧可"
+      ],
+      [
+        "L",
+        "Mount Song",
+        "嵩山"
+      ],
+      [
+        "C",
+        "Chan",
+        ""
+      ],
+      [
+        "C",
+        "Zen",
+        ""
+      ],
+      [
+        "C",
+        "Buddhism",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1524,
+      "output": 475,
+      "cost_upper_cny": 0.006848
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "e77c08a882ef69ea1304ae5cca384ca4adf2deae830e02cb854e48ed8bf71a28",
+    "660b9a2a0d462deedd35d474ce9cb87449371b20659192bcc6afe776f0489b78",
+    "3b30809312fe83625edec785a313360439dfaf86e6ff4522b1188c27c2ffb0ea",
+    "0c6b815eede8c29306b0c56aa827d536650ccfbfb0e4f4b300c41909d445319e",
+    "bf1908f6edd6e6192873a56fa81ecb02cdc9f2b3b8314b517c2e97daa6c5d1c1",
+    "9efd3d3ac3fc20b9b138cf36899de8b964f72b643c68119bcbcd70d34e5bec67",
+    "0be6e9f76dd888b8003ec69a8b4611bf1a7cf9ef5eefecf546c1b1987480c129",
+    "a200bcc90864e296c45c38e9c624f9911cea896caac5bf1741799ccf1875d8a1",
+    "8a48a4a799ee78712dd6609b1df3326ec1e722c06fedeb3f041d2fb09ce5b843",
+    "1400e362762cf7ea0bf90d116e9a08c6f41d48966b34fb16a7bcfd62bce7d481"
+  ],
+  "response": {
+    "0": [
+      [
+        "L",
+        "Changsha",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Hunan province",
+        ""
+      ],
+      [
+        "L",
+        "Shaanxi",
+        ""
+      ],
+      [
+        "L",
+        "Henan",
+        ""
+      ],
+      [
+        "L",
+        "Hebei",
+        ""
+      ],
+      [
+        "L",
+        "Hubei",
+        ""
+      ],
+      [
+        "L",
+        "Anhui",
+        ""
+      ],
+      [
+        "L",
+        "Jiangsu",
+        ""
+      ],
+      [
+        "L",
+        "Guangdong",
+        ""
+      ],
+      [
+        "L",
+        "Guangxi provinces",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ],
+      [
+        "L",
+        "Korea",
+        ""
+      ],
+      [
+        "L",
+        "the Philippines",
+        ""
+      ],
+      [
+        "L",
+        "Thailand",
+        ""
+      ],
+      [
+        "L",
+        "Indonesia",
+        ""
+      ],
+      [
+        "L",
+        "Pakistan",
+        ""
+      ],
+      [
+        "L",
+        "Sri Lanka",
+        ""
+      ],
+      [
+        "L",
+        "Iran",
+        ""
+      ],
+      [
+        "L",
+        "Iraq",
+        ""
+      ],
+      [
+        "L",
+        "Arabic Peninsula",
+        ""
+      ],
+      [
+        "L",
+        "Egypt",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Wucius Wong",
+        ""
+      ],
+      [
+        "L",
+        "Hong Kong",
+        ""
+      ],
+      [
+        "L",
+        "Hudson River",
+        ""
+      ],
+      [
+        "L",
+        "New Jersey",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Li Huayi",
+        ""
+      ]
+    ],
+    "3": [],
+    "4": [
+      [
+        "P",
+        "Zhang Daqian",
+        ""
+      ],
+      [
+        "L",
+        "Dunhuang",
+        ""
+      ],
+      [
+        "L",
+        "Three Perils Mountain",
+        "三危山"
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [
+      [
+        "P",
+        "Ni Zan",
+        ""
+      ],
+      [
+        "P",
+        "Wang Jianzhang",
+        ""
+      ],
+      [
+        "P",
+        "Gong Weiliu",
+        ""
+      ],
+      [
+        "L",
+        "Taizhou",
+        ""
+      ],
+      [
+        "L",
+        "Jiangsu province",
+        ""
+      ],
+      [
+        "C",
+        "literary",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Yu Peng",
+        ""
+      ],
+      [
+        "L",
+        "Taiwan",
+        ""
+      ],
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Qijia",
+        ""
+      ],
+      [
+        "L",
+        "northwest China",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "L",
+        "Persia",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1463,
+      "output": 732,
+      "cost_upper_cny": 0.008782
+    }
+  ]
+}

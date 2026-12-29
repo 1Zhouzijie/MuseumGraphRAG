@@ -1,0 +1,18 @@
+{
+ "name": "cma_regions",
+ "counts": [
+  13104,
+  19965
+ ],
+ "inputs": {
+  "graph/WorkRef.csv": "7a06478f4a133302b18302ed8cd7621e89dd921ef71de29cf3dd32428fa06260",
+  "graph/ViewAsset.csv": "d826788c4e46b11aab9b6560f834b4c45a0cee2155a9caca0dde4cdf70ea486c",
+  "graph/VisualRegion.csv": "e203c191a00d94aa89107684b3f7298b0dab0fc3e49adf661c92101ba94c1458",
+  "graph/RegionTag.csv": "9e365afebc7057191685527d6f41f1039d6a71a03ddb5aeffb9da0cb4980afcb",
+  "graph/VisualCue.csv": "d18b39dfe2fbee32beb56cd17e00c6598bb113d7b1a4530118787246fcf9d981",
+  "graph/HAS_VIEW.csv": "a08f86aadb63cf95d6d074a743446fd3757545dc782a0a87120d0d56f7fd7b14",
+  "graph/HAS_REGION.csv": "f2c22d7206644d332ff59e2c81200322832d77019910d46da392dee0eb1a29e5",
+  "graph/DETECTS.csv": "84b8754245c3367925e6b9bf657d845dac175d1993515ce8e170d04003f9098b",
+  "graph/AGREES_WITH.csv": "71fc5266c23a48b9de1e8cae5ac908496532842026c1a3a60f1dd236a5643c31"
+ }
+}

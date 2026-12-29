@@ -1,0 +1,140 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "da78e6443e73157498899819f132e465539ed9362273da704f4564b2e3724626",
+    "5ff8b1da19293155de2c0ac97062523f8c98483bbc76754f820ed12a26ea7404",
+    "b49f4a5ecfa18aed76b26f65f146ef002761ae3f821cc655e8c59c75838699ad",
+    "a96502a19c208e2787d024c00e8dff36b81c094a18a678c58d994068a1339c3b",
+    "b2d794157fdd5a220600c4b01bfb89b81771630c5c5f7fb8a9ab78a4c9ad0fef",
+    "7a607864182ec6d66fbb2b7c8525eaaa8e0234c5abcbdae1d76bbebe2423056d",
+    "dbaf5b8eb383a0b03085f7014ed27b363c2ffd49ff9b094f26288a7ae2604a80",
+    "77f40e4667aee8af14acffbd2421f7cc9121bd35c9fc4acd43b1d47c7e99326d",
+    "8ca020517c35b1647b88c4fd6285162c26fabafbf9218093ca4a2a35fd0be5d7",
+    "dd6ae5f7fcdf5c1d47b24f9d4f059e450f0d732d00233bf027a47d10184eb15a",
+    "bd316ebe8e1e7b4ab7e835ca51af4ec1a936fa506854449e8f6ec73c99647d25",
+    "7ca894931fdd3477104eb25f7b3e5327edd19ec45cfbc58563efbd6acde7a165"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Lai",
+        ""
+      ],
+      [
+        "P",
+        "Gongshu",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "S",
+        "Mu Yuying Smashes the Gate of Heaven Formation",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Zhang Guolao",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Laozi",
+        ""
+      ],
+      [
+        "C",
+        "Daoism",
+        ""
+      ],
+      [
+        "S",
+        "Daode jing",
+        ""
+      ],
+      [
+        "C",
+        "Daoism",
+        ""
+      ]
+    ],
+    "4": [],
+    "5": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Qianlong",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Manjushri",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "10": [],
+    "11": [
+      [
+        "C",
+        "Buddhist",
+        ""
+      ],
+      [
+        "L",
+        "Gansu corridor",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1554,
+      "output": 191,
+      "cost_upper_cny": 0.004636
+    }
+  ]
+}

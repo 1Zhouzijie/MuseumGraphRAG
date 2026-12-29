@@ -1,0 +1,62 @@
+{
+ "files": [
+  {
+   "label": "WorkRef",
+   "path": "graph/WorkRef.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "artid",
+    "accession"
+   ]
+  },
+  {
+   "label": "ViewAsset",
+   "path": "graph/ViewAsset.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "uid",
+    "detail",
+    "policy"
+   ]
+  },
+  {
+   "label": "VisualCue",
+   "path": "graph/VisualCue.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "uid",
+    "kind",
+    "title"
+   ]
+  },
+  {
+   "label": "HAS_VIEW",
+   "path": "graph/HAS_VIEW.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "SRC_ID",
+    "DST_ID",
+    "license"
+   ],
+   "SRC_ID": "WorkRef",
+   "DST_ID": "ViewAsset"
+  },
+  {
+   "label": "VLM_SUGGESTS",
+   "path": "graph/VLM_SUGGESTS.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "SRC_ID",
+    "DST_ID",
+    "origin"
+   ],
+   "SRC_ID": "ViewAsset",
+   "DST_ID": "VisualCue"
+  }
+ ]
+}

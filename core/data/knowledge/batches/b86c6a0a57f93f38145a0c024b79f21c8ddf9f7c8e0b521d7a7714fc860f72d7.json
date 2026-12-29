@@ -1,0 +1,227 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "e50a05083499abf3ce9ee154119fcb735fdb9f1c27819e0355c792ccbbf60490",
+    "195e73f0242c1ad54af1d2891ed19fc5d14aecfe6931ebda2345cbc0ac003723",
+    "a9ed225a0089f66538d19078cd8bce519fa02a37ac8b4259681fe0bab8ca7f58",
+    "02479577e261b6cf910e4a0b079d91d5a33f6bfe678587c133f3d186848bde06",
+    "77ba65f30122ba8fc546f7c274b85119afdf6bb3dae32c4341f88a94b42f5e7a",
+    "d5a060ca304f0612119c47808cf30f95f7cc44587241203682696fa6f3d19236",
+    "cc7686ff04c72a95c20d42126af9871cf2726ed3bc6ec70971637fdb6ed2a0e4",
+    "0e9c28283bd65e06ad6dbad9b183f6e72173fafb6dc7b9ce9d8b488135464187",
+    "ebf6b55d498a9c60a44ee5928c1cc078108925124ee897decd670663a034dc24",
+    "60f283b04e9d3b49802285c4ef3220201b84a0c7dadee59ded09a8ad33ef9501",
+    "f5e89de968b901205f14ffe02f1b6ba7eb474bc4ef37cd781f5104351e3d9e6d",
+    "5ddba123dd499d42b970ff15576f4b378e926c21c55d06273825ce093c231824",
+    "e72d8a5f03ff112762f5b0aff843dba164cd48886a659e48866e2178756cf2ae",
+    "05178b496a5d4d4a7934c80a54dc35cdd67ec7fc75ed0b9b7c552829ebecd185"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Zhang Ruixiu",
+        "张瑞修"
+      ],
+      [
+        "P",
+        "Yan Cheng",
+        "严澄"
+      ],
+      [
+        "L",
+        "Chu",
+        "楚"
+      ],
+      [
+        "L",
+        "Jiangnan",
+        "江南"
+      ],
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "L",
+        "Haiyu",
+        "海虞"
+      ],
+      [
+        "L",
+        "Yushan",
+        "虞山"
+      ]
+    ],
+    "1": [
+      [
+        "L",
+        "Beijing",
+        "北京"
+      ],
+      [
+        "L",
+        "Japan",
+        "日本"
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Virudhaka",
+        "毗楼博叉"
+      ],
+      [
+        "P",
+        "Lokapala",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist"
+      ]
+    ],
+    "3": [
+      [
+        "L",
+        "Wu Liang shrine",
+        "武梁祠"
+      ],
+      [
+        "S",
+        "Virtuous Woman of the Capital",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "L",
+        "Wu Liang shrine",
+        "武梁祠"
+      ],
+      [
+        "S",
+        "filial piety",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "L",
+        "Wu Liang shrine",
+        "武梁祠"
+      ]
+    ],
+    "6": [
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "P",
+        "Lu Zigang",
+        "陆子冈"
+      ]
+    ],
+    "7": [
+      [
+        "L",
+        "Xiudingsi",
+        "修定寺"
+      ],
+      [
+        "L",
+        "Anyang",
+        "安阳"
+      ],
+      [
+        "L",
+        "Henan province",
+        "河南省"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Goryeo",
+        "高丽"
+      ],
+      [
+        "L",
+        "Song",
+        "宋"
+      ],
+      [
+        "L",
+        "Qingbai",
+        "青白"
+      ],
+      [
+        "L",
+        "Korean",
+        ""
+      ],
+      [
+        "L",
+        "Goryeo",
+        "高丽"
+      ]
+    ],
+    "9": [
+      [
+        "C",
+        "Bodhisattva"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ]
+    ],
+    "10": [
+      [
+        "L",
+        "Xiangtangshan",
+        "响堂山"
+      ],
+      [
+        "L",
+        "Hebei province",
+        "河北省"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ]
+    ],
+    "11": [],
+    "12": [],
+    "13": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1624,
+      "output": 376,
+      "cost_upper_cny": 0.006256
+    }
+  ]
+}

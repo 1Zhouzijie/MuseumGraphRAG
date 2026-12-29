@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" width="1728" height="1280" viewBox="0 0 1728 1280" role="img" aria-labelledby="name detail">
+<title id="name">MuseumGraphRAG system architecture</title><desc id="detail">Offline extraction and entity resolution feed the graph and indexes. The runtime binds requests to objects, schedules read-only tools and verifies answers against their sources. Uploaded images stay local.</desc>
+<rect x="0" y="0" width="1728" height="1280" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1.6"/>
+<g font-family="Helvetica Neue, Arial, Liberation Sans, sans-serif">
+<g transform="translate(77 34) scale(1)">
+<path d="M7 25L22 7 41 16 32 39 7 25 41 16M22 7L32 39" stroke="#075F54" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="7" cy="25" r="5.3" stroke="#075F54" fill="#FFFFFF" stroke-width="2.2"/>
+<circle cx="22" cy="7" r="5.3" stroke="#075F54" fill="#FFFFFF" stroke-width="2.2"/>
+<circle cx="41" cy="16" r="5.3" stroke="#075F54" fill="#FFFFFF" stroke-width="2.2"/>
+<circle cx="32" cy="39" r="5.9" stroke="#075F54" fill="#B25834" stroke-width="2.2"/>
+</g>
+<text x="151" y="74" font-size="40" font-weight="650" fill="#152F33" text-anchor="start" >MuseumGraphRAG architecture</text>
+<path d="M1235 61L1285 61" stroke="#075F54" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M1275 55L1285 61 1275 67" stroke="#075F54" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="1302" y="68" font-size="20" font-weight="500" fill="#34515B" text-anchor="start" >Control flow</text>
+<path d="M1462 61L1512 61" stroke="#224F71" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="7 7"/>
+<path d="M1502 55L1512 61 1502 67" stroke="#224F71" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="1528" y="68" font-size="20" font-weight="500" fill="#34515B" text-anchor="start" >Data flow</text>
+<path d="M76 104H1652" stroke="#C9D8D6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="76" y="149" font-size="21" font-weight="600" fill="#224F71" text-anchor="start" >A</text>
+<text x="116" y="149" font-size="27" font-weight="600" fill="#224F71" text-anchor="start" >Offline construction</text>
+<text x="425" y="148" font-size="21" font-weight="400" fill="#34515B" text-anchor="start" >Cleveland Museum of Art / 2,645 Chinese Art catalogue records</text>
+<rect x="76" y="174" width="440" height="197" rx="13" fill="#F6F9FC" stroke="#C3D4E1" stroke-width="1.9"/>
+<text x="100" y="222" font-size="22" font-weight="650" fill="#224F71" text-anchor="start" >01</text>
+<text x="150" y="223" font-size="25.5" font-weight="620" fill="#224F71" text-anchor="start" >Extract evidence</text>
+<g transform="translate(452 193) scale(1)">
+<rect x="9" y="2" width="25" height="30" rx="2" fill="#F6F9FC" stroke="#224F71" stroke-width="2.2"/>
+<rect x="3" y="8" width="24" height="29" rx="2" fill="#F6F9FC" stroke="#224F71" stroke-width="2.2"/>
+<path d="M9 15h12 M9 22h12 M9 29h7" stroke="#224F71" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<path d="M101 246h390" stroke="#C3D4E1" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="100" y="279" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Parse fields and exhibition notes</text>
+<text x="100" y="314" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Combine rules with DeepSeek mentions</text>
+<text x="100" y="349" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Keep the source, quote and offset</text>
+<rect x="644" y="174" width="440" height="197" rx="13" fill="#F6F9FC" stroke="#C3D4E1" stroke-width="1.9"/>
+<text x="668" y="222" font-size="22" font-weight="650" fill="#224F71" text-anchor="start" >02</text>
+<text x="718" y="223" font-size="25.5" font-weight="620" fill="#224F71" text-anchor="start" >Resolve entities</text>
+<g transform="translate(1020 193) scale(1)">
+<path d="M6 7H13L23 20H32 M6 20H14 M6 33H13L23 20" stroke="#224F71" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="6" cy="7" r="3.5" stroke="#224F71" fill="#F6F9FC" stroke-width="2.2"/>
+<circle cx="6" cy="20" r="3.5" stroke="#224F71" fill="#F6F9FC" stroke-width="2.2"/>
+<circle cx="6" cy="33" r="3.5" stroke="#224F71" fill="#F6F9FC" stroke-width="2.2"/>
+<circle cx="32" cy="20" r="5" stroke="#224F71" fill="#224F71" stroke-width="2.2"/>
+</g>
+<path d="M669 246h390" stroke="#C3D4E1" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="668" y="279" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Retrieve name and context with E5</text>
+<text x="668" y="314" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Rerank and check both quotations</text>
+<text x="668" y="349" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Screen dates, places and clusters</text>
+<rect x="1212" y="174" width="440" height="197" rx="13" fill="#F6F9FC" stroke="#C3D4E1" stroke-width="1.9"/>
+<text x="1236" y="222" font-size="22" font-weight="650" fill="#224F71" text-anchor="start" >03</text>
+<text x="1286" y="223" font-size="25.5" font-weight="620" fill="#224F71" text-anchor="start" >Build the indexes</text>
+<g transform="translate(1588 193) scale(1)">
+<path d="M4 9V31C4 39 35 39 35 31V9M4 19C4 27 35 27 35 19" stroke="#224F71" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<ellipse cx="19.5" cy="9" rx="15.5" ry="5.6" stroke="#224F71" stroke-width="2.3" fill="#F6F9FC"/>
+</g>
+<path d="M1237 246h390" stroke="#C3D4E1" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="1236" y="279" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Key records by museum object ID</text>
+<text x="1236" y="314" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Load four separate TuGraph graphs</text>
+<text x="1236" y="349" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Index text, images and regions</text>
+<path d="M528 281L632 281" stroke="#224F71" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M622 275L632 281 622 287" stroke="#224F71" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="580" y="264" font-size="19.5" font-weight="500" fill="#224F71" text-anchor="middle" >Mentions</text>
+<path d="M1096 281L1200 281" stroke="#224F71" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M1190 275L1200 281 1190 287" stroke="#224F71" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="1148" y="264" font-size="19.5" font-weight="500" fill="#224F71" text-anchor="middle" >Links</text>
+<path d="M1432 378L1432 407" stroke="#224F71" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M1438 397L1432 407 1426 397" stroke="#224F71" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="76" y="416" width="1576" height="88" rx="11" fill="#EAF1F7" stroke="none" stroke-width="1.6"/>
+<text x="99" y="450" font-size="21" font-weight="610" fill="#224F71" text-anchor="start" >Main catalogue graph</text>
+<text x="99" y="484" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >6,577 nodes and 20,882 edges</text>
+<text x="668" y="450" font-size="21" font-weight="610" fill="#224F71" text-anchor="start" >Catalogue text</text>
+<text x="668" y="484" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >18,943 field entries and 2,143 passages</text>
+<text x="1236" y="450" font-size="21" font-weight="610" fill="#224F71" text-anchor="start" >Visual features</text>
+<text x="1236" y="484" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >2,516 images and 8,029 regions</text>
+<path d="M578 434v52M1148 434v52" stroke="#BDCFDC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="76" y="559" font-size="21" font-weight="600" fill="#075F54" text-anchor="start" >B</text>
+<text x="116" y="559" font-size="27" font-weight="600" fill="#075F54" text-anchor="start" >Online retrieval</text>
+<text x="425" y="558" font-size="21" font-weight="400" fill="#34515B" text-anchor="start" >The same service handles text, photos and follow-up questions.</text>
+<path d="M76 462H53Q32 462 32 483V1008Q32 1029 53 1029" stroke="#224F71" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="7 7"/>
+<path d="M53 1029L67 1029" stroke="#224F71" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M57 1023L67 1029 57 1035" stroke="#224F71" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M1652 462H1675Q1696 462 1696 483V1008Q1696 1029 1675 1029" stroke="#224F71" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="7 7"/>
+<path d="M1675 1029L1661 1029" stroke="#224F71" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M1671 1035L1661 1029 1671 1023" stroke="#224F71" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M1432 512L1432 574" stroke="#224F71" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="7 7"/>
+<path d="M1438 564L1432 574 1426 564" stroke="#224F71" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="76" y="585" width="440" height="211" rx="13" fill="#FFFFFF" stroke="#B9CFCA" stroke-width="1.9"/>
+<text x="100" y="633" font-size="22" font-weight="650" fill="#075F54" text-anchor="start" >04</text>
+<text x="150" y="634" font-size="25.5" font-weight="620" fill="#075F54" text-anchor="start" >Understand the request</text>
+<g transform="translate(452 604) scale(1)">
+<path d="M4 10H36M4 20H36M4 30H36" stroke="#075F54" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="11" cy="10" r="3.5" stroke="#075F54" fill="#FFFFFF" stroke-width="2.2"/>
+<circle cx="28" cy="20" r="3.5" stroke="#075F54" fill="#FFFFFF" stroke-width="2.2"/>
+<circle cx="19" cy="30" r="3.5" stroke="#075F54" fill="#FFFFFF" stroke-width="2.2"/>
+</g>
+<path d="M101 657h390" stroke="#CFDFDC" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="100" y="696" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Identify objects, fields and scope</text>
+<text x="100" y="734" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Resolve ordinals and current focus</text>
+<text x="100" y="772" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Ask for clarification when ambiguous</text>
+<rect x="644" y="585" width="440" height="211" rx="13" fill="#075F54" stroke="#075F54" stroke-width="1.9"/>
+<text x="668" y="633" font-size="22" font-weight="650" fill="#FFFFFF" text-anchor="start" >06</text>
+<text x="718" y="634" font-size="25.5" font-weight="620" fill="#FFFFFF" text-anchor="start" >Schedule the work</text>
+<g transform="translate(1020 604) scale(1)">
+<path d="M20 10v10M8 28v-8h24v8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="15" y="2" width="10" height="9" rx="2" fill="#075F54" stroke="#FFFFFF" stroke-width="2.2"/>
+<rect x="3" y="28" width="10" height="9" rx="2" fill="#075F54" stroke="#FFFFFF" stroke-width="2.2"/>
+<rect x="27" y="28" width="10" height="9" rx="2" fill="#075F54" stroke="#FFFFFF" stroke-width="2.2"/>
+</g>
+<path d="M669 657h390" stroke="#53968C" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="668" y="696" font-size="21" font-weight="400" fill="#FFFFFF" text-anchor="start" >Use rules or a validated model plan</text>
+<text x="668" y="734" font-size="21" font-weight="400" fill="#FFFFFF" text-anchor="start" >Run dependent tasks and observe</text>
+<text x="668" y="772" font-size="21" font-weight="400" fill="#FFFFFF" text-anchor="start" >Allow one bounded repair pass</text>
+<rect x="1212" y="585" width="440" height="211" rx="13" fill="#FFFFFF" stroke="#B9CFCA" stroke-width="1.9"/>
+<text x="1236" y="633" font-size="22" font-weight="650" fill="#075F54" text-anchor="start" >05</text>
+<text x="1286" y="634" font-size="25.5" font-weight="620" fill="#075F54" text-anchor="start" >Retrieve and verify</text>
+<g transform="translate(1588 604) scale(1)">
+<circle cx="17" cy="17" r="13" stroke="#075F54" fill="#FFFFFF" stroke-width="2.2"/>
+<path d="M26 26L37 37 M11 20l5-7 7 4" stroke="#075F54" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="11" cy="20" r="1.3" stroke="#075F54" fill="#075F54" stroke-width="2.2"/>
+<circle cx="16" cy="13" r="1.3" stroke="#075F54" fill="#075F54" stroke-width="2.2"/>
+<circle cx="23" cy="17" r="1.3" stroke="#075F54" fill="#075F54" stroke-width="2.2"/>
+</g>
+<path d="M1237 657h390" stroke="#CFDFDC" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="1236" y="696" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Fuse BM25 and E5 rankings with RRF</text>
+<text x="1236" y="734" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Rerank semantic candidates</text>
+<text x="1236" y="772" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Check facts and paths with Cypher</text>
+<path d="M528 692L632 692" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M622 686L632 692 622 698" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="580" y="675" font-size="19.5" font-weight="500" fill="#075F54" text-anchor="middle" >Goals</text>
+<path d="M1096 671L1200 671" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M1190 665L1200 671 1190 677" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="1148" y="655" font-size="19.5" font-weight="500" fill="#075F54" text-anchor="middle" >Tool call</text>
+<path d="M1200 714L1096 714" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M1106 720L1096 714 1106 708" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="1148" y="745" font-size="19.5" font-weight="500" fill="#075F54" text-anchor="middle" >Evidence</text>
+<path d="M734 797V835Q734 850 719 850H311Q296 850 296 865" stroke="#075F54" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M296 865L296 901" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M302 891L296 901 290 891" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M994 797V835Q994 850 1009 850H1417Q1432 850 1432 865" stroke="#075F54" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M1432 865L1432 901" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M1438 891L1432 901 1426 891" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M864 803L864 901" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M870 891L864 901 858 891" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="511" y="834" font-size="19.5" font-weight="500" fill="#075F54" text-anchor="middle" >Local visual search</text>
+<text x="1216" y="834" font-size="19.5" font-weight="500" fill="#075F54" text-anchor="middle" >Specialized queries</text>
+<text x="884" y="878" font-size="19.5" font-weight="500" fill="#075F54" text-anchor="start" >Facts</text>
+<rect x="76" y="912" width="440" height="211" rx="13" fill="#FFFFFF" stroke="#B9CFCA" stroke-width="1.9"/>
+<text x="100" y="960" font-size="22" font-weight="650" fill="#075F54" text-anchor="start" >07</text>
+<text x="150" y="961" font-size="25.5" font-weight="620" fill="#075F54" text-anchor="start" >Match images</text>
+<g transform="translate(452 931) scale(1)">
+<rect x="2" y="5" width="36" height="29" rx="2" fill="#FFFFFF" stroke="#075F54" stroke-width="2.2"/>
+<circle cx="26" cy="13" r="3" stroke="#075F54" fill="#FFFFFF" stroke-width="2.2"/>
+<path d="M4 28l10-13 9 10 5-6 9 10 M9 12v-2h6 M9 28v2h6" stroke="#075F54" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<path d="M101 984h390" stroke="#CFDFDC" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="100" y="1023" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Encode with CLIP and DINOv2</text>
+<text x="100" y="1061" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Segment and compare local features</text>
+<text x="100" y="1099" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Check scope and object provenance</text>
+<rect x="644" y="912" width="440" height="211" rx="13" fill="#FFF7F2" stroke="#DFB29B" stroke-width="1.9"/>
+<text x="668" y="960" font-size="22" font-weight="650" fill="#91452B" text-anchor="start" >08</text>
+<text x="718" y="961" font-size="25.5" font-weight="620" fill="#91452B" text-anchor="start" >Ground the answer</text>
+<g transform="translate(1020 931) scale(1)">
+<path d="M20 3L35 9V20Q35 31 20 38Q5 31 5 20V9Z M12 20l6 6 10-13" stroke="#91452B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</g>
+<path d="M669 984h390" stroke="#E7CDBF" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="668" y="1023" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Validate claims, citations and scope</text>
+<text x="668" y="1061" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Check summaries with NLI and Qwen</text>
+<text x="668" y="1099" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Answer, clarify or decline</text>
+<rect x="1212" y="912" width="440" height="211" rx="13" fill="#FFFFFF" stroke="#B9CFCA" stroke-width="1.9"/>
+<text x="1237" y="961" font-size="25.5" font-weight="620" fill="#075F54" text-anchor="start" >Collection analysis</text>
+<g transform="translate(1588 931) scale(1)">
+<path d="M7 11L19 20 32 8M7 11L8 30 19 20 31 32 32 8" stroke="#075F54" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="7" cy="11" r="3.5" stroke="#075F54" fill="#FFFFFF" stroke-width="2.2"/>
+<circle cx="8" cy="30" r="3.5" stroke="#075F54" fill="#FFFFFF" stroke-width="2.2"/>
+<circle cx="32" cy="8" r="3.5" stroke="#075F54" fill="#FFFFFF" stroke-width="2.2"/>
+<circle cx="31" cy="32" r="3.5" stroke="#075F54" fill="#FFFFFF" stroke-width="2.2"/>
+<circle cx="19" cy="20" r="4" stroke="#075F54" fill="#075F54" stroke-width="2.2"/>
+</g>
+<path d="M1237 984h390" stroke="#CFDFDC" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="1236" y="1023" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Check parts and attribution qualifiers</text>
+<text x="1236" y="1061" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Rank links with personalized PageRank</text>
+<text x="1236" y="1099" font-size="21" font-weight="400" fill="#152F33" text-anchor="start" >Summarize Leiden communities</text>
+<path d="M528 1029L632 1029" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M622 1023L632 1029 622 1035" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="580" y="1012" font-size="19.5" font-weight="500" fill="#075F54" text-anchor="middle" >Matches</text>
+<path d="M1200 1029L1096 1029" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M1106 1035L1096 1029 1106 1023" stroke="#075F54" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="1148" y="1012" font-size="19.5" font-weight="500" fill="#075F54" text-anchor="middle" >Results</text>
+<path d="M864 1131L864 1164" stroke="#91452B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M870 1154L864 1164 858 1154" stroke="#91452B" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="76" y="1174" width="1576" height="78" rx="11" fill="#F0F6F4" stroke="none" stroke-width="1.6"/>
+<text x="101" y="1221" font-size="23" font-weight="620" fill="#075F54" text-anchor="start" >Dialogue</text>
+<text x="227" y="1221" font-size="22" font-weight="400" fill="#152F33" text-anchor="start" >Follow-up context</text>
+<text x="669" y="1221" font-size="23" font-weight="620" fill="#075F54" text-anchor="start" >Evidence</text>
+<text x="795" y="1221" font-size="22" font-weight="400" fill="#152F33" text-anchor="start" >Cited museum records</text>
+<text x="1236" y="1221" font-size="23" font-weight="620" fill="#075F54" text-anchor="start" >Analysis</text>
+<text x="1362" y="1221" font-size="22" font-weight="400" fill="#152F33" text-anchor="start" >Interactive paths</text>
+</g>
+</svg>

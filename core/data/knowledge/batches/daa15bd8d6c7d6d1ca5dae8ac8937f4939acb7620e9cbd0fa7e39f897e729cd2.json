@@ -1,0 +1,147 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "cbae8e7caee6c5d8b29895cd905527c92dd200374cac6b9886065d272542479b",
+    "02912bd362424b30a686a3cd2be71c39b3905dfbe642c7a8e0c2062b5f89eb72",
+    "eca3b8db0676fbef909d95ee12fd857c3a6dc732e89258e66af0bcaba6d18f49",
+    "ceded722643662b9bc969531f538a89eea6bebe0b051ecbf38a2bc46f74ea626",
+    "3840d9261525524223e94b3238fb8a4d1a1f195a396dfedf0ecd7c0960a4e254",
+    "d05d52a440bb08d4e14dd2d0728bd2ab53c2577e73cedb5d172a83253c4fc2e5",
+    "258ece768a77ef8700cfbd304e9f6ba58c1b07b2be7e5d7c7e56299df9d38bc7",
+    "e70091c404aed9072d4d488d443054704507ced0f2c2f0843668188912e0a897",
+    "b219cb48347f599cb3d26fb9ce66c2c7236ed6665c9b36720c7fc6927af1a889"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Shakyamuni",
+        "释迦牟尼"
+      ],
+      [
+        "P",
+        "Manjushri",
+        "文殊"
+      ],
+      [
+        "P",
+        "Samantabhadra",
+        "普贤"
+      ],
+      [
+        "P",
+        "Ananada",
+        "阿难"
+      ],
+      [
+        "P",
+        "Kasyapa",
+        "迦叶"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "C",
+        "Buddhism"
+      ],
+      [
+        "S",
+        "Lotus Sutra"
+      ]
+    ],
+    "1": [],
+    "2": [
+      [
+        "P",
+        "Khitan",
+        "契丹"
+      ],
+      [
+        "L",
+        "Inner Mongolia",
+        "内蒙古"
+      ],
+      [
+        "L",
+        "Manchuria",
+        "满洲"
+      ],
+      [
+        "L",
+        "North China",
+        "华北"
+      ]
+    ],
+    "3": [
+      [
+        "S",
+        "Last Days of Village Wen"
+      ],
+      [
+        "C",
+        "retreat"
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Ji Yun-Fei",
+        "季云飞"
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Ji Yun-Fei",
+        "季云飞"
+      ]
+    ],
+    "6": [
+      [
+        "C",
+        "Buddhism"
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Peng Wei",
+        "彭薇"
+      ],
+      [
+        "S",
+        "Good Things Come in Pairs"
+      ],
+      [
+        "S",
+        "haoshi chengshuang"
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Peng Wei",
+        "彭薇"
+      ],
+      [
+        "S",
+        "Good Things Come in Pairs"
+      ],
+      [
+        "S",
+        "haoshi chengshuang"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1498,
+      "output": 246,
+      "cost_upper_cny": 0.004964
+    }
+  ]
+}

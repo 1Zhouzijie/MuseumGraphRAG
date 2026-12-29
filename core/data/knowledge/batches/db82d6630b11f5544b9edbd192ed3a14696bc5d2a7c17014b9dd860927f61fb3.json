@@ -1,0 +1,182 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "88f686c7d41293fe834ab692b97be1e6903e610f79b468db39b5587a42cfd2cb",
+    "8849b3f632a91d58bad858246402daf6d59607cd8b84ea598f7d522fdfb25ea6",
+    "e23f844ad672b99fe06665e34bb34f1ad9a18b60dec31362dacdebc0c847c48f",
+    "abb9ef749c9fb17ed7379cc2a0b02a73d338efe274fc8b870b0d8b2b0ac04925",
+    "b51c3395df95d56d6e14d08434369bb8c210d3ee292c39f68fff090ff3a5a8bb",
+    "d7264a4074ccfb00edb58a6769b01803660caed3ee7d8d064037f50256f40aa2",
+    "6607e0e40413f332b0b3ace3312c3bb28efc48366c0378f50a977a70f1c3bfa6",
+    "9eb29f9d4bbad3abfe86d1897649bbe4c7419a584e0a8dfcf557e253d2ca333f",
+    "3715a8f3e116a1051870cd344855f6162cca7de2350ce26e0f6d46590db03952"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Xu You",
+        "许由"
+      ],
+      [
+        "P",
+        "Emperor Yao",
+        ""
+      ],
+      [
+        "L",
+        "Mount Ji",
+        "箕山"
+      ],
+      [
+        "C",
+        "recluse",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Bo Ya",
+        "伯牙"
+      ],
+      [
+        "P",
+        "Zhong Ziqi",
+        "钟子期"
+      ],
+      [
+        "P",
+        "Zhang",
+        ""
+      ],
+      [
+        "P",
+        "Bo",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "L",
+        "Mount Sumeru",
+        "须弥山"
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ],
+      [
+        "C",
+        "Daoism",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Xu Ben",
+        "徐贲"
+      ],
+      [
+        "C",
+        "literati",
+        ""
+      ],
+      [
+        "C",
+        "reclusion",
+        ""
+      ],
+      [
+        "C",
+        "retreat",
+        ""
+      ],
+      [
+        "C",
+        "hermit",
+        ""
+      ],
+      [
+        "P",
+        "Jifu",
+        "吉夫"
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Ji Kang",
+        "嵇康"
+      ],
+      [
+        "S",
+        "Guangling San",
+        "广陵散"
+      ],
+      [
+        "S",
+        "Melody from Guangling",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Bada Shanren",
+        "八大山人"
+      ],
+      [
+        "P",
+        "Zhu Da",
+        "朱耷"
+      ],
+      [
+        "L",
+        "Ming",
+        ""
+      ],
+      [
+        "L",
+        "Qing",
+        ""
+      ],
+      [
+        "C",
+        "monastery",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Huizong",
+        "徽宗"
+      ],
+      [
+        "L",
+        "Jian",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "L",
+        "Jingdezhen",
+        "景德镇"
+      ]
+    ],
+    "8": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1588,
+      "output": 275,
+      "cost_upper_cny": 0.005376
+    }
+  ]
+}

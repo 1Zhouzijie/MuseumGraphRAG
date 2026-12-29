@@ -1,0 +1,166 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "01f2331e34f07c3379ecd3904d1fd6fd3aba6f4f4476c2eb8a3c7b619c36b370",
+    "b6a1cf254aeb840a3ef7b98bef7ce4cb9d97534a29cb944f148a97264b6c4959",
+    "5a6007219b49a6eae869119a1aa310d93ef764089f2fb5717a50a1710188ebc9",
+    "719504e0182a290874d6530ea471fbca3853d49930255eca4018dbee7975ef4a",
+    "655d58dc5ad25ab7c75ec43203d234e228076c08e5da91edf93f9ed78eaf3309",
+    "9c802e938b230e744b76f59788d9a3d49d2c03dd9e7129d70c56788a52d62394",
+    "ac9eecf0913fd5fb1a91840a840688ffad45a3548797b7e3efddfa28759e5b8c",
+    "da4b38079b5005fb58e7f4f51052d66b9c6889be7cd6f08da12f9a34c08b2a4f",
+    "c1d75f9872ccec2c18ba9488420a175f2733ef4f272c3b853a5a9085eedfcb15",
+    "f4e40c6c13fc20f14ff1da73e1ec219258502bcd32509b1bc8e2a498227835b5"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Qi Baishi",
+        ""
+      ],
+      [
+        "P",
+        "Pan Tianshou",
+        ""
+      ],
+      [
+        "P",
+        "Shi Lu",
+        ""
+      ],
+      [
+        "P",
+        "Yan Wenliang",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Yan Wenliang",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Pan Tianshou",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Qi Baishi",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Shi Lu",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "He Shanqing",
+        ""
+      ],
+      [
+        "L",
+        "Hunan Province",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "L",
+        "West Lake",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ],
+      [
+        "P",
+        "Guan Ruiyu",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "L",
+        "Europe",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "He Shanqing",
+        ""
+      ],
+      [
+        "L",
+        "Hunan Province",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "He Shanqing",
+        ""
+      ],
+      [
+        "L",
+        "Hunan Province",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1431,
+      "output": 442,
+      "cost_upper_cny": 0.006398
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "b7c67d54e2881a79f4ab37094b80f782565f243e561bb26e8332fa3f29b576ab",
+    "d98528d1f68d8fc632421a834204f7e2e5af676a4bffc8c30afc9ee03820aa80",
+    "4871287b0773c16505926f795ad39888497b0f207099f99ca9aad240c550010e",
+    "f34e58700ca669aa654671f8285eb1788058b06614da88973bec9f83ae3d92e4",
+    "9c45de4d8b9566e4d03bb80f437aa9ffc733ed624ea5efa8fa610b09640cfcbf",
+    "160ee83b1cdee0474a30e51849531952af0a7cf035239e03c93dbacf762c11c7",
+    "801fb5bba65d1061649fe8ae08aa2f79361455f42a403e3a3f9c1c7d7fa4a402"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [
+      [
+        "P",
+        "Li Tieguai",
+        "李铁拐"
+      ],
+      [
+        "P",
+        "Liu Haichan",
+        "刘海蟾"
+      ],
+      [
+        "P",
+        "Laozi",
+        "老子"
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ],
+      [
+        "C",
+        "immortals",
+        ""
+      ],
+      [
+        "C",
+        "hermit",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Li Tieguai",
+        "李铁拐"
+      ],
+      [
+        "P",
+        "Laozi",
+        "老子"
+      ],
+      [
+        "C",
+        "immortal",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Liu Haichan",
+        "刘海蟾"
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ],
+      [
+        "C",
+        "immortal",
+        ""
+      ],
+      [
+        "C",
+        "hermit",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Hua Yan",
+        "华嵒"
+      ],
+      [
+        "L",
+        "Yangzhou",
+        "扬州"
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Hua Yan",
+        "华嵒"
+      ],
+      [
+        "L",
+        "Yangzhou",
+        "扬州"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1575,
+      "output": 177,
+      "cost_upper_cny": 0.004566
+    }
+  ]
+}

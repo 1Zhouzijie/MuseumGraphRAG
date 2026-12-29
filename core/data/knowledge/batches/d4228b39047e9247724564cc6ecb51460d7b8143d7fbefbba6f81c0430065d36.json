@@ -1,0 +1,182 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "ff4becc6d6755c2babb5bee2ca7dc80ad6f9bc2d85f96d5e16e12087ba8ea2a2",
+    "0742b082e2c64b9cc600b94332e332946baad3ae636dcb11d233952f8af8d9c2",
+    "c0fbd640b7528732928b6796cc15dad903d9bb3b81ee8901d33058ab5a1352ec",
+    "b1f365215028a27279e86e70f2ea7825ea922e4f243b703051538cdb0195e208",
+    "63fcf8acb1b18b10183d478804d1530327abcf09e4019713781a371da91c9212",
+    "ec0e495e30cfdc077276d831a09d30fbfb969326e8d556688dd031b88df23cb2",
+    "bbf1e527585a1724151af6fa12b7d696b92598e3f5144810d8791b7fcf7a8a38",
+    "710a93cf3fe2a9353a125946dc67bb6deae47bccc38b7ae315d5a63a4f63fbb7",
+    "865f8bfc5613569faea50b16473b47b67f10cc5acce1cb9946a41629604d22d5"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Wen Zhengming",
+        "文徵明"
+      ],
+      [
+        "P",
+        "Zhengming",
+        "徵明"
+      ],
+      [
+        "S",
+        "Old Trees by a Wintry Brook",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "S",
+        "Songs of Chu",
+        "楚辞"
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Wang Hui",
+        "王翬"
+      ],
+      [
+        "P",
+        "Li Duna",
+        "勵杜納"
+      ],
+      [
+        "P",
+        "Kangxi",
+        "康熙"
+      ],
+      [
+        "S",
+        "Hall of Lofty Pines",
+        ""
+      ]
+    ],
+    "3": [],
+    "4": [
+      [
+        "L",
+        "Hangzhou",
+        "杭州"
+      ],
+      [
+        "L",
+        "Yue Yan",
+        "月岩"
+      ],
+      [
+        "L",
+        "Moon Cliff",
+        ""
+      ],
+      [
+        "L",
+        "Mount Fenghuang",
+        "凤凰山"
+      ],
+      [
+        "P",
+        "Ma Yuan",
+        "马远"
+      ],
+      [
+        "P",
+        "Ma Lin",
+        "马麟"
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Wang Yuan",
+        "王渊"
+      ],
+      [
+        "P",
+        "Zhao Mengfu",
+        "赵孟頫"
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Li Sheng",
+        "李嵩"
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Zhao Yong",
+        "赵雍"
+      ],
+      [
+        "P",
+        "Zhao Mengfu",
+        "赵孟頫"
+      ],
+      [
+        "L",
+        "Jiangnan",
+        "江南"
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Wang Meng",
+        "王蒙"
+      ],
+      [
+        "L",
+        "Wuxing",
+        "吴兴"
+      ],
+      [
+        "L",
+        "Huzhou",
+        "湖州"
+      ],
+      [
+        "L",
+        "Zhejiang",
+        "浙江"
+      ],
+      [
+        "P",
+        "Zhao Mengfu",
+        "赵孟頫"
+      ],
+      [
+        "L",
+        "Jiangnan",
+        "江南"
+      ],
+      [
+        "L",
+        "Hangzhou",
+        "杭州"
+      ],
+      [
+        "L",
+        "Yellow Crane Mountain",
+        "黄鹤山"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1561,
+      "output": 315,
+      "cost_upper_cny": 0.005642
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+ "graph": "cma_regions",
+ "base": [
+  6577,
+  20882
+ ],
+ "counts": [
+  13104,
+  19965
+ ],
+ "checks": [
+  {
+   "label": "WorkRef",
+   "query": "MATCH (n:WorkRef) RETURN n.artid,n.accession",
+   "total": 2516,
+   "digest": "6706169846192ebd53eb638021ad3a8b0552592f49b0435640f67e54f4269bf9"
+  },
+  {
+   "label": "ViewAsset",
+   "query": "MATCH (n:ViewAsset) RETURN n.uid,n.sha256,n.resolution",
+   "total": 2516,
+   "digest": "261f03355b632bfb0bf4119c4510da004dca170e596456ccf32cdcefc063e6ad"
+  },
+  {
+   "label": "VisualRegion",
+   "query": "MATCH (n:VisualRegion) RETURN n.uid,n.rect,n.extent,n.mask_hash,n.fraction,n.stability,n.quality",
+   "total": 8029,
+   "digest": "322b9e37dec5f76af98e87b716dcd06d4f1c832dcccf69bdb85bcf474ab137a3"
+  },
+  {
+   "label": "RegionTag",
+   "query": "MATCH (n:RegionTag) RETURN n.uid,n.title",
+   "total": 27,
+   "digest": "15b965c31c7ed76710a4b7df3223bd6d08a3e605ed00e200a553a3c457346801"
+  },
+  {
+   "label": "VisualCue",
+   "query": "MATCH (n:VisualCue) RETURN n.uid,n.kind,n.title",
+   "total": 16,
+   "digest": "13605e32a37107174485e64700e47c59b9f902e9c5a534b051ed7d382e4b1ef6"
+  },
+  {
+   "label": "HAS_VIEW",
+   "query": "MATCH (a:WorkRef)-[n:HAS_VIEW]->(b:ViewAsset) RETURN a.artid,b.uid,n.license",
+   "total": 2516,
+   "digest": "cfc23e13d52d3d273406f5e9e4752a478747b54334bc6831de51f9b0b7ec0e87"
+  },
+  {
+   "label": "HAS_REGION",
+   "query": "MATCH (a:ViewAsset)-[n:HAS_REGION]->(b:VisualRegion) RETURN a.uid,b.uid,n.origin",
+   "total": 8029,
+   "digest": "f8649d6846c1f67f532d10357068b6728a056ead955368bef524ddb43f6bf25e"
+  },
+  {
+   "label": "DETECTS",
+   "query": "MATCH (a:VisualRegion)-[n:DETECTS]->(b:RegionTag) RETURN a.uid,b.uid,n.score",
+   "total": 8029,
+   "digest": "abc2dc0e6b4a5fdaea52dc4bd07e12911826aea104468714ce7e5b34883e530d"
+  },
+  {
+   "label": "AGREES_WITH",
+   "query": "MATCH (a:VisualRegion)-[n:AGREES_WITH]->(b:VisualCue) RETURN a.uid,b.uid,n.origin",
+   "total": 1391,
+   "digest": "dc4bcf6f5ab1675656133f213ce4f5130b4d7d18c7e1994cf5ddeb926856f5df"
+  }
+ ]
+}

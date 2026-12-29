@@ -1,0 +1,94 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "2af97af4e602c73f3efc2f616317bdec2dbb8f5af649e9b19446362fab61d54a",
+    "47a4456e81e7f7026c23c71c13aae6de84eb319e0cd155ea5070a459f2356c80",
+    "801bc0f4ee962b15feee1e1beb9a1032074db2d54f13f59f2d4d9b262a0be951",
+    "b45db7a68764497890de975789fcc8cbe46ddae2acf74c9f8145870febe00156",
+    "65b1911c5f1cf302db3c32874d28bc142654984ec000cc9b99c54a592653a16a",
+    "74eebf5b95e60610ade03f0123e908d684063adef26db6ff7990fce85eb48c64",
+    "c6aa73315144b842f66cd1dec7aa5bca662da04c7e8af9e2d3f46220623fcdd5",
+    "56a737b11a2619a88a39a5372faa269f2206b498c60fef23ae1254168423583f",
+    "6a283383650d9d2e737d9c863bd35913106a790a67c41716f73381cd92e54eb1",
+    "f66109236d7bedb149dd4754d195b84d410c63f7e62de6a563daa499c3493a57",
+    "15a2e01479e8e0da1454771289f4bbfba24d619323fb39e733ad18f034e628c8",
+    "620113d9ba419bd032a025a9cf58d1c09475a760a465ac8b686bd81bf8a67939",
+    "e1bc864c59d12ad623bfdcae1e9abd75b61979980904a55d84c700b06099af6e",
+    "66836fe00de56d7708cd161d64b1f4352e96c1d6be01954cef09372012b6c639",
+    "34da3ea3c92ea08e8f87fd570a43b7f6ada6daa4dc3f30e14df719163e98467f",
+    "c55ba816a7016d45404c670290ab8c9278d746b185127e0855cf9c6c002fe853"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Zou Zhe",
+        "邹喆"
+      ]
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [
+      [
+        "L",
+        "Jingdezhen",
+        "景德镇"
+      ],
+      [
+        "L",
+        "Beijing",
+        "北京"
+      ]
+    ],
+    "6": [],
+    "7": [
+      [
+        "P",
+        "An Qi",
+        "安岐"
+      ]
+    ],
+    "8": [],
+    "9": [
+      [
+        "P",
+        "Zhang Yuehu",
+        "张月壶"
+      ],
+      [
+        "L",
+        "Japan",
+        "日本"
+      ]
+    ],
+    "10": [],
+    "11": [
+      [
+        "L",
+        "Roman",
+        ""
+      ]
+    ],
+    "12": [],
+    "13": [
+      [
+        "P",
+        "Virupa",
+        "毗卢巴"
+      ]
+    ],
+    "14": [],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 758,
+      "output": 131,
+      "cost_upper_cny": 0.002564
+    }
+  ]
+}

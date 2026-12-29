@@ -1,0 +1,230 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "08d3acfa5809f30518a1bc3fbb43b4749bd5a2194e91a833afbc290193abe77c",
+    "49bb67dd17344fa58c5aa7214bda5404443cbcefd5ecd7eb6ab0cd8bf92320de",
+    "b3af9ee3046e35b56edd2d46ba19caed5938d3a5cd71dee025c17319abb7414a",
+    "b4d8ababbe18f990443feff6c54b184bbbc32e35d98b6efe9404dfb978acbaef",
+    "a52d8e74919ecbf393b295cbc88636c95203a97fb44c5362e57f641198c03c9c",
+    "469d7c4530c56053221a84f3479dc8c72380217f1bb28b674b7956fd7ccdf9b4",
+    "b39c614fa987ce723b34c6f20f8e2fdaa20134d1032303227acbb9dda845a030",
+    "6a63959aeeccbdac327cd1e4f699eaee34b41df9eefab66e5c6709ee784faabd",
+    "61614a1550bac4379255cf85e775a7beb2e694a6f83d9ff26f97235ff9600669",
+    "55409b39f4a9cc0a7c32eea5a24941773202a66d27ae774c978836624ce44d39",
+    "984b49cbf2bd0ab663d7ab0da3fec90c074a0c940d05cb247dae78629c83c640",
+    "74a2fc84565a70d575f53fed3411c82af0f834457e7245b4936ceba70e7680f0"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Sherman Lee",
+        ""
+      ],
+      [
+        "L",
+        "Cleveland",
+        ""
+      ],
+      [
+        "L",
+        "Northern Song",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "L",
+        "southeastern and western Asia",
+        ""
+      ],
+      [
+        "L",
+        "Jingdezhen",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "C",
+        "literati",
+        ""
+      ],
+      [
+        "C",
+        "Chan Buddhism",
+        ""
+      ],
+      [
+        "P",
+        "Xuechuang",
+        ""
+      ],
+      [
+        "P",
+        "Puming",
+        ""
+      ],
+      [
+        "L",
+        "Songjiang",
+        ""
+      ],
+      [
+        "L",
+        "Shanghai",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "L",
+        "Yunyan temple",
+        ""
+      ],
+      [
+        "L",
+        "Tiger Hill",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ],
+      [
+        "L",
+        "Korea",
+        ""
+      ]
+    ],
+    "3": [],
+    "4": [
+      [
+        "P",
+        "Wang Hui",
+        ""
+      ],
+      [
+        "P",
+        "Wang Meng",
+        ""
+      ],
+      [
+        "P",
+        "Wen Tong",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "C",
+        "scholar-gentleman",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Xiao Yuncong",
+        ""
+      ],
+      [
+        "L",
+        "Nanjing",
+        ""
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ],
+      [
+        "C",
+        "literati",
+        ""
+      ],
+      [
+        "L",
+        "Gushu",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Hua Yan",
+        ""
+      ]
+    ],
+    "8": [],
+    "9": [
+      [
+        "L",
+        "Shang",
+        ""
+      ],
+      [
+        "L",
+        "Zhou",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "S",
+        "The Song of the Pipa",
+        ""
+      ],
+      [
+        "P",
+        "Bai Juyi",
+        ""
+      ],
+      [
+        "L",
+        "Yangzi River",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "P",
+        "Lin Bu",
+        ""
+      ],
+      [
+        "C",
+        "hermit",
+        ""
+      ],
+      [
+        "L",
+        "West Lake",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ],
+      [
+        "P",
+        "Du Jin",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1621,
+      "output": 324,
+      "cost_upper_cny": 0.005834
+    }
+  ]
+}

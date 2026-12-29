@@ -1,0 +1,110 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "a5fb0c4d23a7585f264a648bed2e13374c847106d70ee8e9983388e53c7d143d",
+    "2125e6fc3e06b79c9c7a337ece9c73a29c97a6e30fbb565d2e2975028981def8",
+    "fa6db7c8983ecfbd8758c82349323b0bfb829e7d2959cbd6753c7bc7d6815682",
+    "c94f19052e90e840fca33eae17a70f21da0eaa6b0881be5def6cfb45202cfec3",
+    "9fc05ee38f4c30e1b89c9bdf4cd8446ca12b27c311dcac4cb0d2cb5d0d4108a9",
+    "da217b989bb08fa3804bd0575fac92a4977e925a212533276ecdc9e6885f3bcb",
+    "9e12e9b716cd30e61bc5948ca63d3f617e3c15f7b6153566bc567df002074af8",
+    "54c0b4fd9bf44583e9832160797b451165c39e5b62ef78056a29ba2dc4c02d0a",
+    "883ae361b7c585ff2f375d4bfec1ff48c31dbfd8696a5656f2b442df2c402ff2"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Kuixing",
+        "魁星"
+      ]
+    ],
+    "1": [],
+    "2": [
+      [
+        "P",
+        "Luo Zichuan",
+        "罗子川"
+      ],
+      [
+        "L",
+        "Jiangxi province",
+        ""
+      ],
+      [
+        "L",
+        "Southern China",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ],
+      [
+        "P",
+        "Guo Xi",
+        "郭熙"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Sakyamuni",
+        "释迦牟尼"
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Fuxi",
+        "伏羲"
+      ],
+      [
+        "P",
+        "Nüwa",
+        "女娲"
+      ],
+      [
+        "P",
+        "Han Wudi",
+        "汉武帝"
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Zhang Xigeng",
+        "张锡庚"
+      ],
+      [
+        "P",
+        "Qian Xuan",
+        "钱选"
+      ],
+      [
+        "S",
+        "Opium Wars",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "S",
+        "Rites of Zhou",
+        ""
+      ]
+    ],
+    "7": [],
+    "8": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1491,
+      "output": 167,
+      "cost_upper_cny": 0.004318
+    }
+  ]
+}

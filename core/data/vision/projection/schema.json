@@ -1,0 +1,149 @@
+{
+ "schema": [
+  {
+   "label": "WorkRef",
+   "type": "VERTEX",
+   "properties": [
+    {
+     "name": "artid",
+     "type": "INT64"
+    },
+    {
+     "name": "accession",
+     "type": "STRING"
+    }
+   ],
+   "primary": "artid"
+  },
+  {
+   "label": "ViewAsset",
+   "type": "VERTEX",
+   "properties": [
+    {
+     "name": "uid",
+     "type": "STRING"
+    },
+    {
+     "name": "detail",
+     "type": "STRING"
+    },
+    {
+     "name": "policy",
+     "type": "STRING"
+    }
+   ],
+   "primary": "uid"
+  },
+  {
+   "label": "VisualCue",
+   "type": "VERTEX",
+   "properties": [
+    {
+     "name": "uid",
+     "type": "STRING"
+    },
+    {
+     "name": "kind",
+     "type": "STRING"
+    },
+    {
+     "name": "title",
+     "type": "STRING"
+    }
+   ],
+   "primary": "uid"
+  },
+  {
+   "label": "HAS_VIEW",
+   "type": "EDGE",
+   "properties": [
+    {
+     "name": "license",
+     "type": "STRING"
+    }
+   ],
+   "constraints": [
+    [
+     "WorkRef",
+     "ViewAsset"
+    ]
+   ]
+  },
+  {
+   "label": "VLM_SUGGESTS",
+   "type": "EDGE",
+   "properties": [
+    {
+     "name": "origin",
+     "type": "STRING"
+    }
+   ],
+   "constraints": [
+    [
+     "ViewAsset",
+     "VisualCue"
+    ]
+   ]
+  }
+ ],
+ "files": [
+  {
+   "label": "WorkRef",
+   "path": "graph/WorkRef.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "artid",
+    "accession"
+   ]
+  },
+  {
+   "label": "ViewAsset",
+   "path": "graph/ViewAsset.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "uid",
+    "detail",
+    "policy"
+   ]
+  },
+  {
+   "label": "VisualCue",
+   "path": "graph/VisualCue.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "uid",
+    "kind",
+    "title"
+   ]
+  },
+  {
+   "label": "HAS_VIEW",
+   "path": "graph/HAS_VIEW.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "SRC_ID",
+    "DST_ID",
+    "license"
+   ],
+   "SRC_ID": "WorkRef",
+   "DST_ID": "ViewAsset"
+  },
+  {
+   "label": "VLM_SUGGESTS",
+   "path": "graph/VLM_SUGGESTS.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "SRC_ID",
+    "DST_ID",
+    "origin"
+   ],
+   "SRC_ID": "ViewAsset",
+   "DST_ID": "VisualCue"
+  }
+ ]
+}

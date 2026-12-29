@@ -1,0 +1,72 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "a7a09278e55641d355b1a953765db5a78581a6af7e68b96cfab9253d954ad006",
+    "53e317605e46bc9b61188768febbdd606d8efdfba98e6d01dd3e93e87e498211",
+    "4422c621d430ce337fd0b1a3efe7472c82f0a25fdfb9e639ec01fbe27551d2de",
+    "1ec88953dbcbb60f96519b2ceba6159f7effaa2d5fc54adf1bcc51ea749cf695",
+    "f7d1652d090260351b26920fb53981110c5476dba25f4ca0b3e8c2463a9080c3",
+    "a06295cebb29f60292f8d3c222e223bbefe2ed18e3b0b6d5fcac5513b2fb3aa8",
+    "ac88d42170dbdd626c51b7d137db2ae9baa63f16d1c95541364e02ec29f14b53",
+    "53dcd7df8425ef33e43387c529bed35d6dfa15fadbe23b090d91ead52938a949",
+    "5f6a668dc9e4041dcf0a92b1fa0788de7fbe1f81fcab0a0aa1baf6d39620d64c",
+    "d96f08f018497c004b12fe517cef9add9426e603e328bcb91c4a042d583b7bcb",
+    "65d8f2ad4ae3baef662e0f49a083880a5e9a0bf45aef1bdc27e3b458792249d4",
+    "d3aae0144d3bdce84478f0e6cd617613decaa5d5d367690cba6c3d83e607735a",
+    "1eb7a3ddc616eff692e705a13ea1b66d635a75340a19fff2917f110219d7c073",
+    "a02061bc3383e097ccab73fed4dc6cbe80a1cef0e68d45d2f945f1f2e15dbea2",
+    "b325418225bed90985e24fc3a951fe0876f86fa3dcbe36959a69af79f3ae613e",
+    "9e3ac6bcfed89a9e48dbb16df83062005a39228193913e06fdf1f66d1cc394e0"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [
+      [
+        "L",
+        "Northern Xiangtangshan's South Cave",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Han",
+        ""
+      ]
+    ],
+    "7": [],
+    "8": [],
+    "9": [
+      [
+        "P",
+        "Qidan",
+        ""
+      ]
+    ],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [
+      [
+        "S",
+        "Ten Bamboo Studio Painting and Calligraphy Handbook 十竹齋書畫譜",
+        ""
+      ]
+    ],
+    "14": [],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 746,
+      "output": 108,
+      "cost_upper_cny": 0.002356
+    }
+  ]
+}

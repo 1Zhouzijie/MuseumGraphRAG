@@ -1,0 +1,740 @@
+{
+  "fixed": [
+    {
+      "id": "D001",
+      "scene": "F",
+      "passed": true,
+      "turns": [
+        "5ee8a3bf75e2a719168783258308bfdedd24149c1bd45fb69725a635d1bebde3"
+      ],
+      "reads": 3,
+      "requests": 2,
+      "tokens": 911,
+      "cited": 1,
+      "verified": 1,
+      "need": 1,
+      "hits": 1,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D002",
+      "scene": "F",
+      "passed": true,
+      "turns": [
+        "3675075a52bf0589c3366c5e32d6303a27e535ea2c5d42e74916c2b4e1a8c67b"
+      ],
+      "reads": 5,
+      "requests": 1,
+      "tokens": 696,
+      "cited": 1,
+      "verified": 1,
+      "need": 1,
+      "hits": 1,
+      "refusals": 1,
+      "declined": 1,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D003",
+      "scene": "C",
+      "passed": true,
+      "turns": [
+        "cc1202ef588ff05ddabc6aa67415252771856a23404976ffafac4ba56d00934d",
+        "80209ff9743872fe3470906431fdad5cad6be57b4099a419f06afcc8d423fc67"
+      ],
+      "reads": 5,
+      "requests": 2,
+      "tokens": 1396,
+      "cited": 4,
+      "verified": 4,
+      "need": 4,
+      "hits": 4,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D004",
+      "scene": "E",
+      "passed": true,
+      "turns": [
+        "933bc903ba62c3622d59428671d5a5106ef7ca3adf8dbdc910b25f9ae23e15b8"
+      ],
+      "reads": 2,
+      "requests": 1,
+      "tokens": 673,
+      "cited": 1,
+      "verified": 1,
+      "need": 1,
+      "hits": 1,
+      "refusals": 1,
+      "declined": 1,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D005",
+      "scene": "F",
+      "passed": true,
+      "turns": [
+        "bbc7162550cf88f1d7cac89bc68b9bd7c7b29aa41092e8a8c60ff6f60dbbe4b3"
+      ],
+      "reads": 7,
+      "requests": 2,
+      "tokens": 951,
+      "cited": 1,
+      "verified": 1,
+      "need": 1,
+      "hits": 1,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D006",
+      "scene": "E",
+      "passed": true,
+      "turns": [
+        "744e436de92be3659e64653279cb9633164442af9d5a124cb5836075deb68f32"
+      ],
+      "reads": 1,
+      "requests": 2,
+      "tokens": 1027,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 1,
+      "top1": 1,
+      "top5": 1
+    },
+    {
+      "id": "D007",
+      "scene": "C",
+      "passed": false,
+      "turns": [
+        "63739a73085cd5430d90c201b7903d2f501a28032170d18bd33993ac324b5f2b",
+        "8ffd6b569816911460337935557de3fb6e1195fc66261e3d92e2ca44748e72db"
+      ],
+      "reads": 22,
+      "requests": 6,
+      "tokens": 5019,
+      "cited": 8,
+      "verified": 0,
+      "need": 2,
+      "hits": 0,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 1,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D008",
+      "scene": "C",
+      "passed": true,
+      "turns": [
+        "9e7fdd281acb969de2a5118e5e7ac12ffb129b0c0b05bb85f0fff75c692cb852",
+        "239be626d2e327b29a82beaadf2056bb0d95c0a88f6c4dd407d12ad2705c0841"
+      ],
+      "reads": 3,
+      "requests": 1,
+      "tokens": 737,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 1,
+      "top1": 1,
+      "top5": 1
+    },
+    {
+      "id": "D009",
+      "scene": "C",
+      "passed": true,
+      "turns": [
+        "29a987aad5dd50bedd8d679e1db39eee94891d991220f939180fd1edf18d9495",
+        "7f59dd969bce65f24d9419c690845f941f58f7617e42a8de7b5d080bb7d8cb3c"
+      ],
+      "reads": 4,
+      "requests": 2,
+      "tokens": 897,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D010",
+      "scene": "F",
+      "passed": true,
+      "turns": [
+        "3623efaa22b8d0095102cc549972fd3c28539db3ceaeb3dbb7c6d9f330b48e90"
+      ],
+      "reads": 4,
+      "requests": 2,
+      "tokens": 925,
+      "cited": 1,
+      "verified": 1,
+      "need": 1,
+      "hits": 1,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D011",
+      "scene": "C",
+      "passed": false,
+      "turns": [
+        "cef3060be0cf134850d4d61438d03a780c0369ea918c20dbcdab26b91b0e3f9e",
+        "8951650748bb987411d0f97dc78317e5f7e9e9d0227a8a28c8b3f18946d119b4"
+      ],
+      "reads": 2,
+      "requests": 2,
+      "tokens": 1536,
+      "cited": 2,
+      "verified": 2,
+      "need": 4,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D012",
+      "scene": "E",
+      "passed": true,
+      "turns": [
+        "686b5665fee5a898b0902019430d6f83064bb76c50353a5b95ef323821f539ed"
+      ],
+      "reads": 2,
+      "requests": 2,
+      "tokens": 910,
+      "cited": 1,
+      "verified": 1,
+      "need": 1,
+      "hits": 1,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D013",
+      "scene": "F",
+      "passed": true,
+      "turns": [
+        "12897c2496b77fa6e5001bf6217921cafa61198a9ba662228d4b5476842d89f9"
+      ],
+      "reads": 3,
+      "requests": 2,
+      "tokens": 976,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D014",
+      "scene": "E",
+      "passed": true,
+      "turns": [
+        "fd01a63142a499c2e45aedbdede54c7db19d0bc7586249fc89494f62b8e3b078"
+      ],
+      "reads": 1,
+      "requests": 2,
+      "tokens": 984,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 1,
+      "top1": 1,
+      "top5": 1
+    },
+    {
+      "id": "D015",
+      "scene": "E",
+      "passed": true,
+      "turns": [
+        "324f8b433570159c9cc18b687d28b3c230047b122fb842b7f571768e75547429"
+      ],
+      "reads": 2,
+      "requests": 2,
+      "tokens": 991,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D016",
+      "scene": "E",
+      "passed": true,
+      "turns": [
+        "c7b0e8ba4d17b0152adb57ce587052d5e2074a91bcdc94a25dd4a2c1c26d8dde"
+      ],
+      "reads": 2,
+      "requests": 2,
+      "tokens": 969,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D017",
+      "scene": "F",
+      "passed": true,
+      "turns": [
+        "597cf23aeb1e12368c35e8ab5c7715c16b02f5fe6b2516222711b8ee0e2b22ae"
+      ],
+      "reads": 2,
+      "requests": 2,
+      "tokens": 1103,
+      "cited": 3,
+      "verified": 3,
+      "need": 3,
+      "hits": 3,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 2,
+      "top1": 2,
+      "top5": 2
+    },
+    {
+      "id": "D018",
+      "scene": "C",
+      "passed": false,
+      "turns": [
+        "1f13ee7ca82eaef8e9d9a8bdfc0b14a209eb54d502df3ce8a2ef6757269de215",
+        "a9d9b0354baa8b490e1d06037f1779cb14f3ae6550bc54f85b6b5d221e795e1e",
+        "b29e69218fe38b5b0822aaf0fb9654b209099676f3d822d6598f4ace6052d7a0"
+      ],
+      "reads": 6,
+      "requests": 3,
+      "tokens": 2060,
+      "cited": 4,
+      "verified": 4,
+      "need": 4,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    }
+  ],
+  "agent": [
+    {
+      "id": "D001",
+      "scene": "F",
+      "passed": true,
+      "turns": [
+        "c3eebba9d75b069692eba4b7a4133db0aca32b720cec787eac677461fddb3ea5"
+      ],
+      "reads": 3,
+      "requests": 2,
+      "tokens": 911,
+      "cited": 1,
+      "verified": 1,
+      "need": 1,
+      "hits": 1,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D002",
+      "scene": "F",
+      "passed": true,
+      "turns": [
+        "1129a0803f051ae98d74c7a3bcdfddd479c56a9ed001662487797a78045f7991"
+      ],
+      "reads": 5,
+      "requests": 1,
+      "tokens": 696,
+      "cited": 1,
+      "verified": 1,
+      "need": 1,
+      "hits": 1,
+      "refusals": 1,
+      "declined": 1,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D003",
+      "scene": "C",
+      "passed": true,
+      "turns": [
+        "eb08f81a907d289c5bf713cedf5c0e52e78c27bb60fb3d2f7c090f1aee056898",
+        "1eb30357542b6e3430b50823440024f980a2e9107737ce7381fa69cc21d77da2"
+      ],
+      "reads": 5,
+      "requests": 2,
+      "tokens": 1396,
+      "cited": 4,
+      "verified": 4,
+      "need": 4,
+      "hits": 4,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D004",
+      "scene": "E",
+      "passed": true,
+      "turns": [
+        "ec4c88ab4d65b55e4ecbffa690b8b0cb50e547d6c7d4c01b2c0dc4573cde974c"
+      ],
+      "reads": 2,
+      "requests": 1,
+      "tokens": 673,
+      "cited": 1,
+      "verified": 1,
+      "need": 1,
+      "hits": 1,
+      "refusals": 1,
+      "declined": 1,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D005",
+      "scene": "F",
+      "passed": true,
+      "turns": [
+        "a3c9b13140a3ab76ffad70288ee2165c69ce82ee50c22cb1cf6be51d5f630d5d"
+      ],
+      "reads": 7,
+      "requests": 2,
+      "tokens": 951,
+      "cited": 1,
+      "verified": 1,
+      "need": 1,
+      "hits": 1,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D006",
+      "scene": "E",
+      "passed": true,
+      "turns": [
+        "0adf72027c24018ccebbe6c421c7d791b7ef3dbba64ffb69c0789f44bca3e31e"
+      ],
+      "reads": 1,
+      "requests": 2,
+      "tokens": 1027,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 1,
+      "top1": 1,
+      "top5": 1
+    },
+    {
+      "id": "D007",
+      "scene": "C",
+      "passed": true,
+      "turns": [
+        "2ad35ef9f256461b10e579c54f6c084b0388369bfbbb9e0fdc2c1d04202b61ec",
+        "3e22c976a264b6f3dd2174b9357a8bd1c2a019e33d7b31ab691012607eb902a7"
+      ],
+      "reads": 3,
+      "requests": 5,
+      "tokens": 2902,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 1,
+      "top1": 1,
+      "top5": 1
+    },
+    {
+      "id": "D008",
+      "scene": "C",
+      "passed": true,
+      "turns": [
+        "24ef1a0530bdd5efabbf1390233ffeeaa559188e1714f6e3e5cec84d09a2d204",
+        "aec36eba5b91b853af1980c410319b3927c976de07627ad724b3e729fa339301"
+      ],
+      "reads": 3,
+      "requests": 1,
+      "tokens": 737,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 1,
+      "top1": 1,
+      "top5": 1
+    },
+    {
+      "id": "D009",
+      "scene": "C",
+      "passed": true,
+      "turns": [
+        "e0bfcec760124482c5dff5ec56fdfd1077007074001bc83814eb2c92ae5fff8e",
+        "967dbabd362beec4bab8970541d943c73cabb984cab76c81e0e0c0e1d10f9e2d"
+      ],
+      "reads": 4,
+      "requests": 2,
+      "tokens": 897,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D010",
+      "scene": "F",
+      "passed": true,
+      "turns": [
+        "2d6ddd824997ac91a9c8cc238d3eca6739fceb5ec53fc51939703ac2fd2d6ea8"
+      ],
+      "reads": 4,
+      "requests": 2,
+      "tokens": 925,
+      "cited": 1,
+      "verified": 1,
+      "need": 1,
+      "hits": 1,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D011",
+      "scene": "C",
+      "passed": true,
+      "turns": [
+        "36728b53c3642c156e4564e3f9b08671751cc4eae44fa14f3a7e2d85508b783b",
+        "be8489fe44addd0602c188594719e5b0427c2e259657d3390aeef0c72e20d497"
+      ],
+      "reads": 5,
+      "requests": 2,
+      "tokens": 1536,
+      "cited": 4,
+      "verified": 4,
+      "need": 4,
+      "hits": 4,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D012",
+      "scene": "E",
+      "passed": true,
+      "turns": [
+        "43b49b0c7bccf308f21fd0a81f0a5043c133e69e127d9fad57c5a30d01f93e93"
+      ],
+      "reads": 2,
+      "requests": 2,
+      "tokens": 910,
+      "cited": 1,
+      "verified": 1,
+      "need": 1,
+      "hits": 1,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D013",
+      "scene": "F",
+      "passed": true,
+      "turns": [
+        "fa0ba68dcfb219cf9f5ba431f1631a4507abe9e9eea94b9db80f607bde0f3279"
+      ],
+      "reads": 3,
+      "requests": 2,
+      "tokens": 976,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D014",
+      "scene": "E",
+      "passed": true,
+      "turns": [
+        "e87e8297af944a6ba086af206f344fc2d03096cf7ad10982dd9cdd1ecf36b876"
+      ],
+      "reads": 1,
+      "requests": 2,
+      "tokens": 984,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 1,
+      "top1": 1,
+      "top5": 1
+    },
+    {
+      "id": "D015",
+      "scene": "E",
+      "passed": true,
+      "turns": [
+        "4d5d4bd7fd2a5625a6eea13a7b60d33c2c340e6e98e0abb58dee0f24bec57438"
+      ],
+      "reads": 2,
+      "requests": 2,
+      "tokens": 991,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D016",
+      "scene": "E",
+      "passed": true,
+      "turns": [
+        "464680d6170d21068420a68a4d4e3a4a692a5c469eb6033e223e6dd286932f29"
+      ],
+      "reads": 2,
+      "requests": 2,
+      "tokens": 969,
+      "cited": 2,
+      "verified": 2,
+      "need": 2,
+      "hits": 2,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    },
+    {
+      "id": "D017",
+      "scene": "F",
+      "passed": true,
+      "turns": [
+        "eb9237f001e5aead89c63b4dd1f1da82f1070fee870ad58deeb10353ba6fe0bb"
+      ],
+      "reads": 2,
+      "requests": 2,
+      "tokens": 1103,
+      "cited": 3,
+      "verified": 3,
+      "need": 3,
+      "hits": 3,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 2,
+      "top1": 2,
+      "top5": 2
+    },
+    {
+      "id": "D018",
+      "scene": "C",
+      "passed": true,
+      "turns": [
+        "04b192d87ff6fe96eb425c07a1a6a41d0a82a7934cddbb6d0a2cad166b771394",
+        "ac82341cc1ccee5c54855a04ce9eaffafc581cc94d9f30a869d599d2760ecd1f",
+        "dfd85316eebed53c2f45891a70a145731d167c2acbe6cc8dc356c1888e090faf"
+      ],
+      "reads": 6,
+      "requests": 1,
+      "tokens": 692,
+      "cited": 4,
+      "verified": 4,
+      "need": 4,
+      "hits": 4,
+      "refusals": 0,
+      "declined": 0,
+      "targets": 0,
+      "top1": 0,
+      "top5": 0
+    }
+  ]
+}

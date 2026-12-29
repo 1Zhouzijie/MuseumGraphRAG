@@ -1,0 +1,151 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "996dcefc9f4fc256629b47de0e45625066c577722846656e19dd8139b8abc1c5",
+    "06b7060a7d7488c2249b32c08ea4e4c7a623eb188dd443f775d61fa163d7bd7e",
+    "914a6390b3525ca54dd2d848fafd43c1d9a5b8354d2c998d6c7e8ff3b73ffcae",
+    "029cd861d8f1f3f238f1d8d26cbd26501535d66dc6bcd31dfee02f475e69375b",
+    "9c6c764931a2675a819c868e6e48a11d429feba6fceb3992b820a21e9cc18350",
+    "8b127ee5b9af74a51ac96d530e4bdda942873ffa76fb1d24ba3b1aa1fd0e924e",
+    "6c1c665c3705227013468fffe0685b97f63fd699e3023487ff47a7fd8732f41f",
+    "157b7665ad60f1149c934c5fbdc7929d02b9aa60b0f5610d1919669d19a78550",
+    "5338cc561fab95c9c4a4f41aab0b787c517239d2caa0d4e23c6fb4a41e00f3ce",
+    "4949b1b06e868f1cf705d64603d320675003169f100808dfe5e34d1abf8fa038",
+    "f6eacc660d2c1493c5e35dd3980efda03b0e3f1827858a97bede7acd474db7d0",
+    "2c86f7975e81b5bf1ec4f7839c98540b1bf3276958570bf187ecc03e871d7a9d",
+    "aecb2cd6c4f681b6731bc3975dc0045a224bfbbfc00a1911fd228415f5c823d4"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Fang Xuanling",
+        "房玄龄"
+      ],
+      [
+        "P",
+        "Shakyamuni",
+        "释迦牟尼"
+      ],
+      [
+        "P",
+        "Amitayus",
+        "阿弥陀佛"
+      ],
+      [
+        "L",
+        "Gaoyang",
+        "高阳"
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Ren Yu",
+        "任预"
+      ],
+      [
+        "P",
+        "Charles Lang Freer",
+        "查尔斯·朗·弗利尔"
+      ],
+      [
+        "L",
+        "Shanghai",
+        "上海"
+      ],
+      [
+        "L",
+        "Detroit",
+        "底特律"
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Ren Yu",
+        "任预"
+      ],
+      [
+        "P",
+        "Charles Lang Freer",
+        "查尔斯·朗·弗利尔"
+      ],
+      [
+        "L",
+        "Shanghai",
+        "上海"
+      ],
+      [
+        "L",
+        "Detroit",
+        "底特律"
+      ]
+    ],
+    "3": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "10": [],
+    "11": [],
+    "12": [
+      [
+        "P",
+        "Chen Huai",
+        "陈淮"
+      ],
+      [
+        "L",
+        "Jiangxi",
+        "江西"
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1501,
+      "output": 242,
+      "cost_upper_cny": 0.004938
+    }
+  ]
+}

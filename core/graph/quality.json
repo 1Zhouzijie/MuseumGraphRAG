@@ -1,0 +1,56 @@
+{
+  "snapshot_sha256": "6ce1e7e9d9babf41387b88b6f0724c56bfb1b323a62911e0cd790ffc3896ae18",
+  "records": 2645,
+  "record_types": {
+    "object": 1608,
+    "cover": 221,
+    "component": 435,
+    "part": 381
+  },
+  "node_count": 3900,
+  "vertices": {
+    "Artwork": 2645,
+    "Creator": 227,
+    "Exhibition": 276,
+    "ObjectType": 24,
+    "Technique": 706,
+    "Collection": 22
+  },
+  "edge_count": 12103,
+  "edges": {
+    "CREDITS_CREATOR": 571,
+    "EXHIBITED_IN": 2786,
+    "HAS_TYPE": 2645,
+    "USES_TECHNIQUE": 2645,
+    "IN_COLLECTION": 2645,
+    "PART_OF": 811
+  },
+  "evidence_rows": 2645,
+  "original_titles": 932,
+  "simplified_lookup_titles": 928,
+  "with_description": 1189,
+  "with_creator": 551,
+  "with_structured_exhibition": 1441,
+  "legacy_exhibitions_evidence_only": 1492,
+  "provenance_entries": 5487,
+  "review_reasons": {
+    "period_review": 21,
+    "missing_cover": 5,
+    "unnamed_group": 1,
+    "missing_role": 1
+  },
+  "confirmed_source_paths": 12103,
+  "checks": {
+    "targeted_records_checked": 13,
+    "shared_exhibition_ids": [
+      310119,
+      395234
+    ],
+    "shared_creator_id": 22133,
+    "related_object_accessions": [
+      "1942.233",
+      "1952.510",
+      "1957.48"
+    ]
+  }
+}

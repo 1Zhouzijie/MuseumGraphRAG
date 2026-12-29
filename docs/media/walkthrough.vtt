@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+Find an object from a phrase in the museum catalogue.
+
+00:00:05.000 --> 00:00:10.860
+The description points to accession 1957.42.
+
+00:00:10.860 --> 00:00:14.900
+The next question keeps that object in focus and asks about its material.
+
+00:00:14.900 --> 00:00:19.100
+Open the museum record to check the original catalogue entry.
+
+00:00:19.100 --> 00:00:21.800
+Does the catalogue support the claim of three exhibitions?
+
+00:00:21.800 --> 00:00:26.100
+Two distinct exhibition IDs contradict the proposed count.
+
+00:00:26.100 --> 00:00:29.100
+What if the museum lists no exhibition IDs for a different object?
+
+00:00:29.100 --> 00:00:33.650
+The system preserves the unknown count. There is no basis for zero.
+
+00:00:33.650 --> 00:00:36.750
+A missed field check illustrates a limit of the current system.
+
+00:00:36.750 --> 00:00:43.600
+The correct object and quote are present. Their field was left unresolved.
+
+00:00:43.600 --> 00:00:46.400
+Find the shortest link between two works through exhibitions.
+
+00:00:46.400 --> 00:00:50.270
+Exhibition 193152 connects the two objects in two hops.
+
+00:00:50.270 --> 00:00:53.230
+Now allow one intermediate work in a different search.
+
+00:00:53.230 --> 00:00:59.830
+Object 1961.206 connects two exhibitions to form a four-hop path.
+
+00:00:59.830 --> 00:01:05.100
+Select an exhibition node to inspect both links and the intermediate object.
+
+00:01:05.100 --> 00:01:08.000
+Search for another pair of works within the same four-hop bound.
+
+00:01:08.000 --> 00:01:14.550
+No path was found within four hops. Longer paths remain possible.
+
+00:01:14.550 --> 00:01:18.000
+Select a public museum image. The upload stays on this device.
+
+00:01:18.000 --> 00:01:21.700
+Local models compare whole images and regions. Waiting time is shortened.
+
+00:01:21.700 --> 00:01:26.780
+Accession 1947.624 ranks first. Visual similarity alone cannot prove identity.
+
+00:01:26.780 --> 00:01:31.830
+Open the source cards to compare thumbnails and accession numbers.
+
+00:01:31.830 --> 00:01:39.250
+Ask for visually similar works that also shared an exhibition.
+
+00:01:39.250 --> 00:01:47.150
+Each candidate now needs both a visual match and an exhibition link.

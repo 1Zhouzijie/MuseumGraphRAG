@@ -1,0 +1,197 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "3a3445a6b47402505c3a358c9a23b32b981711a432f36106c375c3a29a66303c",
+    "503ff944019f58f30336c7a8713c245793f031a9429349bb21bdba350a8bfad7",
+    "7e9046f2d5e9316b525fa95b871aca1052e45aaaf71a92ef0080f13e54879747",
+    "272ea37a18673887090beedb1a589c5737a0ee2974b6d3bcb51f7c72905fe2ef",
+    "53ad5492b60ac871180683719cb29465fd1edb5a9a621a0679e8fbd504018d41",
+    "2c378d133cc5bc420f894a4851275d96f978803721a82375a4f7826671de21b7",
+    "9285dbc3bd5ae22656846c66a43db6f9edd7918cc185e82c6b07080e9189485c"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Mi Youren",
+        "米友仁"
+      ],
+      [
+        "P",
+        "Dmitry Shostakovich",
+        ""
+      ],
+      [
+        "P",
+        "Peng Wei",
+        "彭薇"
+      ],
+      [
+        "S",
+        "Cloudy Mountains",
+        ""
+      ],
+      [
+        "S",
+        "Fifteenth Symphony",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Peng Wei",
+        "彭薇"
+      ],
+      [
+        "P",
+        "Gustav Mahler",
+        ""
+      ],
+      [
+        "P",
+        "Alma",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "L",
+        "Lake Tai",
+        ""
+      ],
+      [
+        "P",
+        "Liu Dan",
+        "刘丹"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Seifū Yohei III",
+        "三代清風与平"
+      ],
+      [
+        "P",
+        "Kushi Takushin",
+        "久志卓真"
+      ],
+      [
+        "L",
+        "Hokkaido",
+        ""
+      ],
+      [
+        "L",
+        "Kyoto",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ],
+      [
+        "L",
+        "Korea",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Chen Qi",
+        "陈琦"
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ],
+      [
+        "L",
+        "Europe",
+        ""
+      ],
+      [
+        "L",
+        "Asia",
+        ""
+      ],
+      [
+        "L",
+        "Paris",
+        ""
+      ],
+      [
+        "L",
+        "Geneva",
+        ""
+      ],
+      [
+        "L",
+        "Kuala Lumpur",
+        ""
+      ],
+      [
+        "L",
+        "New Delhi",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Chen Qi",
+        "陈琦"
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Venice",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Michael Cherney",
+        ""
+      ],
+      [
+        "P",
+        "Arnold Chang",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1509,
+      "output": 283,
+      "cost_upper_cny": 0.005282
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "counts": {
+    "repairs": 0,
+    "turns": 86,
+    "route_plan": 55,
+    "reviews": 81,
+    "probes": 19,
+    "extensions": 7,
+    "proposals_reviewed": 7,
+    "revisions_accepted": 3,
+    "fallbacks": 4,
+    "route_retrieval": 15,
+    "brief_checks": 38,
+    "briefs_supported": 22,
+    "briefs_used": 20,
+    "route_direct": 15,
+    "path_checks": 7,
+    "guard_checks": 8,
+    "route_specialist": 1
+  },
+  "cases": {
+    "T007": {
+      "passed": true,
+      "turns": [
+        {
+          "question": "连通 1915.110 和 1989.306 的共展最短路径是什么？最多四跳。还请判断是否同类。",
+          "route": "plan",
+          "plan": [
+            [
+              "bridge",
+              "n1",
+              "n2"
+            ],
+            [
+              "same",
+              "n1",
+              "n2"
+            ]
+          ],
+          "initial_tasks": 3,
+          "observations": [
+            {
+              "key": "probe:n1,n2",
+              "outcome": "empty",
+              "count": 0
+            },
+            {
+              "key": "goal:1",
+              "outcome": "done",
+              "count": 1
+            },
+            {
+              "key": "goal:0",
+              "outcome": "extend",
+              "count": 0
+            },
+            {
+              "key": "path:goal:0",
+              "outcome": "done",
+              "count": 5
+            },
+            {
+              "key": "goal:0",
+              "outcome": "done",
+              "count": 1
+            }
+          ],
+          "reviewed": true,
+          "repairs": [],
+          "reads": [
+            "identity",
+            "exhibit",
+            "kind",
+            "pair",
+            "via",
+            "identity",
+            "exhibit",
+            "neighbors"
+          ],
+          "model_calls": [
+            "conductor_semantic_tool",
+            "conductor_explain"
+          ],
+          "facts": [
+            {
+              "op": "bridge",
+              "value": 4,
+              "path": [
+                94605,
+                383281,
+                140246,
+                310300,
+                154721
+              ],
+              "sources": [
+                "https://clevelandart.org/art/1915.110",
+                "https://clevelandart.org/art/1964.228",
+                "https://clevelandart.org/art/1989.306"
+              ]
+            },
+            {
+              "op": "same",
+              "value": [
+                "Painting",
+                "Ceramic",
+                false
+              ],
+              "sources": [
+                "https://clevelandart.org/art/1915.110",
+                "https://clevelandart.org/art/1989.306"
+              ]
+            }
+          ],
+          "checks": [
+            {
+              "stage": "path",
+              "methods": [
+                "via",
+                "meet"
+              ],
+              "matched": true,
+              "hops": 4
+            },
+            {
+              "stage": "brief",
+              "supported": true
+            }
+          ]
+        }
+      ]
+    },
+    "T018": {
+      "passed": false,
+      "turns": [
+        {
+          "question": "1956.717 的展览场数写了 2，按展号计是否可靠？",
+          "route": "plan",
+          "plan": [
+            [
+              "count",
+              "n1"
+            ],
+            [
+              "shows",
+              "n1"
+            ]
+          ],
+          "initial_tasks": 2,
+          "observations": [
+            {
+              "key": "goal:0",
+              "outcome": "done",
+              "count": 1
+            },
+            {
+              "key": "goal:1",
+              "outcome": "done",
+              "count": 1
+            }
+          ],
+          "reviewed": true,
+          "repairs": [],
+          "reads": [
+            "identity",
+            "exhibit"
+          ],
+          "model_calls": [
+            "conductor_semantic_tool",
+            "conductor_explain"
+          ],
+          "facts": [
+            {
+              "op": "count",
+              "value": [
+                2,
+                1,
+                false
+              ],
+              "sources": [
+                "https://clevelandart.org/art/1956.717"
+              ]
+            },
+            {
+              "op": "shows",
+              "value": [
+                442466
+              ],
+              "sources": [
+                "https://clevelandart.org/art/1956.717"
+              ]
+            }
+          ],
+          "checks": [
+            {
+              "stage": "brief",
+              "supported": false
+            }
+          ]
+        }
+      ]
+    },
+    "T035": {
+      "passed": true,
+      "turns": [
+        {
+          "question": "1960.42 与 1995.383，两条记录各自归入什么类型？",
+          "route": "direct",
+          "plan": [
+            [
+              "type",
+              "n1"
+            ],
+            [
+              "type",
+              "n2"
+            ]
+          ],
+          "initial_tasks": 2,
+          "observations": [
+            {
+              "key": "goal:0",
+              "outcome": "done",
+              "count": 1
+            },
+            {
+              "key": "goal:1",
+              "outcome": "done",
+              "count": 1
+            }
+          ],
+          "reviewed": true,
+          "repairs": [],
+          "reads": [
+            "identity",
+            "kind"
+          ],
+          "model_calls": [],
+          "facts": [
+            {
+              "op": "type",
+              "value": "Metalwork",
+              "sources": [
+                "https://clevelandart.org/art/1960.42"
+              ]
+            },
+            {
+              "op": "type",
+              "value": "Metalwork",
+              "sources": [
+                "https://clevelandart.org/art/1995.383"
+              ]
+            }
+          ],
+          "checks": []
+        },
+        {
+          "question": "只看第二个编号，馆里给出的断代是？",
+          "route": "direct",
+          "plan": [
+            [
+              "year",
+              "p2"
+            ]
+          ],
+          "initial_tasks": 1,
+          "observations": [
+            {
+              "key": "goal:0",
+              "outcome": "done",
+              "count": 1
+            }
+          ],
+          "reviewed": true,
+          "repairs": [],
+          "reads": [
+            "identity",
+            "time"
+          ],
+          "model_calls": [],
+          "facts": [
+            {
+              "op": "year",
+              "value": "mid-900s-late 1200s",
+              "sources": [
+                "https://clevelandart.org/art/1995.383"
+              ]
+            }
+          ],
+          "checks": []
+        },
+        {
+          "question": "余下的第一件请照录材质。",
+          "route": "direct",
+          "plan": [
+            [
+              "medium",
+              "p1"
+            ]
+          ],
+          "initial_tasks": 1,
+          "observations": [
+            {
+              "key": "goal:0",
+              "outcome": "done",
+              "count": 1
+            }
+          ],
+          "reviewed": true,
+          "repairs": [],
+          "reads": [
+            "identity",
+            "material"
+          ],
+          "model_calls": [],
+          "facts": [
+            {
+              "op": "medium",
+              "value": "bronze",
+              "sources": [
+                "https://clevelandart.org/art/1960.42"
+              ]
+            }
+          ],
+          "checks": []
+        }
+      ]
+    },
+    "T053": {
+      "passed": true,
+      "turns": [
+        {
+          "question": "对一下两项的断代记录，第一项 1930.311、第二项 1982.54。",
+          "route": "plan",
+          "plan": [
+            [
+              "year",
+              "n1"
+            ],
+            [
+              "year",
+              "n2"
+            ]
+          ],
+          "initial_tasks": 2,
+          "observations": [
+            {
+              "key": "goal:0",
+              "outcome": "done",
+              "count": 1
+            },
+            {
+              "key": "goal:1",
+              "outcome": "done",
+              "count": 1
+            }
+          ],
+          "reviewed": true,
+          "repairs": [],
+          "reads": [
+            "identity",
+            "time"
+          ],
+          "model_calls": [
+            "conductor_semantic_tool"
+          ],
+          "facts": [
+            {
+              "op": "year",
+              "value": "1100s",
+              "sources": [
+                "https://clevelandart.org/art/1930.311"
+              ]
+            },
+            {
+              "op": "year",
+              "value": "1765",
+              "sources": [
+                "https://clevelandart.org/art/1982.54"
+              ]
+            }
+          ],
+          "checks": []
+        },
+        {
+          "question": "各自有没有展览编号？逐件给，有空缺的用那件的材料补上。",
+          "route": "plan",
+          "plan": [
+            [
+              "shows|medium",
+              "p1"
+            ],
+            [
+              "shows|medium",
+              "p2"
+            ]
+          ],
+          "initial_tasks": 4,
+          "observations": [
+            {
+              "key": "probe:p1",
+              "outcome": "empty",
+              "count": 0
+            },
+            {
+              "key": "probe:p2",
+              "outcome": "done",
+              "count": 1
+            },
+            {
+              "key": "goal:0",
+              "outcome": "done",
+              "count": 1
+            },
+            {
+              "key": "goal:1",
+              "outcome": "done",
+              "count": 1
+            }
+          ],
+          "reviewed": true,
+          "repairs": [],
+          "reads": [
+            "identity",
+            "exhibit",
+            "material"
+          ],
+          "model_calls": [
+            "conductor_semantic_tool",
+            "conductor_reflect"
+          ],
+          "facts": [
+            {
+              "op": "medium",
+              "value": "glazed stoneware",
+              "sources": [
+                "https://clevelandart.org/art/1930.311",
+                "https://clevelandart.org/art/1930.311"
+              ]
+            },
+            {
+              "op": "shows",
+              "value": [
+                309644
+              ],
+              "sources": [
+                "https://clevelandart.org/art/1982.54"
+              ]
+            }
+          ],
+          "checks": [
+            {
+              "stage": "guard",
+              "selected": "medium"
+            },
+            {
+              "stage": "guard",
+              "selected": "shows"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

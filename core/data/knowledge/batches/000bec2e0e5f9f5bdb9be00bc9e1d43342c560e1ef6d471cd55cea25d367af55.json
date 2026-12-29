@@ -1,0 +1,179 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "10aacbff0df2300bae3279dcb5a4401c3e57488db52dea0e9755d388b792994d",
+    "e7de3035f7fd1c746b2bb9b696293ce938262f65ecfe0f282bae925ca13fab7f",
+    "ed8126d444e879c637215ce4278565c036c56c96f7746e1621db19a0f1e4a3a1",
+    "17503e1127a86f9f81152660bf500d7098f9c2b6a0de9c4cbe08f710049a28fa",
+    "2b0660947a6d81fc49a6ea9fe2efc90d0cce5ba6816e20d4217ee6d4235f85f8",
+    "f342efd0ca7200b080c6a960fdd37e8b48c2a816173de6a80fbdc6cead42dca9",
+    "3f6243a0be0caadb7e4445770219d93e82854e229a2e4fca345c30b2f6c7a5fc",
+    "ff04292a4f89515e89880dc0193c3de6272d52acaa8b0b3318f29dd133292aee",
+    "1f2acb1fc988d5707cc8910a8f027f30c311eebe8f3d11c3640990642f39ad29",
+    "e3ef675e29f67424a5f5a8f023892997ba377373de8bd6380187c39c258a97c9",
+    "beceead6b2ba3b0c3af94f16ff7d32413d1886119a0fc08cdc34bfd8f1acae16",
+    "bc52d719168cfc0911a85e74d61f118f46faec8777ed41999aff0768d1854cb5",
+    "016c7a981cfc4af520236222ce0d6bb4189423449e741a069a51a3a1990c97bc",
+    "94996a20c979745f4e1ca0f1564b42be726cd5e0dca7365aadedbd85f47d951e",
+    "9c5ba41ca3148aed05cba473919253a206b5ed21a18e4291afa458a28ad630d5"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Yue",
+        ""
+      ],
+      [
+        "L",
+        "Jiangsu",
+        ""
+      ],
+      [
+        "L",
+        "Anhui",
+        ""
+      ]
+    ],
+    "1": [],
+    "2": [
+      [
+        "C",
+        "Daoist",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Amitabha",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ],
+      [
+        "P",
+        "Khitans",
+        ""
+      ],
+      [
+        "P",
+        "Liao",
+        ""
+      ],
+      [
+        "P",
+        "Tang",
+        ""
+      ],
+      [
+        "P",
+        "Khitan",
+        ""
+      ]
+    ],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Wang Ziqiao",
+        ""
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ],
+      [
+        "S",
+        "Liexian Quanzhuan",
+        ""
+      ],
+      [
+        "P",
+        "Fang Yulu",
+        ""
+      ],
+      [
+        "L",
+        "Huizhou",
+        ""
+      ],
+      [
+        "L",
+        "Anhui",
+        ""
+      ],
+      [
+        "P",
+        "Cheng Dayue",
+        ""
+      ]
+    ],
+    "10": [],
+    "11": [
+      [
+        "S",
+        "Ten Bamboo Studio Collection",
+        ""
+      ]
+    ],
+    "12": [],
+    "13": [
+      [
+        "P",
+        "Zhou Dunyi",
+        ""
+      ],
+      [
+        "C",
+        "literati",
+        ""
+      ],
+      [
+        "C",
+        "Buddhism",
+        ""
+      ],
+      [
+        "L",
+        "Jingdezhen",
+        ""
+      ]
+    ],
+    "14": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1558,
+      "output": 251,
+      "cost_upper_cny": 0.005124
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="en" role="img" aria-labelledby="title desc" width="1120" height="389" viewBox="0 0 1120 389">
+  <title id="title">One turn inside the scheduler</title>
+  <desc id="desc">T007 has two goals. The direct check completes with no match. The type comparison finishes independently. The pending path goal gains one prerequisite. Two queries agree, so the original goal can return a four-edge path. The scheduler keeps the comparison.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1 8 5 1 9" fill="none" stroke="#186654" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="rust" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M1 1 8 5 1 9" fill="none" stroke="#a34a2f" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      text { font-family: "Helvetica Neue",Arial,"Liberation Sans",sans-serif; fill: #142f2d; font-size: 21px }
+      .key { font-size: 18px; font-weight: 700; letter-spacing: 1.35px; fill: #226252 }
+      .lead { font-size: 26px; font-weight: 700; letter-spacing: -.35px }
+      .note { font-size: 20px; fill: #415954 }
+      .white { fill: #fff }
+      .mint { fill: #bbe6d5 }
+      .ochre { fill: #934221 }
+      .link { fill: none; stroke: #186654; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; marker-end: url(#arrow) }
+      .branch { stroke: #a34a2f; marker-end: url(#rust) }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1118" height="387" rx="18" fill="#f6f8f5" stroke="#d4dfd9" stroke-width="2"/>
+  <text x="24" y="49" class="key">RECORDED TURN  /  T007</text>
+  <text x="1096" y="49" text-anchor="end" class="note">3 initial tasks  ·  1 added task  ·  5 observations</text>
+  <line x1="24" x2="1096" y1="67" y2="67" stroke="#cedbd3" stroke-width="1.5"/>
+  <g transform="translate(24 91)">
+    <rect width="222" height="112" rx="12" stroke-width="2" fill="#ffffff" stroke="#c2d7ce"/>
+    <circle cx="30" cy="34" r="16" fill="#186654"/>
+    <text x="30" y="41" text-anchor="middle" font-weight="700" class="white">1</text>
+    <text x="56" y="41" font-weight="700" class="">Direct check</text>
+    <text x="17" y="84" class="note">No direct link</text>
+  </g>
+  <g transform="translate(24 250)">
+    <rect width="222" height="112" rx="12" stroke-width="2" fill="#ffffff" stroke="#c2d7ce"/>
+    <circle cx="30" cy="34" r="16" fill="#186654"/>
+    <text x="30" y="41" text-anchor="middle" font-weight="700" class="white">2</text>
+    <text x="56" y="41" font-weight="700" class="">Compare types</text>
+    <text x="17" y="84" class="note">Painting ≠ Ceramic</text>
+  </g>
+  <g transform="translate(294 91)">
+    <rect width="246" height="112" rx="12" stroke-width="2" fill="#fff6ed" stroke="#d9b394"/>
+    <circle cx="30" cy="34" r="16" fill="#a34a2f"/>
+    <text x="30" y="41" text-anchor="middle" font-weight="700" class="white">3</text>
+    <text x="56" y="41" font-weight="700" class="">Extend goal</text>
+    <text x="17" y="84" class="note">Check four hops</text>
+  </g>
+  <g transform="translate(588 91)">
+    <rect width="246" height="112" rx="12" stroke-width="2" fill="#fff6ed" stroke="#d9b394"/>
+    <circle cx="30" cy="34" r="16" fill="#a34a2f"/>
+    <text x="30" y="41" text-anchor="middle" font-weight="700" class="white">4</text>
+    <text x="56" y="41" font-weight="700" class="">Verify path</text>
+    <text x="17" y="84" class="note">Two methods agree</text>
+  </g>
+  <g transform="translate(882 91)">
+    <rect width="214" height="112" rx="12" stroke-width="2" fill="#0a493e" stroke="#0a493e"/>
+    <circle cx="30" cy="34" r="16" fill="#d6f5e5"/>
+    <text x="30" y="41" text-anchor="middle" font-weight="700" class="">5</text>
+    <text x="56" y="41" font-weight="700" class="white">Resume goal</text>
+    <text x="17" y="84" class="note white">Return four hops</text>
+  </g>
+  <path class="link branch" d="M255 147h30"/>
+  <path class="link branch" d="M549 147h30"/>
+  <path class="link" d="M843 147h30"/>
+  <path d="M417 212v12h294v-12" stroke="#bb7853" stroke-width="2" stroke-linejoin="round" fill="none"/>
+  <text x="564" y="254" text-anchor="middle" class="note ochre">Only the path needs the new check</text>
+  <path d="M255 306h37" class="link"/>
+  <g transform="translate(310 289)">
+    <circle cx="17" cy="17" r="15" fill="#d9ebdf"/>
+    <path d="m10 17 5 5 10-11" fill="none" stroke="#186654" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="44" y="24" font-weight="600">Keep the comparison</text>
+    <text x="277" y="24" class="note">No second type lookup when the path resumes.</text>
+  </g>
+</svg>

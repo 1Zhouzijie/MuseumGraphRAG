@@ -1,0 +1,120 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "9b8d2f5c66a27af792a7a355d87d49fe12fd5626dc188d5682e1e751aea42d2c",
+    "5f1ba04c16f5733267d1641ed347a24be407a66b923021019b10a477fc90824b",
+    "1e850d7d86d3f6bc27493670bc8e29f164096cb1e49657df2c39b4fb442e00d1",
+    "7fa68db430d22c0859f5785126b620e4fa6379c4bb4dc58a8fdb5c9792a0d1b2",
+    "dfd3f5c6063ed8c6367cfaa3668aa80df506aa864b1e155aec2b7b0a1ab3012c",
+    "a6fa3e301137d9474c8c236c49c9bc09b89758a7030bd2e2e8173e5b3dccc910",
+    "12e23e246422c9eb5a06114d850cfd0f9c198b348f4150634a95907abb532dfc",
+    "370b1655db106122df33fc4008e19933e6a5b7d174537d6e0edbfe8c4224e167",
+    "9c900479fa4de8b640fd4817744c24e996410ee7e7f45899a8363f107615b4a4",
+    "f381f357c68082d9f0b5bb2d5bb47db84f30d100f979e6bbbdc1cfbc1477fd4a",
+    "c498df78814f004369f954984e4898dbc3788cf29c605fcda2cc211fa2738356",
+    "bc227d26dbfeec3e2239052a1a5ba36e89364ef869fb01967b9db70ae7657776",
+    "8be0f02098cdf8ee764aeba6703529a0a445f7068191fb260c5cc8eae5a1b30b"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "L",
+        "Silk Road",
+        ""
+      ],
+      [
+        "L",
+        "Iran",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "S",
+        "Peach Blossom Spring",
+        ""
+      ],
+      [
+        "P",
+        "Tao Yuanming",
+        ""
+      ],
+      [
+        "P",
+        "Shi Rui",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "L",
+        "Jiangnan",
+        ""
+      ]
+    ],
+    "4": [],
+    "5": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "P",
+        "Qianlong",
+        ""
+      ]
+    ],
+    "9": [],
+    "10": [
+      [
+        "P",
+        "Liu Haichan",
+        ""
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ],
+      [
+        "C",
+        "hermit",
+        ""
+      ]
+    ],
+    "11": [],
+    "12": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1537,
+      "output": 156,
+      "cost_upper_cny": 0.004322
+    }
+  ]
+}

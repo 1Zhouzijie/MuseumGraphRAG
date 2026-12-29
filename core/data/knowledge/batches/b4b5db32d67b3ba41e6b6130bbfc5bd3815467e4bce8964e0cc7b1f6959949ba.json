@@ -1,0 +1,134 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "c60e29bb64242a4fe4e72dc0b48bc20c0589bc9548b2f114dba5db204375e654",
+    "2d1f3310bcc7e1f19506b99de81f0f73a7913e06958f14cc5b694ed8b905acb9",
+    "7e21297ea0c04b1223b1abb94f4154c982c8333c158f0d9b6617def31f886c33",
+    "aed2b7fef62c553ac9a9affccadea6f44a6704b28078fe89af5c3f5ea5178e17",
+    "5d15c0be16a54b8247c3b3511114815f3b6ec6616b05e2ebe32698f3d4a93674",
+    "ed57523f48bff05c6143da0eadecc645cd270e76972ba50be3385eae43cd8619",
+    "1f97c6c234f96c2e309718271e31b51a1935ce47daca7f0f1542da18bb16c7f7",
+    "9ad80f54ed9cb9269979f1113a3de316184aa6ab432d4607cfac29893618212b",
+    "9e3c73eec10cfa9948ab6a715c0206e1e24f95780ec72e547a730bef3a86aef3",
+    "29a79adbed24d10723234c027bbd955e9f756bd18775840345a05d97d7db039a",
+    "e615b292913c5cc35ee7b2551cafa057c022d45b33510781b53333a685a5fc0c",
+    "57dca501d6a085324e8d1cfcf3db66f5bfb29b845b13a496d22774a87a3bfc60",
+    "70d8425a0c88f43c3e26523653f6f59ddcd76dabe6abc731ee965ef5a9418015"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Tang dynasty",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Sui",
+        ""
+      ],
+      [
+        "L",
+        "Tang",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "C",
+        "Buddhist",
+        ""
+      ],
+      [
+        "C",
+        "Esoteric Buddhism",
+        ""
+      ],
+      [
+        "S",
+        "Buddha Usnisa Vijaya Dharani Sutra",
+        ""
+      ],
+      [
+        "S",
+        "Usnisa Vijaya Dharani",
+        ""
+      ]
+    ],
+    "8": [],
+    "9": [
+      [
+        "L",
+        "Northern Song",
+        ""
+      ]
+    ],
+    "10": [],
+    "11": [
+      [
+        "P",
+        "Khitan",
+        ""
+      ],
+      [
+        "P",
+        "Qidan",
+        ""
+      ],
+      [
+        "P",
+        "Jurchen",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "12": [
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Tang",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1534,
+      "output": 180,
+      "cost_upper_cny": 0.004508
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "instance": "museum-graph",
+  "database_port": 17081,
+  "http_port": 8091
+}

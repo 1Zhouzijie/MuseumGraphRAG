@@ -1,0 +1,166 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "46254e7d80718089ea06b366994b654300cdad627116c1f681888fae3e09a0e6",
+    "462d1dc91ca7b8c1f562fe68dd6a7c16c410760558b9e7e4563dccc879bf78cb",
+    "d3f44cb66c0d29f1aef380dda46ee673f0e9f1167779b83cc38f3c953147f765",
+    "a21d3c955c960373accdf1efa46bbec410a0761ecd4eddad9bbae92a310c2ef0",
+    "b6a0648f6444bad0af0b6307ba42c17a397980873a430750b480a10e101a9714",
+    "b494a42d28a0dae1b6b3d6ae6d11fa995158830071cd984b5fdc77246ee6c1a9",
+    "f0c54814384e149e56818ae7d845887b8802c865ffd6d4aedadf86b299570e52",
+    "8d87288a82b669070d9c43e23801c2f8db84e0746180764e50f1f339842c9b5b",
+    "1a83cc686d5badc55432e06881999bf55df3f440046008805c5721aacf53396f",
+    "b8a341af2e486be84e08c291abeb305033b3613dd904e2cab6dc337ca3a249d3",
+    "04e30b3d427cc397f412872180cadbd6a3f6f06ccf493ab534427f6ba1592a4c",
+    "c86bd650408bcc4a65935b4737e8d3b10af81c02afc7e8f1834a98e519944bee",
+    "3426cc34fa810bd16d8a8f76accbee1b41cb40071dd83cb955aa72f7aa7f3e0e",
+    "9624c186b20795e50c68dc082900acc23c979223ebb9d5caea7a8cbbfd6224b1",
+    "ff27bb771b445c207a4b20452b46d1200c226d22ed165b487fda3c900c45d432",
+    "cff3317b1ba9f7e261eac08634f39c5ae1c6d1087a03b570a42a882a1503fcc8"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Fu Baoshi",
+        "傅抱石"
+      ],
+      [
+        "P",
+        "Shitao",
+        "石涛"
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Fu Baoshi",
+        "傅抱石"
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Du Fu",
+        "杜甫"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Fu Baoshi",
+        "傅抱石"
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Fu Baoshi",
+        "傅抱石"
+      ],
+      [
+        "L",
+        "Mount Hua",
+        "华山"
+      ]
+    ],
+    "5": [
+      [
+        "S",
+        "Lotus Sutra",
+        "法华经"
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Manjushri",
+        "文殊"
+      ],
+      [
+        "P",
+        "Sudhana",
+        "善财"
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Shakyamuni",
+        "释迦牟尼"
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Samantabhadra",
+        "普贤"
+      ]
+    ],
+    "9": [
+      [
+        "L",
+        "Japan",
+        "日本"
+      ]
+    ],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [
+      [
+        "S",
+        "South-North Water Transfer Project",
+        "南水北调工程"
+      ],
+      [
+        "L",
+        "Yangzi River",
+        "长江"
+      ]
+    ],
+    "14": [
+      [
+        "S",
+        "Last Days of Village Wen",
+        "文村最后的日子"
+      ],
+      [
+        "C",
+        "retreat",
+        ""
+      ]
+    ],
+    "15": [
+      [
+        "P",
+        "Peng Wei",
+        "彭薇"
+      ],
+      [
+        "L",
+        "Beijing",
+        "北京"
+      ],
+      [
+        "L",
+        "Taipei",
+        "台北"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 813,
+      "output": 317,
+      "cost_upper_cny": 0.004162
+    }
+  ]
+}

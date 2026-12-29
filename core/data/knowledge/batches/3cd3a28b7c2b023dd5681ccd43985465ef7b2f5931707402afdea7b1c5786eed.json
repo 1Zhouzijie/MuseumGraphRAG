@@ -1,0 +1,214 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "cc7d849efce08adc83a5ead6e01abd16272be0b6514eb7c90068cd08a048d0a3",
+    "084f3c41b3181faaae777735527c50f174975e1749e444c8191a04f59679b68e",
+    "4d7aec617263dcc4159d635f4978b7af2d1af2bdbef038ac5112eb5fb440a0bb",
+    "5952e30c7f6701306144999b6d6c1e706b9780008a715c5f548149d8cf155733",
+    "699300423ed6db7c050e12651c32eff9a0e73cff9446d981b613a64970b24a53",
+    "141ac34679e81f2e8ad07cdfb086b4badeb05cbef0b5e7301b00016447fa6cc9",
+    "4b22ed53b58058602f2ef1a8256805b712c785b2b4d81684f3a343a2d1652b0d",
+    "23f61df3d7985f9cf6b1ce4c1305ba0afb4f7da36a6f662680beed1d402e820c",
+    "555413e39a63dff3eea139c2077eb25ab582d0a6e9b62ed17fd06c68f2162e60",
+    "23259933e20a176414ae46eb3e5dcdc642015a9caee7d18b19e9f3e0a43b4cdf",
+    "747494ac8fc4ffcb79182c0c9f2f3bf10fb3cbe23d134b45c460221b8fd6a724",
+    "c00985fbdd9f43f6fe8ccf5dddb6e7c0ba43071037f71d3456d865fc69d0729f",
+    "db1bed84b44fce363a771df57010b7f35fb2661d8171444b9f5c25c5cfde3c00",
+    "60c3d2f399b73353057e6b964b20505a0213fb3e8ceff792da0e157132de86b1",
+    "95a107157e0bbce41f5ca3ae03babe31ee393de60f9cc57a74bf21f5820b8ee7"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Ma Desheng",
+        ""
+      ],
+      [
+        "P",
+        "Ma",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ],
+      [
+        "L",
+        "Paris",
+        ""
+      ],
+      [
+        "L",
+        "Mount Tai",
+        ""
+      ],
+      [
+        "C",
+        "Buddha",
+        ""
+      ]
+    ],
+    "1": [],
+    "2": [
+      [
+        "P",
+        "Zhu Yunming",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Hong Fan",
+        ""
+      ],
+      [
+        "P",
+        "Su Shi",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Qian Huian",
+        ""
+      ],
+      [
+        "L",
+        "Shanghai",
+        ""
+      ],
+      [
+        "S",
+        "Absorb the Past, Abandon the Present",
+        ""
+      ],
+      [
+        "S",
+        "Taiping rebellion",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [
+      [
+        "P",
+        "Arnold Chang",
+        ""
+      ],
+      [
+        "P",
+        "Jackson Pollock",
+        ""
+      ],
+      [
+        "S",
+        "Number 10",
+        ""
+      ],
+      [
+        "S",
+        "Secluded Valley in the Cold Mountains",
+        ""
+      ],
+      [
+        "L",
+        "Boston",
+        ""
+      ],
+      [
+        "L",
+        "MFA Boston",
+        ""
+      ],
+      [
+        "S",
+        "Fresh Ink: Ten Takes on Chinese Tradition",
+        ""
+      ]
+    ],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [
+      [
+        "S",
+        "Yutang fugui",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "S",
+        "A Quatrain about Peonies",
+        ""
+      ],
+      [
+        "S",
+        "Mudan yi jueju",
+        ""
+      ],
+      [
+        "P",
+        "Chen Jiru",
+        ""
+      ],
+      [
+        "S",
+        "Yutang fugui",
+        ""
+      ]
+    ],
+    "12": [],
+    "13": [
+      [
+        "L",
+        "Jiangnan",
+        ""
+      ],
+      [
+        "L",
+        "Nanjing",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ],
+      [
+        "L",
+        "Huizhou",
+        ""
+      ]
+    ],
+    "14": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1641,
+      "output": 325,
+      "cost_upper_cny": 0.005882
+    }
+  ]
+}

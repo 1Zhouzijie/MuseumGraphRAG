@@ -1,0 +1,126 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "92990413c7f09aeaabb5866d21bfab97935ebfc72a9d0cf466f226e118e63d99",
+    "26d56e136f5b05085aac093a8ee1e40023a95af381fe84552e40c9cf26f31af7",
+    "fa479a308e0ac83c157eb5a302c4e125f6708a81f5dedbf6f72fcda4e769cfe9",
+    "164d74666d64fc8d185b440c37b1444f58f3e84ab19a865853551ee3a3ed1363",
+    "9269cbaa999f0742c9676df10b5ffa42b981f5de52a32a54a3a750d1a6578baf",
+    "fa2174a5df70ae2efa18ade2516179c91b59d520ea3d73b0872edbc1f0b02757",
+    "fb6b3d38aaf522440024d0137004950c4fe1dc969297347abcf1f977d9049b5d",
+    "7d91a31efd95b19b0855e4c33c3c6c0d2230ef68dd3fdcdc6401c19b591bfd59",
+    "61676bd8af58769a80ba893cd3712fd65fefed18a1f099f0b66dbab105b47fc9",
+    "ac7a35c54ff89d4b959eaed171256c40ae96227689ef3acc13129d5bf81a46ae",
+    "63622b35ebcc8d94279cae9b919c2df13efa678b0bd173dbeebe231587f1ea0a",
+    "6e8a1304eac20a189ecd3a9cb3e2f54b6d44e1bd0b0f57fe86c34c3e4bfd3d71",
+    "aed95386b91de368e582a033d762c4324c6fefd431c6e01954a61578e50d3d23",
+    "211c95f41bd4fdf22060f3786f12781bea54ba0e62650f65a86d860cc3109854",
+    "ca79cd3c987af67699afb1127994ad7e6ee4dba3cb2772e26b41381dc855f1f7"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [
+      [
+        "P",
+        "Xiangtangshan",
+        "响堂山"
+      ],
+      [
+        "L",
+        "Hebei Province",
+        "河北省"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "C",
+        "Buddhist deities"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Buddha",
+        "佛陀"
+      ],
+      [
+        "C",
+        "Buddhism"
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Zhengde emperor",
+        "正德皇帝"
+      ],
+      [
+        "C",
+        "Islam"
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Xiangtangshan",
+        "响堂山"
+      ]
+    ],
+    "6": [],
+    "7": [
+      [
+        "L",
+        "Hangzhou",
+        "杭州"
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Hangzhou",
+        "杭州"
+      ]
+    ],
+    "9": [
+      [
+        "L",
+        "Longquan",
+        "龙泉"
+      ]
+    ],
+    "10": [
+      [
+        "L",
+        "Cizhou",
+        "磁州"
+      ],
+      [
+        "L",
+        "China",
+        "中国"
+      ]
+    ],
+    "11": [],
+    "12": [],
+    "13": [
+      [
+        "L",
+        "China",
+        "中国"
+      ]
+    ],
+    "14": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1563,
+      "output": 185,
+      "cost_upper_cny": 0.004606
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "4a6ba477ba2e87978da324f01b8e3a11835021deff3ef8ced3fa26bccc4d2cbc",
+    "6828c79f0f40dc2709aa7a9833f508e8893a553f233e7ace18fb2f4d3757a9c9",
+    "22374e82570b7b00964492b03cc94caf21f02f49226676e25d3d1a7efc5a6330",
+    "2ad640e874981319368ab1e31cbdc8e7dfd2365a05aa8b44ad634741ed5cd9cd",
+    "3b223934be7c9b5022551b3f93ce95e81ab2788d2c37281d28fd618cdfb2e0a4",
+    "02c2d1c737a71c4a7be4ef4b20915fe056ca63de418609e5d606fcc51c3e486c",
+    "e8994317f3396fac61c6ac7ea918765ff0c1fdb5e3a95d07ff92862e43b2168b",
+    "ad5e122b044c7b277caee2b34bf03f5d6341c147467e2b30368ac252d1330fca",
+    "8611aba45a57caf61eb1bb0251e640fb51adffe8456bc12f7a6bd86346be0cc2",
+    "62120f66da2c99029ac96e624cf88071fe345dad14277a199802fef922b0f3a1",
+    "9abf052e25c35d018df94dd0b8ef33dd739e172d1201fbcb93f267044b2d8024",
+    "e7c6d8014a4e689083e48bd38b9043671d0b98f153aa41da935e29f1f7479a4e",
+    "0ad72785a732dd9d1d1b99af1e9654de03c2b19b53523677a1b1af1a16daf5aa",
+    "5a2799c4bb4ab854b25e38b29865df944689da61a143417b924951c063f72179"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "S",
+        "Four Beauties",
+        "四大美人"
+      ]
+    ],
+    "2": [
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "S",
+        "Four Beauties",
+        "四大美人"
+      ]
+    ],
+    "3": [
+      [
+        "L",
+        "West Lake",
+        "西湖"
+      ]
+    ],
+    "4": [
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "S",
+        "Four Beauties",
+        "四大美人"
+      ]
+    ],
+    "5": [
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "S",
+        "Four Beauties",
+        "四大美人"
+      ]
+    ],
+    "6": [
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "L",
+        "Tiger Hill",
+        "虎丘"
+      ],
+      [
+        "P",
+        "King of Wu",
+        "吴王"
+      ],
+      [
+        "S",
+        "Gusu Prints",
+        "姑苏版画"
+      ]
+    ],
+    "7": [
+      [
+        "L",
+        "Jinchang",
+        "金阊"
+      ],
+      [
+        "L",
+        "Chang Gate",
+        "阊门"
+      ],
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ]
+    ],
+    "8": [],
+    "9": [
+      [
+        "L",
+        "Yongning gong",
+        "永宁宫"
+      ],
+      [
+        "L",
+        "Southeast China",
+        "中国东南"
+      ]
+    ],
+    "10": [],
+    "11": [
+      [
+        "L",
+        "Xu Gate",
+        "胥门"
+      ],
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ]
+    ],
+    "12": [
+      [
+        "S",
+        "Drinking Wine in Autumn, Chanting Poems in Winter",
+        "秋饮冬吟"
+      ]
+    ],
+    "13": [
+      [
+        "P",
+        "Cao Cao",
+        "曹操"
+      ],
+      [
+        "S",
+        "Battle at the Red Cliffs",
+        "赤壁之战"
+      ],
+      [
+        "S",
+        "Romance of the Three Kingdoms",
+        "三国演义"
+      ],
+      [
+        "L",
+        "Yangzi River",
+        "长江"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1681,
+      "output": 309,
+      "cost_upper_cny": 0.005834
+    }
+  ]
+}

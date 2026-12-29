@@ -1,0 +1,158 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "a91ff64bd577ed6cdd873352dbff7c0249db452f3b9fa7ac41eb84f4aa830136",
+    "0badaae7009a98fb59a7da1397c2157e95b45b3529a3f6f8eb65f3b7abddd1b4",
+    "1c09e490c1eb630bb6947fbd7c7e8c0d6a588ea42c84cdff6f44a2793fab65b0",
+    "d142b571c9796bad360e59555a44e26dc77473c1af36b5698a2213e1f6756359",
+    "00b1a4c917d0b0a56f3f2382e218d71410ab5282b960dc88648129941bd17979",
+    "2b015ea57a9288324d42747b7a189cde98808366da2a2ba00879775916120234",
+    "d28e5444563be729cfe2b5d94ae643d2eb9a1eb4a836910485bb8471d639f3e5"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Du Qiong",
+        ""
+      ],
+      [
+        "P",
+        "Huang Gongwang",
+        ""
+      ],
+      [
+        "P",
+        "Wang Meng",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "L",
+        "Mt. Taibo",
+        ""
+      ],
+      [
+        "L",
+        "Zhejiang",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Xie Shichen",
+        ""
+      ],
+      [
+        "L",
+        "Sichuan Province",
+        ""
+      ],
+      [
+        "L",
+        "Yangzi River",
+        ""
+      ],
+      [
+        "L",
+        "Wu Gorge",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Choying Dorje",
+        ""
+      ],
+      [
+        "P",
+        "Tenth Karmapa",
+        ""
+      ],
+      [
+        "P",
+        "Avalokiteshvara",
+        ""
+      ],
+      [
+        "C",
+        "Tibetan Buddhism"
+      ],
+      [
+        "L",
+        "Tibet",
+        ""
+      ],
+      [
+        "L",
+        "southwestern China",
+        ""
+      ]
+    ],
+    "3": [],
+    "4": [
+      [
+        "P",
+        "Tang Yin",
+        ""
+      ],
+      [
+        "P",
+        "Li Tang",
+        ""
+      ],
+      [
+        "L",
+        "Mount Hua",
+        ""
+      ],
+      [
+        "L",
+        "Shaanxi province",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Gong Xian",
+        ""
+      ],
+      [
+        "P",
+        "Dong Yuan",
+        ""
+      ],
+      [
+        "P",
+        "Juran",
+        ""
+      ],
+      [
+        "C",
+        "Dao"
+      ]
+    ],
+    "6": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1412,
+      "output": 519,
+      "cost_upper_cny": 0.006976
+    }
+  ]
+}

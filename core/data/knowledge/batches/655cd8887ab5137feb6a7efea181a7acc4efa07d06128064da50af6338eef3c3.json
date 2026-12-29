@@ -1,0 +1,130 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "2ea434cd77a45caced5cdaaf20209178d5ef1ea854acf3a5c11f393704223b8b",
+    "ef40bbddbf60d3249925937be32cc6ae1c4e4c5f03f4e364c9839788b06a12f4",
+    "1a0cdd22fdf74eb8b2ad136f57c82498d63e81fdcdb87e379a5b482adc2fffe8",
+    "e1a138bfa735a70c419aded48e36ece35446f0b668eca0c4c46a7b4d8d89387a",
+    "7979e2b6fdc8bb046e09924ecb43417212bc3fe8730dfeaf68478dc46a56c2d1",
+    "88f20694a1eb13c9c5c6e5ae1d07dfad5aaa8ef7047b099da57b47bf6004984a",
+    "82c47c93c5c08e72e06652379700e6c8582acb1c3c1b7f37d8db9d2ac8a1efbe",
+    "d6a73c247571bbd64a0114e001ce3bf4ce492fe82765c2c125ab8233276762b9",
+    "7dc29730a3fab25394e3742bd87eb784e584012f7706b7b6c394646787f7f6a1",
+    "e548b4f831d6a16894d12d32fc78d66c985e1988dd59189a048cb5119610a098",
+    "47a4976fc11bc1079a27bd049e434c323241cfe0e17b2a07f5581aa40841ee1f",
+    "eb0f51666faff16c888a5fcc82aaef5642cf88d9b249affb1fa0ada9b12bf7d7",
+    "ead097470d78587fe5ea92827279c556af4c4385ef1b3c4029fb7e84788803a0",
+    "c37af4767286174a32f81d853f22797cbb6caaf06496d4f496d6676750e3414e",
+    "d58fb020a25bfedd2803e101ed371c5677bf90f2a02182d2a12a44552ebde273",
+    "c0b7575000f2c105b5130dc59e0989cd3d3c69668ea64141897dfd3f08beeb57"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "P",
+        "Dong Qichang",
+        ""
+      ],
+      [
+        "L",
+        "Bian Mountains",
+        ""
+      ],
+      [
+        "L",
+        "Wuxing",
+        ""
+      ],
+      [
+        "L",
+        "Lake Tai",
+        ""
+      ],
+      [
+        "L",
+        "Zhejiang",
+        ""
+      ]
+    ],
+    "2": [],
+    "3": [],
+    "4": [
+      [
+        "S",
+        "Odes of Bin",
+        ""
+      ],
+      [
+        "S",
+        "Shijing",
+        ""
+      ],
+      [
+        "S",
+        "Book of Poetry",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [
+      [
+        "P",
+        "Guanyin",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Guanyin",
+        ""
+      ]
+    ],
+    "8": [],
+    "9": [
+      [
+        "P",
+        "Tao Yuanming",
+        "陶淵明"
+      ],
+      [
+        "C",
+        "secluded life",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "Shakyamuni",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "P",
+        "Fang Congyi",
+        ""
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ]
+    ],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 808,
+      "output": 184,
+      "cost_upper_cny": 0.003088
+    }
+  ]
+}

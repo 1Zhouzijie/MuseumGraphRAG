@@ -1,0 +1,142 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "706164e0a232da424fd2a84515fbd1e38b89cbbbf49b67b0e2b39cf46d18a5f5",
+    "5133bf98674fb82c1a0d8b3209d3ee2d59ce88fd2816189f21324aedc4a93266",
+    "39b14889cafc8664b27a7251265290e81a9b34aa04e80f0a713713f7590c8cc1",
+    "b44476364dfbcdb19621df453abfe17876d6aae7e4f0675c7e1bc26644b754eb",
+    "fc9093ce9b15d7d70372b57e9c32db0be8a4ef493f7c145fbaf6c5b9ba701511",
+    "6124c8667aa218619f76a3f2ddef99853477f2908a66faded1c4aa7c89e3f10e",
+    "bbd4ad97e2502eab221cec2761261a7239d7902fb857244b01ee5939e0729333",
+    "84c74a7dc4fc42b3ee15701c66653298c5933064ec5daf968da1f28f5cef4f78",
+    "47734f297fc3f1bfe5476c361e963752da8604bb3c813925ac5b44b638804cfb",
+    "6e3cdba9792b104665a5e27a242a1700d31006d692e5f311c9328bf69ed090a6",
+    "c120b967fdcc72e1a89fcc720b4e0a3737027609eede784313693265c7247b46",
+    "74cb8184fa6fe446117addee8cbaf1bba5cd77dc7e7f3918fe4b7a1fab06c56c",
+    "061ccf26f2d64734f0a5c576cf2f6d4dee8e0c39f00de15bcb71cd0e4d68e816",
+    "84d569f9ae0f3d7dbef494df430227f0fcd7283d54be4370448d6bba73353f02",
+    "19daec7a0d466e9ce029bc4704bba5e09b70e3b2924e92af7554f9516b81aa5e",
+    "41641bcf589c1b3ee97aa321e7f3cbc66dfe362a6d298fdad0fb75b3de3f3d5f"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "P",
+        "Qu Zuochun",
+        ""
+      ],
+      [
+        "L",
+        "Guangzhou",
+        ""
+      ],
+      [
+        "L",
+        "South China",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Xu Zhonghong",
+        ""
+      ],
+      [
+        "L",
+        "Yunnan",
+        ""
+      ]
+    ],
+    "3": [],
+    "4": [
+      [
+        "P",
+        "Garland",
+        ""
+      ],
+      [
+        "P",
+        "Morgan",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "P",
+        "Liu Dan",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "8": [],
+    "9": [
+      [
+        "P",
+        "Chen",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "Chen Qi",
+        ""
+      ]
+    ],
+    "11": [],
+    "12": [
+      [
+        "L",
+        "Xuan",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Jingxian",
+        ""
+      ],
+      [
+        "L",
+        "Anhui Province",
+        ""
+      ]
+    ],
+    "13": [
+      [
+        "P",
+        "Ma",
+        ""
+      ]
+    ],
+    "14": [],
+    "15": [
+      [
+        "P",
+        "Zhu Yunming",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 788,
+      "output": 180,
+      "cost_upper_cny": 0.003016
+    }
+  ]
+}

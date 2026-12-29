@@ -1,0 +1,131 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "afa01f9852f4420c481abc85e5745eed5423c99d882c177c1b2787c38ab5749e",
+    "a2c21acd9fec771a6b28bb21dda99105022a0928a7db16ff12ccbef5fe49aff3",
+    "977853a2c09e171ab4078b368cd987ec8fb1652c259f796ef1bb49808a259473",
+    "5f96ba9f3f30554068375ea057fafd8dd11cdd82d23a16379d2094db7cac4904",
+    "f3b6a335bd71bb9aad6869f6eac56a18cde7e913692e09c7e1b3bde684eb612f",
+    "0798968d9875d7db11027b6f2304989586bbfbca4b2f7244219a20c0e9047097",
+    "cce071f4864b13822c440e26bb243c949717f802edb4fec501883070baf36257",
+    "b25052db085b724c9e13a4171ee78e7c182db09cd633b1a4f9962bce5f413c0d",
+    "c1ae627822e522860c68442c8039bc06fa160d374b3b9e74b83c1ccb64e4867d",
+    "3fc7dfa365ad306086e1d2c99a814cb77f6bce35dbb4aae69aedf63a0cb9f089",
+    "6d7380a8faa7689b35bb52006b8eaab73fab64ef32d339f52f2bf1db0c6ce54e",
+    "e0b0a9823bf4347ef1d35e63de5d5801e3be735ac3d3f0c3816c5c675bc02484",
+    "9737e43e7b6f66df56462d5659244775bcbfef6c99923cedce6ad25744a9b7fe",
+    "224cf73daefc3f1c597f9d30a3abf807ade58ab0a36eee3a364452f4a8294708",
+    "af88dc6c3a6a512a7d45155d32b43b6fead1b13bb9b5edc003a6027b13442b37",
+    "f81b0c005251b01c837245042b94b25fc9ae8937c5263f5968c360ff39eb992e"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "L",
+        "Berlin",
+        ""
+      ],
+      [
+        "L",
+        "British Museum",
+        ""
+      ]
+    ],
+    "2": [],
+    "3": [],
+    "4": [
+      [
+        "C",
+        "baimiao",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "P",
+        "Lingfei",
+        "令妃"
+      ],
+      [
+        "P",
+        "Qianlong",
+        ""
+      ],
+      [
+        "P",
+        "Emperor Jiaqing",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Liu Kuo-sung",
+        ""
+      ]
+    ],
+    "10": [],
+    "11": [
+      [
+        "P",
+        "Li Bai",
+        ""
+      ],
+      [
+        "S",
+        "Eight Immortals of the Wine Cup",
+        ""
+      ]
+    ],
+    "12": [],
+    "13": [],
+    "14": [
+      [
+        "L",
+        "Southeast China",
+        ""
+      ],
+      [
+        "L",
+        "Europe",
+        ""
+      ]
+    ],
+    "15": [
+      [
+        "L",
+        "Jingde Temple",
+        "景德寺"
+      ],
+      [
+        "L",
+        "Mount Tiantong",
+        "天童山"
+      ],
+      [
+        "L",
+        "Ningbo",
+        "寧波"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 775,
+      "output": 193,
+      "cost_upper_cny": 0.003094
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "b83a3d2ca79feca90825061325041d07ad24989abf288dbdfe74e5f1370c8016",
+    "f0648a92f66b6094697ff0d7d9057cb366286321f44ffcf8c74225c5e9d3e487",
+    "f0c68f8f7d6e08dae1af8ea66554bc912e99cff6e3ea44bad0d5aa8705e51656",
+    "d8c9dca963775983635f190a9124d36e354701b029495846716ba72fb54a6941",
+    "30c37ba5150f5423db394a1ef5c8c68bccf83858d2c0cf6865514b05498235bb",
+    "7c3692633b6a672a8342e9c8eae19dceb7296a54b91b35c4d8d0dbcf1db8e88a",
+    "ef8e1f5c619308ce24bea68e864b020af9c0e0082cd5059da81447eb9d39eb95",
+    "bf665df66c4817c156bef6234cc423888b041d7e72bff40895a6660da18dd4f7",
+    "c787ff2bbc556a523f70af1122d9dc4a9ec37461d0f0d36cbdcc7166a2348113",
+    "02d023b813d368496d54687865652f010cc3b4110ff1a8da9f20eca03e8bc96f",
+    "adc1959cdc13b7499fe383fd2761d15cf351db8a13f231d5525408fc5f418f1a",
+    "ae67643f970f1322bfaf3c8bb96a8fa7ff450f787e182a014ec715934faacd52",
+    "240fc6374d792fa7b8df2080a55d118dc641828d7277c3123d25a8adaed84e74",
+    "7aa7f9f18794bcab0e9de0412702863737c75f8874d91a044b9c519591da2b1d",
+    "7e34fc6829287bc6cebac09df30d1d4c80278b866f0a7889a09164e8c0addbdd",
+    "af3b787c2954290b00e83d2908f9b47a622464935d65cb1ca54ecb795e8aed0e"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "P",
+        "Dazhi",
+        "大智"
+      ],
+      [
+        "L",
+        "Hangzhou",
+        "杭州"
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "2": [],
+    "3": [
+      [
+        "P",
+        "Buddha",
+        ""
+      ]
+    ],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [
+      [
+        "P",
+        "Chen Wenshu",
+        "陈文述"
+      ],
+      [
+        "L",
+        "Mt. Tiantai",
+        "天台山"
+      ]
+    ],
+    "11": [
+      [
+        "P",
+        "Samantabhadra",
+        "普贤"
+      ],
+      [
+        "P",
+        "Manjusri",
+        "文殊"
+      ]
+    ],
+    "12": [
+      [
+        "P",
+        "Luo Ping",
+        "罗聘"
+      ],
+      [
+        "L",
+        "Yangzhou",
+        "扬州"
+      ]
+    ],
+    "13": [],
+    "14": [],
+    "15": [
+      [
+        "P",
+        "Zhongli Quan",
+        "钟离权"
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ],
+      [
+        "C",
+        "recluse",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 728,
+      "output": 187,
+      "cost_upper_cny": 0.002952
+    }
+  ]
+}

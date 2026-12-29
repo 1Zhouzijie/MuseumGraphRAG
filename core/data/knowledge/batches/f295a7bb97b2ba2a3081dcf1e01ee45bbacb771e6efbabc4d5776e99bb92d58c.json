@@ -1,0 +1,146 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "d35114b16b9577036ede7ece71d75a89c44ebfbd0ab7e053272351961dc3a241",
+    "48221185370de33d3b51ae1474bf7efa269d85bd90657c2000a7738ae3321bc9",
+    "51881d7aca8d018813a497954bc53b2309b7194d7cdabec75ef9bf96f3028062",
+    "a8024d8664358859ef08a5a7a5d5c803d081c93f95c4b07bf278bdb7b8a13370",
+    "97761618d1e2243663174a7022b356cfc736191f5d9407fe723743677807ec7f",
+    "e3859d44bcfcf4a77184c6d1f75c3d212e47b15b4ca04dcf6e55da5f87da253f",
+    "000395f8f6ecfe01df1220110566460cfbd14a8116133cb3e7c1945890956b88",
+    "d51e1e671761067d8a29a691d937aeabc98319a2c135de2c188417a88361928f",
+    "9d2d2fd2ce6306f94d92a464a68ddcb4f5b8cc71e372715563dcd34cbaaf40fe"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Chen",
+        ""
+      ],
+      [
+        "P",
+        "Zhang Shicheng",
+        ""
+      ],
+      [
+        "P",
+        "Zhu Yuanzhang",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "L",
+        "Nanjing",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Wen Zhengming",
+        ""
+      ],
+      [
+        "P",
+        "Jiajing emperor",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "L",
+        "Goldwater Bridge",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Zhang Xiong",
+        ""
+      ],
+      [
+        "L",
+        "Jiaxing",
+        ""
+      ],
+      [
+        "L",
+        "Zhejiang province",
+        ""
+      ],
+      [
+        "L",
+        "Shanghai",
+        ""
+      ],
+      [
+        "S",
+        "Taiping rebellion",
+        ""
+      ]
+    ],
+    "3": [],
+    "4": [
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [
+      [
+        "P",
+        "Tao Hong",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Tao Hong",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Xugu",
+        ""
+      ],
+      [
+        "L",
+        "Shanghai",
+        ""
+      ],
+      [
+        "S",
+        "Taiping rebellion",
+        ""
+      ],
+      [
+        "C",
+        "monk",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1462,
+      "output": 199,
+      "cost_upper_cny": 0.004516
+    }
+  ]
+}

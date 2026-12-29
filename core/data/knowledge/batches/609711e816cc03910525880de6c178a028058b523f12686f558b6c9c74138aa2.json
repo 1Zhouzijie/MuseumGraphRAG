@@ -1,0 +1,114 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "6a0ab83d7daa8e1582bab8c87905cc2567a9a7d9f714f002d0e0e07b14e83daa",
+    "f381d899c3f5b14575ae4cdf982dc932f7f66433ba6b1ba4596c968345a300a8",
+    "c6199eb4de63eb4d93b31b035ccb503750b6520e56e6834b455b7907a8edf9f8",
+    "cdc8d755991ca9bf9249fec0bfbc7df4f2b8459aa6556b7ab23eeeb51d62f6ad",
+    "3f0cef32b86b549a052425e21d933071b0f1e53b7f45036f30fbda1d9ae9d92a",
+    "8212d6cbdc8ee0bd7c148e4c2e50de76ebdcddb7925684b339e71778e6ed86e4",
+    "4c4fea8fcf3371019ef749a3aa153ac24c6c826dab90052cfe4a593129283c3f",
+    "219c7fda712c2d365c4105cfaefe19a4efbfcba9529181b768c8fb385737ce6e",
+    "060e82fdd2ed8ccba86301f85af73399560999eb21870db10391e4b37e5911be",
+    "cbf21a99796eaaad49062f92477815b3bf8613f6669fcf1b61353d4ccd93c2e7",
+    "82f237a240c2fae545dfa4330439913bf8f4af3a2bbae2f16e7126dab3cea4c0",
+    "4e00a506b43ed3e8d1aabb001d364685b362387d083d380c59c5531a53588c34",
+    "1b97fc102afa4a8efa0effc97732ebf990dfcd7ef37d1f00c2e31a44fcb323e5",
+    "fa771bfaad974d0524bc3fc2dadbf1f5823497ddd14c7d5801d510e701788469",
+    "96b0fa055a4539665038e7126116d002697048ee161b196c47c83632009f2c42",
+    "2e5b6b3029b9c51d729f3ff6fbea7a57c734929f7117a2082f4cbc364f013f54"
+  ],
+  "response": {
+    "0": [
+      [
+        "L",
+        "Fujian province",
+        ""
+      ],
+      [
+        "L",
+        "Jian’an",
+        ""
+      ],
+      [
+        "L",
+        "Jianyang",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "L",
+        "National Palace Museum",
+        ""
+      ],
+      [
+        "L",
+        "Taipei",
+        ""
+      ],
+      [
+        "L",
+        "Topkapi Saray",
+        ""
+      ],
+      [
+        "L",
+        "Istanbul",
+        ""
+      ]
+    ],
+    "2": [],
+    "3": [],
+    "4": [
+      [
+        "P",
+        "Yongle emperor",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "7": [],
+    "8": [],
+    "9": [
+      [
+        "L",
+        "Jizhou kiln site",
+        ""
+      ],
+      [
+        "L",
+        "Jiangxi province",
+        ""
+      ]
+    ],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [
+      [
+        "P",
+        "Shakyamuni",
+        ""
+      ]
+    ],
+    "14": [],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 796,
+      "output": 163,
+      "cost_upper_cny": 0.002896
+    }
+  ]
+}

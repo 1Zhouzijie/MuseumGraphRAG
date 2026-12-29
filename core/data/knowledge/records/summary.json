@@ -1,0 +1,69 @@
+{
+  "works": 2645,
+  "with_text": 1282,
+  "culture_missing": 1,
+  "fields": {
+    "description": 1189,
+    "did_you_know": 821
+  },
+  "unique": 1403,
+  "calls": 110,
+  "spend": 0.508124,
+  "tokens": 168796,
+  "model": [
+    "deepseek-flash"
+  ],
+  "prompt_sha256": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "mentions": 5791,
+  "nodes": 971,
+  "relations": 5620,
+  "by_kind": {
+    "concept": 6,
+    "period": 27,
+    "person": 464,
+    "place": 456,
+    "story": 18
+  },
+  "by_rel": {
+    "CATALOG_PERIOD": 2144,
+    "CATALOG_PLACE": 692,
+    "HAS_CONTEXT": 361,
+    "MENTIONS_PERSON": 820,
+    "MENTIONS_PLACE": 1571,
+    "MENTIONS_STORY": 32
+  },
+  "method": {
+    "both": 1984,
+    "deepseek": 723,
+    "rule": 2913
+  },
+  "text_method": {
+    "both": 1984,
+    "deepseek": 723,
+    "rule": 77
+  },
+  "works_linked": 2339,
+  "text_linked": 889,
+  "queue": {
+    "单词人名待消歧": 145,
+    "可能仅为年号": 10,
+    "地点范围或类型待核": 32,
+    "多值、区间或不确定归属": 171,
+    "多朝代或 Jin 音译歧义": 133,
+    "宗教形象需单列": 3,
+    "机构中的地名": 2,
+    "禅宗语境不明": 8,
+    "篇名与作品名可能混淆": 242,
+    "被更完整的同类名称覆盖": 38,
+    "证据未精确出现": 1,
+    "超出主题词表": 81,
+    "非人地专名或简写有歧义": 384
+  },
+  "files": {
+    "facts.jsonl": "92c388471552193bc920841c2d8789d9d621f96071b366a4437a390d0ab313a1",
+    "mentions.jsonl": "2317161397b83eb8a17a1a4316f244a583c0adb8be8bea14ab5d778a96563e81",
+    "predictions.jsonl": "1c997c683aebdecf0454efa9a007b54e0467f1ead80848302ca48e7068681f70",
+    "triage.jsonl": "e039cc5af1732a9ad8a85024a91f9b118bf1f6ad165cbd86d4fcdcf454ad7689"
+  },
+  "code_sha256": "ab49005be7bbc9928b1b5374e49a9c7d7514661548d9828d47e72179affdac9c"
+}

@@ -1,0 +1,208 @@
+[
+  {
+    "case": "MENTIONS_PERSON 原文证据回查",
+    "query": "MATCH (a:Artwork)-[r:MENTIONS_PERSON]->(t:TextPerson) WHERE a.id=83458 RETURN t.id,r ORDER BY t.id",
+    "columns": [
+      "id",
+      "field",
+      "surface",
+      "quote",
+      "method",
+      "start"
+    ],
+    "expected": [
+      [
+        "person:huizong",
+        "description",
+        "Huizong",
+        "The Northern Song dynasty emperor Huizong (徽宗, reigned 1100–1126) once referred to the markings as “hare’s fur.” The emperor also remarked that Jian bowls should be deep and wide to allow tea powder to be whisked sufficiently in the bowl.",
+        "both",
+        178
+      ]
+    ]
+  },
+  {
+    "case": "MENTIONS_PLACE 原文证据回查",
+    "query": "MATCH (a:Artwork)-[r:MENTIONS_PLACE]->(t:TextPlace) WHERE a.id=75573 RETURN t.id,r ORDER BY t.id",
+    "columns": [
+      "id",
+      "field",
+      "surface",
+      "quote",
+      "method",
+      "start"
+    ],
+    "expected": [
+      [
+        "place:75573:istanbul",
+        "did_you_know",
+        "Istanbul",
+        "Zhengde–marked bowls of this so-called imperial yellow type are also preserved in the National Palace Museum in Taipei and the Topkapi Saray, Istanbul, once the palace of the Ottoman sultans.",
+        "deepseek",
+        142
+      ],
+      [
+        "place:75573:topkapi saray",
+        "did_you_know",
+        "Topkapi Saray",
+        "Zhengde–marked bowls of this so-called imperial yellow type are also preserved in the National Palace Museum in Taipei and the Topkapi Saray, Istanbul, once the palace of the Ottoman sultans.",
+        "deepseek",
+        127
+      ],
+      [
+        "place:jingdezhen",
+        "description",
+        "Jingdezhen",
+        "Imperial marks were permitted to be applied only by Jingdezhen workshops affiliated with the court.",
+        "both",
+        403
+      ],
+      [
+        "place:taipei",
+        "did_you_know",
+        "Taipei",
+        "Zhengde–marked bowls of this so-called imperial yellow type are also preserved in the National Palace Museum in Taipei and the Topkapi Saray, Istanbul, once the palace of the Ottoman sultans.",
+        "both",
+        112
+      ]
+    ]
+  },
+  {
+    "case": "HAS_CONTEXT 原文证据回查",
+    "query": "MATCH (a:Artwork)-[r:HAS_CONTEXT]->(t:TextConcept) WHERE a.id=75575 RETURN t.id,r ORDER BY t.id",
+    "columns": [
+      "id",
+      "field",
+      "surface",
+      "quote",
+      "method",
+      "start"
+    ],
+    "expected": [
+      [
+        "concept:buddhism",
+        "description",
+        "Buddhist",
+        "The central motif on this jar is a mountain emerging from the sea, symbolizing Mount Sumeru in Buddhist cosmology, and representing the central axis in the universe in Daoism.",
+        "both",
+        95
+      ],
+      [
+        "concept:daoism",
+        "description",
+        "Daoism",
+        "otif on this jar is a mountain emerging from the sea, symbolizing Mount Sumeru in Buddhist cosmology, and representing the central axis in the universe in Daoism.",
+        "both",
+        168
+      ]
+    ]
+  },
+  {
+    "case": "MENTIONS_STORY 原文证据回查",
+    "query": "MATCH (a:Artwork)-[r:MENTIONS_STORY]->(t:TextStory) WHERE a.id=95096 RETURN t.id,r ORDER BY t.id",
+    "columns": [
+      "id",
+      "field",
+      "surface",
+      "quote",
+      "method",
+      "start"
+    ],
+    "expected": [
+      [
+        "story:rites of zhou",
+        "description",
+        "Rites of Zhou",
+        "The ritual text Rites of Zhou mentions the use of the cong for the worship of the earth.",
+        "both",
+        144
+      ]
+    ]
+  },
+  {
+    "case": "CATALOG_PLACE 原文证据回查",
+    "query": "MATCH (a:Artwork)-[r:CATALOG_PLACE]->(t:TextPlace) WHERE a.id=75573 RETURN t.id,r ORDER BY t.id",
+    "columns": [
+      "id",
+      "field",
+      "surface",
+      "quote",
+      "method",
+      "start"
+    ],
+    "expected": [
+      [
+        "place:jiangxi",
+        "culture[0]",
+        "Jiangxi",
+        "China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368–1644), Zhengde mark and reign (1505–21)",
+        "rule",
+        7
+      ],
+      [
+        "place:jingdezhen",
+        "culture[0]",
+        "Jingdezhen",
+        "China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368–1644), Zhengde mark and reign (1505–21)",
+        "rule",
+        25
+      ]
+    ]
+  },
+  {
+    "case": "CATALOG_PERIOD 原文证据回查",
+    "query": "MATCH (a:Artwork)-[r:CATALOG_PERIOD]->(t:TextConcept) WHERE a.id=75573 RETURN t.id,r ORDER BY t.id",
+    "columns": [
+      "id",
+      "field",
+      "surface",
+      "quote",
+      "method",
+      "start"
+    ],
+    "expected": [
+      [
+        "period:ming",
+        "culture[0]",
+        "Ming",
+        "China, Jiangxi province, Jingdezhen kilns, Ming dynasty (1368–1644), Zhengde mark and reign (1505–21)",
+        "rule",
+        43
+      ]
+    ]
+  },
+  {
+    "case": "两件作品经相同词项关联",
+    "query": "MATCH (a:Artwork)-[:MENTIONS_STORY]->(t:TextStory)<-[:MENTIONS_STORY]-(b:Artwork) WHERE a.id=137217 AND b.id<>a.id RETURN b.id AS other,t.id AS term ORDER BY other,term LIMIT 8",
+    "expected": [
+      [
+        147571,
+        "story:lotus sutra"
+      ],
+      [
+        147573,
+        "story:lotus sutra"
+      ],
+      [
+        149391,
+        "story:lotus sutra"
+      ],
+      [
+        167661,
+        "story:lotus sutra"
+      ],
+      [
+        167662,
+        "story:lotus sutra"
+      ],
+      [
+        167663,
+        "story:lotus sutra"
+      ],
+      [
+        167664,
+        "story:lotus sutra"
+      ]
+    ]
+  }
+]

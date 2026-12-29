@@ -1,0 +1,134 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "5a375711d585b77a577078e692a35d435d5bc98f927b239957f5bbba81d0fb6b",
+    "e14a32bb3f06b2b381c44f9dca375addee7d6d3e6aa17c8e8f2834dfc47a5724",
+    "5d8d0d0a54cd006eb841277f2ead32a13131b7a977d16fa7bd1a78fdfb754fe9",
+    "483d2af8444705b8ca1d48b0cae04dbf8e6987720e87d387d73d326f5129e6f2",
+    "a3803ef3cbfba659ef358483e6b4a92dcfed66ea25db2418bfa6ae07dfe4bf51",
+    "ea52a793c23dd853341d1a2a720c8f8ee358edf5bf9877a97a6e96712ce0798c",
+    "5fb38ed2a67f702e6b71f5cd5c6e0f0984a6c31740f7081e43f655d6b50eeb71",
+    "5285a2554838cbc760da236d17c8dbca6838b73d16c1d1ea4d57cf7703d2bf42",
+    "bd0dbf2b6f058e5629fe19af31a8d77a595359ce5eb3cf68f48de2061269d311",
+    "6a4306b7d16adc15d0e25bca55e9a231f80a2d4f6a7d29be9479d3878976e076"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "P",
+        "Chen Hongshou",
+        "陈洪绶"
+      ],
+      [
+        "P",
+        "Xuanwen Jun",
+        "宣文君"
+      ],
+      [
+        "C",
+        "Confucian"
+      ],
+      [
+        "S",
+        "Lady of Literary Propagation"
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Xu Jingyang",
+        "许旌阳"
+      ],
+      [
+        "P",
+        "Cui Zizhong",
+        "崔子忠"
+      ],
+      [
+        "C",
+        "Confucian"
+      ],
+      [
+        "C",
+        "Daoist"
+      ]
+    ],
+    "3": [],
+    "4": [
+      [
+        "L",
+        "Iran",
+        ""
+      ],
+      [
+        "L",
+        "Kashan",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "S",
+        "Lotus Sutra"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "P",
+        "Samantabhadra",
+        ""
+      ],
+      [
+        "P",
+        "Manjusri",
+        ""
+      ],
+      [
+        "P",
+        "Shakyamuni",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "L",
+        "Qingzhou",
+        ""
+      ],
+      [
+        "L",
+        "Shandong Province",
+        ""
+      ],
+      [
+        "L",
+        "Shanxi Province",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist"
+      ]
+    ],
+    "7": [
+      [
+        "C",
+        "literati"
+      ]
+    ],
+    "8": [],
+    "9": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1534,
+      "output": 206,
+      "cost_upper_cny": 0.004716
+    }
+  ]
+}

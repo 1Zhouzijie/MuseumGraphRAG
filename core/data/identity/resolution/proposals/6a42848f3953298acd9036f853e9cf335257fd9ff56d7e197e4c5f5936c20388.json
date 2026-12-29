@@ -1,0 +1,187 @@
+{
+ "spec": {
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "task": "name9",
+  "system": "任务是跨语言艺术人名匹配。仅依据每一对中文姓名与英文或拼音姓名判断能否互为译名。允许繁简、次序差异、传统转写和可靠别号，不要仅凭同姓、同朝代认同。用 yes、no、unknown 之一。输入没有人物编号、来源与参考答案。逐行输出 JSON {\"rows\":[[序号,\"yes|no|unknown\"]]}，不准漏行。",
+  "data": {
+   "pairs": [
+    [
+     1,
+     "吳彬",
+     "Wu Bin"
+    ],
+    [
+     2,
+     "吳炳",
+     "Wu Bing"
+    ],
+    [
+     3,
+     "吳湖帆",
+     "Wu Hufan"
+    ],
+    [
+     4,
+     "吳歷",
+     "Wu Li"
+    ],
+    [
+     5,
+     "吳讓之",
+     "Wu Rangzhi"
+    ],
+    [
+     6,
+     "蕭雲從",
+     "Xiao Yuncong"
+    ],
+    [
+     7,
+     "謝時臣",
+     "Xie Shichen"
+    ],
+    [
+     8,
+     "徐賁",
+     "Xu Ben"
+    ],
+    [
+     9,
+     "徐中宏",
+     "Xu Zhonghong"
+    ],
+    [
+     10,
+     "楊沂孫",
+     "Yang Yisun"
+    ],
+    [
+     11,
+     "姚廷美",
+     "Yao Tingmei"
+    ],
+    [
+     12,
+     "殷宏",
+     "Yin Hong"
+    ],
+    [
+     13,
+     "于彭",
+     "Yu Peng"
+    ],
+    [
+     14,
+     "禹之鼎",
+     "Yu Zhiding"
+    ],
+    [
+     15,
+     "惲壽平",
+     "Yun Shouping"
+    ],
+    [
+     16,
+     "查士標",
+     "Zha Shibiao"
+    ],
+    [
+     17,
+     "張大千",
+     "Zhang Daqian"
+    ],
+    [
+     18,
+     "張風",
+     "Zhang Feng"
+    ]
+   ]
+  },
+  "limit": 580
+ },
+ "result": {
+  "rows": [
+   [
+    1,
+    "yes"
+   ],
+   [
+    2,
+    "yes"
+   ],
+   [
+    3,
+    "yes"
+   ],
+   [
+    4,
+    "yes"
+   ],
+   [
+    5,
+    "yes"
+   ],
+   [
+    6,
+    "yes"
+   ],
+   [
+    7,
+    "yes"
+   ],
+   [
+    8,
+    "yes"
+   ],
+   [
+    9,
+    "unknown"
+   ],
+   [
+    10,
+    "yes"
+   ],
+   [
+    11,
+    "yes"
+   ],
+   [
+    12,
+    "yes"
+   ],
+   [
+    13,
+    "yes"
+   ],
+   [
+    14,
+    "yes"
+   ],
+   [
+    15,
+    "yes"
+   ],
+   [
+    16,
+    "yes"
+   ],
+   [
+    17,
+    "yes"
+   ],
+   [
+    18,
+    "yes"
+   ]
+  ]
+ },
+ "result_sha": "990329bc3ef0c865a6d15931946d06df1c69898a88b6f4a7a73a358d6aeb98fa",
+ "usage": {
+  "stage": "name9",
+  "model": "deepseek-flash",
+  "input": 323,
+  "output": 95,
+  "cost_upper_cny": 0.001406
+ }
+}

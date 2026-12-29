@@ -1,0 +1,170 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "e871c556cad6a8065d5548cee81265917dfbe9c69def8b69868cf103d499d6b4",
+    "0246834da4961c070ce0f33cb52b47a7ceb788d288dc131ab34839ce495c773e",
+    "8cef2802eeb91e6506c97a61fe7f3be6972ce636a6b32c00600898f433e5827e",
+    "fe7912e0917128c2b032427faa5e8df76e0e1c9046092752cb3a5d1ec95fa650",
+    "f03b4a1eca03458398cfdb7e98245d2978d7ee586bfd4c7a3ce6ce24c6ada9f4",
+    "e2a03e782be81fb071aa53c7505ed42c13f2f1c989f10324b4ca745842125a1e",
+    "cb52e1c8f586bd5dd9ee4941e7b2678b7b054b7aebc53ca51f55a97610a4ace5",
+    "6665a346ad66ba715152107fe1f255225941fef595f552a8306e961cfa5fec1b",
+    "d89101c41abd00b9b3c877ad4e6f98cc33c5bd97c22dc3d3276f125de34a43cd",
+    "0bf879e3fd187a05d8151364b517ee723fa207b50eda7f8eb890445a8aedc1e9"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Poetic Pattern of Song Ware",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Near East",
+        ""
+      ],
+      [
+        "L",
+        "Silk Road",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "L",
+        "Middle East",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "L",
+        "Diao bridge",
+        ""
+      ],
+      [
+        "L",
+        "Chang Gate",
+        ""
+      ]
+    ],
+    "3": [],
+    "4": [
+      [
+        "L",
+        "Mount Putuo",
+        ""
+      ],
+      [
+        "L",
+        "Shanghai",
+        ""
+      ],
+      [
+        "L",
+        "Putuo",
+        ""
+      ],
+      [
+        "L",
+        "Putuo Island",
+        ""
+      ],
+      [
+        "L",
+        "Mount Potalaka",
+        ""
+      ],
+      [
+        "L",
+        "India",
+        ""
+      ],
+      [
+        "P",
+        "Guanyin",
+        ""
+      ],
+      [
+        "P",
+        "Kangxi",
+        ""
+      ],
+      [
+        "P",
+        "Qianlong",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "S",
+        "Time Lapse",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "S",
+        "Gloves-Mission 2",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Li Yuxuan",
+        ""
+      ],
+      [
+        "L",
+        "Sichuan Academy of Fine Arts",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Li Yuxuan",
+        ""
+      ],
+      [
+        "L",
+        "Sichuan Academy of Fine Arts",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "S",
+        "Happy Fisherfolk",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1515,
+      "output": 241,
+      "cost_upper_cny": 0.004958
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "8225f1cc8928d873dc1c9dd8cb8effcb851ca0183fdffe44d775cd7e3fee26ee",
+    "fc3aba8b40202448fc2415d8a8e4b9c267d686028ac3709c0a323eecb580be45",
+    "165ed0b1d274edf04c168667f5124cfa39f8faf28a5af53977c0e931d8458cdd",
+    "7cb57818bd7b3f2813756304410a55dc395d33324c2d431bf0701de601d23c5a",
+    "8fb392eb3e2de1411a0e7122ec15035e72b571f394203232210053ee55bcc2e5",
+    "863bea7d2e6c07ff25e7838d087210e19fb47be782999f715740988e221cc1ea",
+    "f01c5273cd7d46096a0fb61b050a7dbc0325c906249890cb88c249fdebdadda6",
+    "e7d63b2a2296905a4047f60a35594df14fdb9f4a29526ce5e99c10d1cebf5328",
+    "4c0fd79278f1963b508262a3be0475eb5138fa81a537f4da5fcd5f987b156de1",
+    "1fe87eaf2be53c03007d56933bd865b49d49daf0cb15b735a481f91cef15d9af",
+    "c384270a22940857122044fb601a424c4bb19cd61e13333571e33b86b0b7acf9",
+    "930d0e3f28ec747218f214a884da81d846380e54c0c0e15eb893545dde4abe07",
+    "0b75ab9797e6e5cc2b630859cf69101a911f48a511193825486015f4e02202e5",
+    "8228b209ba3428013a986e17e81ce073a41a7979a566cae798b4536024922b66",
+    "c7a7fbbcdbeeeaf62e20b7df42cf468219be3d7ca161f31e85a7b053a8d32267",
+    "6ecccdee9b9a53ef05e442497407174f1cc229164fc56dba92f64b28caadf266"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "7": [],
+    "8": [
+      [
+        "P",
+        "Bodhidharma",
+        ""
+      ],
+      [
+        "L",
+        "Yangzi River",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Zhou Chen",
+        ""
+      ],
+      [
+        "L",
+        "Cleveland",
+        ""
+      ],
+      [
+        "L",
+        "Honolulu",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "L",
+        "Mount Huang",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "P",
+        "Maitreya",
+        ""
+      ]
+    ],
+    "12": [],
+    "13": [
+      [
+        "L",
+        "Mount Potala",
+        ""
+      ],
+      [
+        "P",
+        "Avalokiteśvara",
+        ""
+      ],
+      [
+        "P",
+        "Guanyin",
+        ""
+      ]
+    ],
+    "14": [
+      [
+        "P",
+        "Buddha",
+        ""
+      ]
+    ],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 761,
+      "output": 163,
+      "cost_upper_cny": 0.002826
+    }
+  ]
+}

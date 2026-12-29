@@ -1,0 +1,170 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "4933e1f5b808b2125b4bf056ceca2734f887c869575a526cc2c61eb7fb97d730",
+    "133750dbd74b43374c17b7d8c5fed67a643c961184a707c2f152f2f39215aacb",
+    "efabe40d329aeea3d5e7d180024057d2ac11fc57415844da1ddaab5fce496223",
+    "1606adac07213ae777b8d822455f34239577264ab92484b6a53dc48a5c7aaf05",
+    "9e25a68d9cd1b8ea15afd4e556b8e7ffeabac2fddcc3e40af76358f26fed337c",
+    "cde9f101e9a63d3bd50b2f877eac4e19872b7dea844dfb30b0f70e0c689a3740",
+    "a8be2e23af74a3dd62d4c93e04754dd506c2decc4b29633583eca37b559a1836",
+    "ece4e4717f11361df5d023e1e572de5dacc63055392a5e7dd29a0e4cb4f9f010",
+    "36fb3c0ffe100d4058b85b81cfe83c2307c75ea1bfc4d608e532ca2d60c1c759",
+    "108ee9991959c30ac5dfcf238cff33ba3c271556721763b979ce1299c6f0ca2c",
+    "c8f6a276bc7cd3e46f07877f81947c23c652f736c2519523e9a9997e3639bcfc",
+    "65d4e5c6a3f0c53b80c795347ebafbd274842a2e85ce543eb2ce44cd8da6543d",
+    "914dc826d77cda32f401a6ac6e63b61d49bfc14c67764195a305c3e8b801f9c6",
+    "c7bf9972532ed286e3e1e92ed2b5e5afd42a647b75e9d6e722b0294f5190dcdf"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Qianlong",
+        "乾隆"
+      ],
+      [
+        "L",
+        "Jingdezhen",
+        "景德镇"
+      ],
+      [
+        "L",
+        "Jiangxi province",
+        "江西省"
+      ],
+      [
+        "L",
+        "Beijing",
+        "北京"
+      ]
+    ],
+    "1": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Kangxi",
+        "康熙"
+      ]
+    ],
+    "5": [],
+    "6": [
+      [
+        "P",
+        "Kangxi emperor",
+        "康熙帝"
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Xiwangmu",
+        "西王母"
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Beijing",
+        "北京"
+      ],
+      [
+        "L",
+        "Guangzhou",
+        "广州"
+      ]
+    ],
+    "9": [
+      [
+        "L",
+        "Beijing",
+        "北京"
+      ],
+      [
+        "L",
+        "Guangzhou",
+        "广州"
+      ]
+    ],
+    "10": [],
+    "11": [],
+    "12": [
+      [
+        "S",
+        "Views of Tiger Hill",
+        ""
+      ],
+      [
+        "L",
+        "Tiger Hill",
+        "虎丘"
+      ],
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "L",
+        "Cloudy Cliff Monastery",
+        ""
+      ],
+      [
+        "P",
+        "Shen Zhou",
+        "沈周"
+      ],
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "C",
+        "retired scholar",
+        ""
+      ]
+    ],
+    "13": [
+      [
+        "P",
+        "Shitao",
+        "石涛"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1471,
+      "output": 252,
+      "cost_upper_cny": 0.004958
+    }
+  ]
+}

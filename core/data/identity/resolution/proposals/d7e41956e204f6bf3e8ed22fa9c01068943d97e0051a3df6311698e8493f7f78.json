@@ -1,0 +1,160 @@
+{
+ "spec": {
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "task": "name9",
+  "system": "任务是跨语言艺术人名匹配。仅依据每一对中文姓名与英文或拼音姓名判断能否互为译名。允许繁简、次序差异、传统转写和可靠别号，不要仅凭同姓、同朝代认同。用 yes、no、unknown 之一。输入没有人物编号、来源与参考答案。逐行输出 JSON {\"rows\":[[序号,\"yes|no|unknown\"]]}，不准漏行。",
+  "data": {
+   "pairs": [
+    [
+     1,
+     "張菊",
+     "Zhang Ju"
+    ],
+    [
+     2,
+     "張熊",
+     "Zhang Xiong"
+    ],
+    [
+     3,
+     "張月壺",
+     "Zhang Yuehu"
+    ],
+    [
+     4,
+     "趙孟頫",
+     "Zhao Mengfu"
+    ],
+    [
+     5,
+     "趙麒",
+     "Zhao Qi"
+    ],
+    [
+     6,
+     "趙雍",
+     "Zhao Yong"
+    ],
+    [
+     7,
+     "趙衷",
+     "Zhao Zhong"
+    ],
+    [
+     8,
+     "鄭慕康",
+     "Zheng Mukang"
+    ],
+    [
+     9,
+     "中峰明本",
+     "Zhongfeng Mingben"
+    ],
+    [
+     10,
+     "周臣",
+     "Zhou Chen"
+    ],
+    [
+     11,
+     "周文矩",
+     "Zhou Wenju"
+    ],
+    [
+     12,
+     "朱碧山",
+     "Zhu Bishan"
+    ],
+    [
+     13,
+     "朱梅邨",
+     "Zhu Meicun"
+    ],
+    [
+     14,
+     "祝允明",
+     "Zhu Yunming"
+    ],
+    [
+     15,
+     "鄒喆",
+     "Zou Zhe"
+    ]
+   ]
+  },
+  "limit": 580
+ },
+ "result": {
+  "rows": [
+   [
+    1,
+    "unknown"
+   ],
+   [
+    2,
+    "yes"
+   ],
+   [
+    3,
+    "unknown"
+   ],
+   [
+    4,
+    "yes"
+   ],
+   [
+    5,
+    "unknown"
+   ],
+   [
+    6,
+    "yes"
+   ],
+   [
+    7,
+    "unknown"
+   ],
+   [
+    8,
+    "yes"
+   ],
+   [
+    9,
+    "yes"
+   ],
+   [
+    10,
+    "yes"
+   ],
+   [
+    11,
+    "yes"
+   ],
+   [
+    12,
+    "yes"
+   ],
+   [
+    13,
+    "yes"
+   ],
+   [
+    14,
+    "yes"
+   ],
+   [
+    15,
+    "yes"
+   ]
+  ]
+ },
+ "result_sha": "52204eff342589cea179cf2d93f5b67b5a63dd41be6853b26ccded68ff0c9eb2",
+ "usage": {
+  "stage": "name9",
+  "model": "deepseek-flash",
+  "input": 296,
+  "output": 80,
+  "cost_upper_cny": 0.001232
+ }
+}

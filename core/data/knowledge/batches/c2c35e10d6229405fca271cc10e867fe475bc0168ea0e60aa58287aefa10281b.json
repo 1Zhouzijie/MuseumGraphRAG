@@ -1,0 +1,201 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "7be761e2035c8fc9fe788f047574878b20facbd733b3fc81138457e1a1c65e3f",
+    "405c9d20874a5efb484dbe3589319d5739b8efbf2606e78a1b8fd31b03281563",
+    "0b70d4904f52e2dbce82c1cbe34d10bb4c3f9a1ee0c6300c68a5b19edf1f640d",
+    "07224642acf9b78262c816365869736ea13ea1b306cb36840697d11ade072480",
+    "43cfed6e5e78026e7d6ebf6c0130be8ef8cb6fb40a788412b2122e2588c15896",
+    "f89750086a2a4b7b71eed47886673a60348c545ab815ffdcf36508126c4a4dd3",
+    "4700bedb6f09f8f7d6a8bb052e147f75248f90ff036b7bf1e4876abc59037388",
+    "471f5e07786a529b51ee938248bad9af2153b8e3b781616a812c48f90c2f5ed3",
+    "b22806d7fc0d082f9fbf7e3a9b55a7dde99469000e3b8b6c3e96872f7f589fc1",
+    "1b1d7777cbde24e96f9fd369d38f7e38558871467d1dad2e22da87a1b049573a",
+    "458184954cfcd2f44fdd51f503e552789b8aab5241db8bf4ec15272f4c0e3334"
+  ],
+  "response": {
+    "0": [
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ]
+    ],
+    "1": [
+      [
+        "C",
+        "literati’s"
+      ],
+      [
+        "S",
+        "“Nine Songs”"
+      ],
+      [
+        "L",
+        "Chu"
+      ]
+    ],
+    "2": [
+      [
+        "L",
+        "Tang"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Zhong Kui"
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Juran"
+      ],
+      [
+        "L",
+        "Southern Tang"
+      ],
+      [
+        "L",
+        "Nanjing"
+      ],
+      [
+        "P",
+        "Dong Yuan"
+      ],
+      [
+        "L",
+        "Jiangnan"
+      ],
+      [
+        "L",
+        "Kaifeng"
+      ],
+      [
+        "L",
+        "Northern Song"
+      ],
+      [
+        "L",
+        "Northern Song"
+      ]
+    ],
+    "5": [
+      [
+        "L",
+        "Jiangnan"
+      ],
+      [
+        "P",
+        "Wu Bin"
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Dong Qichang"
+      ],
+      [
+        "C",
+        "literati"
+      ],
+      [
+        "P",
+        "Huang Gongwang"
+      ],
+      [
+        "S",
+        "Autumn Day"
+      ],
+      [
+        "P",
+        "Dong Qichang"
+      ],
+      [
+        "P",
+        "Dong Yuan"
+      ],
+      [
+        "S",
+        "Xiao and Xiang Rivers"
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Ren Renfa"
+      ],
+      [
+        "P",
+        "Zhao Mengfu"
+      ],
+      [
+        "P",
+        "Zhao Mengfu"
+      ],
+      [
+        "P",
+        "Li Gonglin"
+      ],
+      [
+        "L",
+        "Tang"
+      ],
+      [
+        "L",
+        "Tang"
+      ],
+      [
+        "P",
+        "Han Gan"
+      ]
+    ],
+    "8": [
+      [
+        "C",
+        "literati"
+      ],
+      [
+        "P",
+        "Cheng Zhengkui"
+      ],
+      [
+        "S",
+        "“Dream Journey”"
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Tao Qian"
+      ],
+      [
+        "L",
+        "Xiuneisi"
+      ],
+      [
+        "L",
+        "Xuanhe"
+      ]
+    ],
+    "10": [
+      [
+        "L",
+        "Song"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1489,
+      "output": 299,
+      "cost_upper_cny": 0.00537
+    }
+  ]
+}

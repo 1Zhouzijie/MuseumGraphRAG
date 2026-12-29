@@ -1,0 +1,154 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "01461f5fd49ba4caae94c78d8dc1be759f991515b1d207f3fa37f70acca3d814",
+    "0d715d47d7001c1533cb58070ccdbce2d497e2727d4c337c4adf18d902ba6c19",
+    "9c8b9e928bf147013067c5ba6a013ae3c29197fc6cc46d5b61a530e5c1d885ab",
+    "950dca225591dd1e4d291fe0ef988030c9519eee33cfca9689c6d2bf924d904e",
+    "7c9cf7e9dd5c6e5fdb2f160ba364cc30f2ff1cc507502849da1f5047444e2b0a",
+    "dbc38f945df28b36660dc08c738615f1a8c3d4cc7df90c98d5d7338b31d75409",
+    "e66f8ad440f57eb47e4bd1b5fa11b71af3a45ac38e2c3ad3ff2e2783d840aeda",
+    "a590cb08eec096ba5a927bf000dd7fdf829fc068c10329824b3a5de329a98796",
+    "033f9e133231edc05908b21a4e5e0b8bbd0400c64527db16a23b31f1dfb0a0b6",
+    "fb71502b955d16d5f2b2652406b56f8450e059513ea68b9312739afbec45a282"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Khitan",
+        ""
+      ],
+      [
+        "P",
+        "Qidan",
+        ""
+      ],
+      [
+        "P",
+        "Jurchen",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Guanyin",
+        ""
+      ],
+      [
+        "P",
+        "Avalokitesvara",
+        ""
+      ],
+      [
+        "P",
+        "Bodhisattava of Compassion",
+        ""
+      ],
+      [
+        "C",
+        "Buddhists",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Xuanwu",
+        ""
+      ],
+      [
+        "P",
+        "Buddha",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Xuanwu",
+        ""
+      ],
+      [
+        "P",
+        "Buddha",
+        ""
+      ],
+      [
+        "C",
+        "Buddhism",
+        ""
+      ]
+    ],
+    "4": [],
+    "5": [
+      [
+        "P",
+        "Buddha",
+        ""
+      ],
+      [
+        "L",
+        "Stonegate Cave to Heaven",
+        ""
+      ],
+      [
+        "L",
+        "shimen dongtian",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "lohan",
+        ""
+      ]
+    ],
+    "7": [],
+    "8": [
+      [
+        "L",
+        "Liangzhu",
+        ""
+      ],
+      [
+        "L",
+        "East China",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "L",
+        "Silk Road",
+        ""
+      ],
+      [
+        "L",
+        "Asia",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1592,
+      "output": 213,
+      "cost_upper_cny": 0.004888
+    }
+  ]
+}

@@ -1,0 +1,2912 @@
+[
+  {
+    "task": "C_trace",
+    "scene": "C",
+    "anchors": [
+      152551
+    ],
+    "groups": [
+      152551
+    ],
+    "variant": 4,
+    "clues": {
+      "152551": [
+        "题名",
+        "Birds on a Peach Branch"
+      ]
+    },
+    "layer": "受控组合",
+    "id": "H001",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              152551
+            ],
+            "1985.367"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              152551
+            ],
+            "Album leaf; ink and light color on silk"
+          ],
+          [
+            "year",
+            [
+              152551
+            ],
+            "1100s"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "semantic",
+    "scene": "E",
+    "anchors": [
+      148682
+    ],
+    "groups": [
+      148682
+    ],
+    "variant": 1,
+    "clues": {
+      "148682": [
+        "意译",
+        "这尊菩萨手捧不死药瓶，掌心向外示人勿惧，是慈悲救度众生的化身，静立于佛堂中，传递无畏与希望"
+      ]
+    },
+    "layer": "中文意译",
+    "id": "H002",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              148682
+            ],
+            "1976.14"
+          ],
+          [
+            "medium",
+            [
+              148682
+            ],
+            "gilt bronze"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_return",
+    "scene": "C",
+    "anchors": [
+      120465,
+      120166
+    ],
+    "groups": [
+      120465,
+      120166
+    ],
+    "variant": 0,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H003",
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              120465
+            ],
+            "Print"
+          ],
+          [
+            "type",
+            [
+              120166
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              120465
+            ],
+            "color woodblock print"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              120166
+            ],
+            "1661–1722"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_check",
+    "scene": "E",
+    "anchors": [
+      117432
+    ],
+    "groups": [
+      117432
+    ],
+    "variant": 2,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H004",
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              117432
+            ],
+            [
+              2,
+              1,
+              false
+            ]
+          ],
+          [
+            "type",
+            [
+              117432
+            ],
+            "Lacquer"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_both",
+    "scene": "F",
+    "anchors": [
+      135329,
+      130120
+    ],
+    "groups": [
+      135329,
+      130120
+    ],
+    "variant": 1,
+    "clues": {
+      "135329": [
+        "题名",
+        "Figure of a Warrior in Leather Armor"
+      ],
+      "130120": [
+        "题名",
+        "Rectangular Wine Cup (Zun) with Dragon"
+      ]
+    },
+    "layer": "受控组合",
+    "id": "H005",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              135329
+            ],
+            "1958.335"
+          ],
+          [
+            "number",
+            [
+              130120
+            ],
+            "1952.500"
+          ],
+          [
+            "same",
+            [
+              135329,
+              130120
+            ],
+            [
+              "Sculpture",
+              "Jade",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_return",
+    "scene": "C",
+    "anchors": [
+      95079,
+      125692
+    ],
+    "groups": [
+      95079,
+      125692
+    ],
+    "variant": 1,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H006",
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              95079
+            ],
+            "Painting"
+          ],
+          [
+            "type",
+            [
+              125692
+            ],
+            "Miscellaneous"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              125692
+            ],
+            "wood, jade and silver decoration"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              95079
+            ],
+            "1644–1911"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "semantic",
+    "scene": "F",
+    "anchors": [
+      284744
+    ],
+    "groups": [
+      284744
+    ],
+    "variant": 2,
+    "clues": {
+      "284744": [
+        "意译",
+        "元代瓷罐带把手，罐身有凸起纹路，釉色深褐如漆，造型古朴，曾盛装器物，如今罕见珍贵"
+      ]
+    },
+    "layer": "中文意译",
+    "id": "H007",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              284744
+            ],
+            "2017.18"
+          ],
+          [
+            "year",
+            [
+              284744
+            ],
+            "1271–1368"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_return",
+    "scene": "C",
+    "anchors": [
+      113112,
+      135016
+    ],
+    "groups": [
+      113112,
+      135016
+    ],
+    "variant": 5,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H008",
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              113112
+            ],
+            "Print"
+          ],
+          [
+            "type",
+            [
+              135016
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              135016
+            ],
+            "glazed stoneware"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              113112
+            ],
+            "1625"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_trace",
+    "scene": "C",
+    "anchors": [
+      134103
+    ],
+    "groups": [
+      134103
+    ],
+    "variant": 5,
+    "clues": {
+      "134103": [
+        "别题",
+        "Tripod: Ting"
+      ]
+    },
+    "layer": "受控组合",
+    "id": "H009",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              134103
+            ],
+            "1956.606"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              134103
+            ],
+            "Ceramic"
+          ],
+          [
+            "medium",
+            [
+              134103
+            ],
+            "porcelain"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_guard",
+    "scene": "F",
+    "anchors": [
+      130108,
+      158996
+    ],
+    "groups": [
+      130108,
+      158996
+    ],
+    "variant": 2,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H010",
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              130108,
+              158996
+            ],
+            [
+              "Jade",
+              "Ceramic",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_compare",
+    "scene": "E",
+    "anchors": [
+      125729,
+      120168
+    ],
+    "groups": [
+      125729,
+      120168
+    ],
+    "variant": 5,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H011",
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              125729
+            ],
+            "1900s"
+          ],
+          [
+            "year",
+            [
+              120168
+            ],
+            "19th Century"
+          ],
+          [
+            "before",
+            [
+              125729,
+              120168
+            ],
+            [
+              [
+                1900,
+                1947
+              ],
+              [
+                1800,
+                1900
+              ],
+              "overlap"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_compare",
+    "scene": "E",
+    "anchors": [
+      121918,
+      97954
+    ],
+    "groups": [
+      121918,
+      97954
+    ],
+    "variant": 1,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H012",
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              121918
+            ],
+            "19th Century"
+          ],
+          [
+            "year",
+            [
+              97954
+            ],
+            "1271–1368"
+          ],
+          [
+            "before",
+            [
+              121918,
+              97954
+            ],
+            [
+              [
+                1800,
+                1900
+              ],
+              [
+                1271,
+                1368
+              ],
+              "no"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "semantic",
+    "scene": "C",
+    "anchors": [
+      125712
+    ],
+    "groups": [
+      125712
+    ],
+    "variant": 0,
+    "clues": {
+      "125712": [
+        "意译",
+        "那条镶着贵重金属扣的腰带，曾属于地位显赫的男子，是身份与品味的象征，佩戴时彰显尊贵气度"
+      ]
+    },
+    "layer": "中文意译",
+    "id": "H013",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              125712
+            ],
+            "1947.609"
+          ],
+          [
+            "type",
+            [
+              125712
+            ],
+            "Jewelry"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "semantic",
+    "scene": "E",
+    "anchors": [
+      124055
+    ],
+    "groups": [
+      124055
+    ],
+    "variant": 7,
+    "clues": {
+      "124055": [
+        "意译",
+        "这件青铜酒器有三道纹饰带，颈圈是凤凰，盖足是几何龙纹，倒置盖成杯，颈边有圆柱形提手，曾用于宴会或祭祀时盛酒"
+      ]
+    },
+    "layer": "中文意译",
+    "id": "H014",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              124055
+            ],
+            "1944.61"
+          ],
+          [
+            "medium",
+            [
+              124055
+            ],
+            "bronze"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_both",
+    "scene": "F",
+    "anchors": [
+      144948,
+      130493
+    ],
+    "groups": [
+      144948,
+      130493
+    ],
+    "variant": 4,
+    "clues": {
+      "144948": [
+        "题名",
+        "Ornament - Wheel"
+      ],
+      "130493": [
+        "题名",
+        "Bird in Flight"
+      ]
+    },
+    "layer": "受控组合",
+    "id": "H015",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              144948
+            ],
+            "1970.147"
+          ],
+          [
+            "number",
+            [
+              130493
+            ],
+            "1953.243"
+          ],
+          [
+            "same",
+            [
+              144948,
+              130493
+            ],
+            [
+              "Jade",
+              "Jade",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_route",
+    "scene": "F",
+    "anchors": [
+      123574,
+      146067
+    ],
+    "groups": [
+      123574,
+      146067
+    ],
+    "variant": 4,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H016",
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              123574,
+              146067
+            ],
+            0
+          ]
+        ],
+        "refusal": true
+      }
+    ]
+  },
+  {
+    "task": "C_slots",
+    "scene": "C",
+    "anchors": [
+      123587,
+      160452
+    ],
+    "groups": [
+      123587,
+      160452
+    ],
+    "variant": 3,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H017",
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              123587
+            ],
+            "1662–1722"
+          ],
+          [
+            "year",
+            [
+              160452
+            ],
+            "c. 1690"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              123587
+            ],
+            "porcelain"
+          ],
+          [
+            "type",
+            [
+              160452
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_trace",
+    "scene": "C",
+    "anchors": [
+      119618
+    ],
+    "groups": [
+      119618
+    ],
+    "variant": 2,
+    "clues": {
+      "119618": [
+        "流传",
+        "Wells Objects of Art, Inc"
+      ]
+    },
+    "layer": "受控组合",
+    "id": "H018",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              119618
+            ],
+            "1940.47"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              119618
+            ],
+            "Sculpture"
+          ],
+          [
+            "medium",
+            [
+              119618
+            ],
+            "earthenware with polychrome glaze"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_both",
+    "scene": "F",
+    "anchors": [
+      101724,
+      120184
+    ],
+    "groups": [
+      101724,
+      120184
+    ],
+    "variant": 3,
+    "clues": {
+      "101724": [
+        "题名",
+        "Snuff Bottle - Double"
+      ],
+      "120184": [
+        "题名",
+        "Five-color Bowl"
+      ]
+    },
+    "layer": "受控组合",
+    "id": "H019",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              101724
+            ],
+            "1920.430"
+          ],
+          [
+            "number",
+            [
+              120184
+            ],
+            "1940.954"
+          ],
+          [
+            "same",
+            [
+              101724,
+              120184
+            ],
+            [
+              "Glass",
+              "Ceramic",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_check",
+    "scene": "E",
+    "anchors": [
+      117454
+    ],
+    "groups": [
+      117454
+    ],
+    "variant": 5,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H020",
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              117454
+            ],
+            [
+              2,
+              1,
+              false
+            ]
+          ],
+          [
+            "type",
+            [
+              117454
+            ],
+            "Sculpture"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_both",
+    "scene": "F",
+    "anchors": [
+      157591,
+      159195
+    ],
+    "groups": [
+      157591,
+      159195
+    ],
+    "variant": 0,
+    "clues": {
+      "157591": [
+        "趣闻",
+        "which makes the mirror brittle"
+      ],
+      "159195": [
+        "题名",
+        "Lobed Mirror with Shaluo Tree"
+      ]
+    },
+    "layer": "受控组合",
+    "id": "H021",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              157591
+            ],
+            "1995.11"
+          ],
+          [
+            "number",
+            [
+              159195
+            ],
+            "1995.380"
+          ],
+          [
+            "same",
+            [
+              157591,
+              159195
+            ],
+            [
+              "Metalwork",
+              "Metalwork",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_guard",
+    "scene": "F",
+    "anchors": [
+      125681,
+      121204
+    ],
+    "groups": [
+      125681,
+      121204
+    ],
+    "variant": 3,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H022",
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              125681,
+              121204
+            ],
+            [
+              "Miscellaneous",
+              "Miscellaneous",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_route",
+    "scene": "F",
+    "anchors": [
+      159072,
+      159080
+    ],
+    "groups": [
+      159072,
+      159080
+    ],
+    "variant": 2,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H023",
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              159072,
+              159080
+            ],
+            2
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "semantic",
+    "scene": "E",
+    "anchors": [
+      140151
+    ],
+    "groups": [
+      140151
+    ],
+    "variant": 4,
+    "clues": {
+      "140151": [
+        "意译",
+        "这尊坐佛头顶叶形光圈，三尊无光圈佛像象征过去现在未来，也似阿弥陀佛救度众生往生西方极乐世界"
+      ]
+    },
+    "layer": "中文意译",
+    "id": "H024",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              140151
+            ],
+            "1964.152"
+          ],
+          [
+            "medium",
+            [
+              140151
+            ],
+            "limestone with traces of polychromy"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_trace",
+    "scene": "C",
+    "anchors": [
+      140220
+    ],
+    "groups": [
+      140220
+    ],
+    "variant": 1,
+    "clues": {
+      "140220": [
+        "题名",
+        "Bowl with Orchids"
+      ]
+    },
+    "layer": "受控组合",
+    "id": "H025",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              140220
+            ],
+            "1964.208"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              140220
+            ],
+            "porcelain with famille rose overglaze enamel decoration"
+          ],
+          [
+            "year",
+            [
+              140220
+            ],
+            "1736–1795"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_check",
+    "scene": "E",
+    "anchors": [
+      118083
+    ],
+    "groups": [
+      118083
+    ],
+    "variant": 0,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H026",
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              118083
+            ],
+            [
+              1,
+              1,
+              true
+            ]
+          ],
+          [
+            "type",
+            [
+              118083
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_field",
+    "scene": "E",
+    "anchors": [
+      95071
+    ],
+    "groups": [
+      95071
+    ],
+    "variant": 5,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H027",
+    "expected": [
+      {
+        "values": [
+          [
+            "matches",
+            [
+              95071
+            ],
+            [
+              "Gilt-bronze",
+              false
+            ]
+          ],
+          [
+            "medium",
+            [
+              95071
+            ],
+            "bronze"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_slots",
+    "scene": "C",
+    "anchors": [
+      121298,
+      120164
+    ],
+    "groups": [
+      121298,
+      120164
+    ],
+    "variant": 5,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H028",
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              121298
+            ],
+            "500–300 BCE"
+          ],
+          [
+            "year",
+            [
+              120164
+            ],
+            "1661–1722"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              121298
+            ],
+            "bronze inlaid with gold and silver"
+          ],
+          [
+            "type",
+            [
+              120164
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_return",
+    "scene": "C",
+    "anchors": [
+      121940,
+      120159
+    ],
+    "groups": [
+      121940,
+      120159
+    ],
+    "variant": 4,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H029",
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              121940
+            ],
+            "Miscellaneous"
+          ],
+          [
+            "type",
+            [
+              120159
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              121940
+            ],
+            "ink cake"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              120159
+            ],
+            "1661–1722"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "semantic",
+    "scene": "C",
+    "anchors": [
+      147053
+    ],
+    "groups": [
+      147053
+    ],
+    "variant": 3,
+    "clues": {
+      "147053": [
+        "意译",
+        "十二生肖陪葬，象征轮回宇宙，每只动物都承载着占卜命运与死后世界的秩序，是古人对生死宇宙的深刻理解"
+      ]
+    },
+    "layer": "中文意译",
+    "id": "H030",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              147053
+            ],
+            "1972.76"
+          ],
+          [
+            "type",
+            [
+              147053
+            ],
+            "Sculpture"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "semantic",
+    "scene": "C",
+    "anchors": [
+      122378
+    ],
+    "groups": [
+      122378
+    ],
+    "variant": 6,
+    "clues": {
+      "122378": [
+        "意译",
+        "这件瓷器釉色如桃花绽放，美得醉人，仿佛把自然的每一处柔美都凝固在器物上，让人一眼难忘"
+      ]
+    },
+    "layer": "中文意译",
+    "id": "H031",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              122378
+            ],
+            "1942.668"
+          ],
+          [
+            "type",
+            [
+              122378
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_compare",
+    "scene": "E",
+    "anchors": [
+      159116,
+      125734
+    ],
+    "groups": [
+      159116,
+      125734
+    ],
+    "variant": 4,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H032",
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              159116
+            ],
+            "late 300s BCE–50 CE"
+          ],
+          [
+            "year",
+            [
+              125734
+            ],
+            "1900s"
+          ],
+          [
+            "before",
+            [
+              159116,
+              125734
+            ],
+            [
+              [
+                -206,
+                8
+              ],
+              [
+                1900,
+                1947
+              ],
+              "yes"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_guard",
+    "scene": "F",
+    "anchors": [
+      120169,
+      95091
+    ],
+    "groups": [
+      120169,
+      95091
+    ],
+    "variant": 5,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H033",
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              120169,
+              95091
+            ],
+            [
+              "Ceramic",
+              "Sculpture",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_guard",
+    "scene": "F",
+    "anchors": [
+      123624,
+      125633
+    ],
+    "groups": [
+      123624,
+      125633
+    ],
+    "variant": 4,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H034",
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              123624,
+              125633
+            ],
+            [
+              "Ceramic",
+              "Jewelry",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_route",
+    "scene": "F",
+    "anchors": [
+      123586,
+      130111
+    ],
+    "groups": [
+      123586,
+      130111
+    ],
+    "variant": 5,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H035",
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              123586,
+              130111
+            ],
+            4
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_slots",
+    "scene": "C",
+    "anchors": [
+      120466,
+      159164
+    ],
+    "groups": [
+      120466,
+      159164
+    ],
+    "variant": 4,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H036",
+    "expected": [
+      {
+        "values": [
+          [
+            "medium",
+            [
+              120466
+            ],
+            "color woodblock print"
+          ],
+          [
+            "medium",
+            [
+              159164
+            ],
+            "bronze"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              120466
+            ],
+            "Print"
+          ],
+          [
+            "year",
+            [
+              159164
+            ],
+            "early 600s–early 900s"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_slots",
+    "scene": "C",
+    "anchors": [
+      125739,
+      103645
+    ],
+    "groups": [
+      125739,
+      103645
+    ],
+    "variant": 2,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H037",
+    "expected": [
+      {
+        "values": [
+          [
+            "medium",
+            [
+              125739
+            ],
+            "gilt brass, engraved and set with semiprecious stones"
+          ],
+          [
+            "medium",
+            [
+              103645
+            ],
+            "glass"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              125739
+            ],
+            "Jewelry"
+          ],
+          [
+            "year",
+            [
+              103645
+            ],
+            "1800s"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_compare",
+    "scene": "E",
+    "anchors": [
+      130085,
+      132008
+    ],
+    "groups": [
+      130085,
+      132008
+    ],
+    "variant": 0,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H038",
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              130085
+            ],
+            "1600s or earlier"
+          ],
+          [
+            "year",
+            [
+              132008
+            ],
+            "1662–1722"
+          ],
+          [
+            "before",
+            [
+              130085,
+              132008
+            ],
+            [
+              [
+                1500,
+                1699
+              ],
+              [
+                1662,
+                1722
+              ],
+              "overlap"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_check",
+    "scene": "E",
+    "anchors": [
+      140204
+    ],
+    "groups": [
+      140204
+    ],
+    "variant": 3,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H039",
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              140204
+            ],
+            [
+              1,
+              1,
+              true
+            ]
+          ],
+          [
+            "type",
+            [
+              140204
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_field",
+    "scene": "E",
+    "anchors": [
+      113108
+    ],
+    "groups": [
+      113108
+    ],
+    "variant": 4,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H040",
+    "expected": [
+      {
+        "values": [
+          [
+            "matches",
+            [
+              113108
+            ],
+            [
+              "color woodblock print",
+              true
+            ]
+          ],
+          [
+            "medium",
+            [
+              113108
+            ],
+            "color woodblock print"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_slots",
+    "scene": "C",
+    "anchors": [
+      120180,
+      120459
+    ],
+    "groups": [
+      120180,
+      120459
+    ],
+    "variant": 0,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H041",
+    "expected": [
+      {
+        "values": [
+          [
+            "medium",
+            [
+              120180
+            ],
+            "porcelain"
+          ],
+          [
+            "medium",
+            [
+              120459
+            ],
+            "color woodblock print"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "type",
+            [
+              120180
+            ],
+            "Ceramic"
+          ],
+          [
+            "year",
+            [
+              120459
+            ],
+            "1368–1644"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_trace",
+    "scene": "C",
+    "anchors": [
+      140186
+    ],
+    "groups": [
+      140186
+    ],
+    "variant": 0,
+    "clues": {
+      "140186": [
+        "题名",
+        "Dish with Two Dragons in Relief: Longquan Ware"
+      ]
+    },
+    "layer": "受控组合",
+    "id": "H042",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              140186
+            ],
+            "1964.183"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              140186
+            ],
+            "14th Century"
+          ],
+          [
+            "type",
+            [
+              140186
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_route",
+    "scene": "F",
+    "anchors": [
+      123575,
+      139823
+    ],
+    "groups": [
+      123575,
+      139823
+    ],
+    "variant": 1,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H043",
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              123575,
+              139823
+            ],
+            0
+          ]
+        ],
+        "refusal": true
+      }
+    ]
+  },
+  {
+    "task": "F_route",
+    "scene": "F",
+    "anchors": [
+      133292,
+      140436
+    ],
+    "groups": [
+      133292,
+      140436
+    ],
+    "variant": 3,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H044",
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              133292,
+              140436
+            ],
+            4
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_field",
+    "scene": "E",
+    "anchors": [
+      125709
+    ],
+    "groups": [
+      125709
+    ],
+    "variant": 2,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H045",
+    "expected": [
+      {
+        "values": [
+          [
+            "matches",
+            [
+              125709
+            ],
+            [
+              "brass gilt wire work set with rose quartz and jade",
+              true
+            ]
+          ],
+          [
+            "medium",
+            [
+              125709
+            ],
+            "brass gilt wire work set with rose quartz and jade"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_trace",
+    "scene": "C",
+    "anchors": [
+      98652
+    ],
+    "groups": [
+      98652
+    ],
+    "variant": 3,
+    "clues": {
+      "98652": [
+        "题名",
+        "Erxian (Two-Stringed Chinese Fiddle)"
+      ]
+    },
+    "layer": "受控组合",
+    "id": "H046",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              98652
+            ],
+            "1918.351"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              98652
+            ],
+            "1800s"
+          ],
+          [
+            "type",
+            [
+              98652
+            ],
+            "Musical Instrument"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_field",
+    "scene": "E",
+    "anchors": [
+      113111
+    ],
+    "groups": [
+      113111
+    ],
+    "variant": 0,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H047",
+    "expected": [
+      {
+        "values": [
+          [
+            "matches",
+            [
+              113111
+            ],
+            [
+              "color woodblock print",
+              true
+            ]
+          ],
+          [
+            "medium",
+            [
+              113111
+            ],
+            "color woodblock print"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_compare",
+    "scene": "E",
+    "anchors": [
+      121692,
+      101667
+    ],
+    "groups": [
+      121692,
+      101667
+    ],
+    "variant": 2,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H048",
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              121692
+            ],
+            "1800s"
+          ],
+          [
+            "year",
+            [
+              101667
+            ],
+            "1723–35"
+          ],
+          [
+            "before",
+            [
+              121692,
+              101667
+            ],
+            [
+              [
+                1800,
+                1899
+              ],
+              [
+                1723,
+                1735
+              ],
+              "no"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_slots",
+    "scene": "C",
+    "anchors": [
+      125685,
+      129223
+    ],
+    "groups": [
+      125685,
+      129223
+    ],
+    "variant": 1,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H049",
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              125685
+            ],
+            "1800s"
+          ],
+          [
+            "year",
+            [
+              129223
+            ],
+            "202 BCE–9 CE"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              125685
+            ],
+            "imitation tortoise-shell, ivory and jade"
+          ],
+          [
+            "type",
+            [
+              129223
+            ],
+            "Metalwork"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "semantic",
+    "scene": "F",
+    "anchors": [
+      117940
+    ],
+    "groups": [
+      117940
+    ],
+    "variant": 5,
+    "clues": {
+      "117940": [
+        "意译",
+        "这件鼓架上鸟踩蛇图案独特，黑底红黄漆绘，还带蓝绿颜料痕迹，造型纤细似为象征而非实用"
+      ]
+    },
+    "layer": "中文意译",
+    "id": "H050",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              117940
+            ],
+            "1938.9"
+          ],
+          [
+            "year",
+            [
+              117940
+            ],
+            "475–221 BCE"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_field",
+    "scene": "E",
+    "anchors": [
+      95068
+    ],
+    "groups": [
+      95068
+    ],
+    "variant": 3,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H051",
+    "expected": [
+      {
+        "values": [
+          [
+            "matches",
+            [
+              95068
+            ],
+            [
+              "Gilt-bronze",
+              false
+            ]
+          ],
+          [
+            "medium",
+            [
+              95068
+            ],
+            "bronze with silver inlay in lacquer"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "semantic",
+    "scene": "F",
+    "anchors": [
+      154097
+    ],
+    "groups": [
+      154097
+    ],
+    "variant": 8,
+    "clues": {
+      "154097": [
+        "意译",
+        "这件陶罐像一座多层塔楼，满是人物动物鸟儿，是为亡者灵魂召唤回家的安身之所，内常放谷物作引路之物"
+      ]
+    },
+    "layer": "中文意译",
+    "id": "H052",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              154097
+            ],
+            "1988.21"
+          ],
+          [
+            "year",
+            [
+              154097
+            ],
+            "late 200s CE"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_check",
+    "scene": "E",
+    "anchors": [
+      94843
+    ],
+    "groups": [
+      94843
+    ],
+    "variant": 4,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H053",
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              94843
+            ],
+            [
+              1,
+              null,
+              null
+            ]
+          ],
+          [
+            "type",
+            [
+              94843
+            ],
+            "Jewelry"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_guard",
+    "scene": "F",
+    "anchors": [
+      105407,
+      95074
+    ],
+    "groups": [
+      105407,
+      95074
+    ],
+    "variant": 0,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H054",
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              105407,
+              95074
+            ],
+            [
+              "Ceramic",
+              "Metalwork",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_field",
+    "scene": "E",
+    "anchors": [
+      94609
+    ],
+    "groups": [
+      94609
+    ],
+    "variant": 1,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H055",
+    "expected": [
+      {
+        "values": [
+          [
+            "matches",
+            [
+              94609
+            ],
+            [
+              "Gilt-bronze",
+              false
+            ]
+          ],
+          [
+            "medium",
+            [
+              94609
+            ],
+            "hanging scroll; ink and slight color on paper"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_return",
+    "scene": "C",
+    "anchors": [
+      131792,
+      134754
+    ],
+    "groups": [
+      131792,
+      134754
+    ],
+    "variant": 3,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H056",
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              131792
+            ],
+            "Ceramic"
+          ],
+          [
+            "type",
+            [
+              134754
+            ],
+            "Ceramic"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              134754
+            ],
+            "porcelain"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              131792
+            ],
+            "1662–1722"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_compare",
+    "scene": "E",
+    "anchors": [
+      130110,
+      125715
+    ],
+    "groups": [
+      130110,
+      125715
+    ],
+    "variant": 3,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H057",
+    "expected": [
+      {
+        "values": [
+          [
+            "year",
+            [
+              130110
+            ],
+            "1100–1000 BCE"
+          ],
+          [
+            "year",
+            [
+              125715
+            ],
+            "1900s"
+          ],
+          [
+            "before",
+            [
+              130110,
+              125715
+            ],
+            [
+              [
+                -1100,
+                -900
+              ],
+              [
+                1900,
+                1947
+              ],
+              "yes"
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_route",
+    "scene": "F",
+    "anchors": [
+      111508,
+      130636
+    ],
+    "groups": [
+      111508,
+      130636
+    ],
+    "variant": 0,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H058",
+    "expected": [
+      {
+        "values": [
+          [
+            "bridge",
+            [
+              111508,
+              130636
+            ],
+            4
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_both",
+    "scene": "F",
+    "anchors": [
+      94606,
+      173760
+    ],
+    "groups": [
+      94606,
+      173760
+    ],
+    "variant": 2,
+    "clues": {
+      "94606": [
+        "题名",
+        "Han Yige"
+      ],
+      "173760": [
+        "题名",
+        "Plants and Insects"
+      ]
+    },
+    "layer": "受控组合",
+    "id": "H059",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              94606
+            ],
+            "1915.111"
+          ],
+          [
+            "number",
+            [
+              173760
+            ],
+            "1915.711"
+          ],
+          [
+            "same",
+            [
+              94606,
+              173760
+            ],
+            [
+              "Painting",
+              "Painting",
+              true
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_guard",
+    "scene": "F",
+    "anchors": [
+      130067,
+      120155
+    ],
+    "groups": [
+      130067,
+      120155
+    ],
+    "variant": 1,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H060",
+    "expected": [
+      {
+        "values": [
+          [
+            "same",
+            [
+              130067,
+              120155
+            ],
+            [
+              "Miscellaneous",
+              "Ceramic",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "C_return",
+    "scene": "C",
+    "anchors": [
+      95070,
+      94602
+    ],
+    "groups": [
+      95070,
+      94602
+    ],
+    "variant": 2,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H061",
+    "expected": [
+      {
+        "values": [
+          [
+            "type",
+            [
+              95070
+            ],
+            "Metalwork"
+          ],
+          [
+            "type",
+            [
+              94602
+            ],
+            "Painting"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "medium",
+            [
+              95070
+            ],
+            "bronze"
+          ]
+        ],
+        "refusal": false
+      },
+      {
+        "values": [
+          [
+            "year",
+            [
+              94602
+            ],
+            "1644–1911"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "E_check",
+    "scene": "E",
+    "anchors": [
+      130069
+    ],
+    "groups": [
+      130069
+    ],
+    "variant": 1,
+    "clues": {},
+    "layer": "受控组合",
+    "id": "H062",
+    "expected": [
+      {
+        "values": [
+          [
+            "count",
+            [
+              130069
+            ],
+            [
+              1,
+              null,
+              null
+            ]
+          ],
+          [
+            "type",
+            [
+              130069
+            ],
+            "Miscellaneous"
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  },
+  {
+    "task": "F_both",
+    "scene": "F",
+    "anchors": [
+      123578,
+      130104
+    ],
+    "groups": [
+      123578,
+      130104
+    ],
+    "variant": 5,
+    "clues": {
+      "123578": [
+        "别题",
+        "Bottle-shaped Vase Ovoid Body, Tall Wide Neck"
+      ],
+      "130104": [
+        "题名",
+        "Chüeh (Ornament)"
+      ]
+    },
+    "layer": "受控组合",
+    "id": "H063",
+    "expected": [
+      {
+        "values": [
+          [
+            "number",
+            [
+              123578
+            ],
+            "1944.158"
+          ],
+          [
+            "number",
+            [
+              130104
+            ],
+            "1952.487"
+          ],
+          [
+            "same",
+            [
+              123578,
+              130104
+            ],
+            [
+              "Ceramic",
+              "Jade",
+              false
+            ]
+          ]
+        ],
+        "refusal": false
+      }
+    ]
+  }
+]

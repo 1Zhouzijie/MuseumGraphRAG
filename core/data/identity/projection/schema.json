@@ -1,0 +1,218 @@
+{
+ "schema": [
+  {
+   "label": "WorkRef",
+   "type": "VERTEX",
+   "properties": [
+    {
+     "name": "artid",
+     "type": "INT64"
+    },
+    {
+     "name": "accession",
+     "type": "STRING"
+    }
+   ],
+   "primary": "artid"
+  },
+  {
+   "label": "TextAnchor",
+   "type": "VERTEX",
+   "properties": [
+    {
+     "name": "uid",
+     "type": "STRING"
+    },
+    {
+     "name": "canonical",
+     "type": "STRING"
+    },
+    {
+     "name": "term",
+     "type": "STRING"
+    },
+    {
+     "name": "kind",
+     "type": "STRING"
+    }
+   ],
+   "primary": "uid"
+  },
+  {
+   "label": "EntityGroup",
+   "type": "VERTEX",
+   "properties": [
+    {
+     "name": "uid",
+     "type": "STRING"
+    },
+    {
+     "name": "title",
+     "type": "STRING"
+    },
+    {
+     "name": "kind",
+     "type": "STRING"
+    }
+   ],
+   "primary": "uid"
+  },
+  {
+   "label": "AuthorityName",
+   "type": "VERTEX",
+   "properties": [
+    {
+     "name": "cid",
+     "type": "INT64"
+    },
+    {
+     "name": "zh",
+     "type": "STRING"
+    },
+    {
+     "name": "english",
+     "type": "STRING"
+    }
+   ],
+   "primary": "cid"
+  },
+  {
+   "label": "HAS_MENTION",
+   "type": "EDGE",
+   "properties": [
+    {
+     "name": "origin",
+     "type": "STRING"
+    },
+    {
+     "name": "surface",
+     "type": "STRING"
+    }
+   ],
+   "constraints": [
+    [
+     "WorkRef",
+     "TextAnchor"
+    ]
+   ]
+  },
+  {
+   "label": "GROUP_MEMBER",
+   "type": "EDGE",
+   "properties": [
+    {
+     "name": "basis",
+     "type": "STRING"
+    }
+   ],
+   "constraints": [
+    [
+     "TextAnchor",
+     "EntityGroup"
+    ]
+   ]
+  },
+  {
+   "label": "IDENTITY_LEAD",
+   "type": "EDGE",
+   "properties": [
+    {
+     "name": "basis",
+     "type": "STRING"
+    }
+   ],
+   "constraints": [
+    [
+     "TextAnchor",
+     "AuthorityName"
+    ]
+   ]
+  }
+ ],
+ "files": [
+  {
+   "label": "WorkRef",
+   "path": "graph/WorkRef.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "artid",
+    "accession"
+   ]
+  },
+  {
+   "label": "TextAnchor",
+   "path": "graph/TextAnchor.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "uid",
+    "canonical",
+    "term",
+    "kind"
+   ]
+  },
+  {
+   "label": "EntityGroup",
+   "path": "graph/EntityGroup.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "uid",
+    "title",
+    "kind"
+   ]
+  },
+  {
+   "label": "AuthorityName",
+   "path": "graph/AuthorityName.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "cid",
+    "zh",
+    "english"
+   ]
+  },
+  {
+   "label": "HAS_MENTION",
+   "path": "graph/HAS_MENTION.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "SRC_ID",
+    "DST_ID",
+    "origin",
+    "surface"
+   ],
+   "SRC_ID": "WorkRef",
+   "DST_ID": "TextAnchor"
+  },
+  {
+   "label": "GROUP_MEMBER",
+   "path": "graph/GROUP_MEMBER.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "SRC_ID",
+    "DST_ID",
+    "basis"
+   ],
+   "SRC_ID": "TextAnchor",
+   "DST_ID": "EntityGroup"
+  },
+  {
+   "label": "IDENTITY_LEAD",
+   "path": "graph/IDENTITY_LEAD.csv",
+   "format": "CSV",
+   "header": 1,
+   "columns": [
+    "SRC_ID",
+    "DST_ID",
+    "basis"
+   ],
+   "SRC_ID": "TextAnchor",
+   "DST_ID": "AuthorityName"
+  }
+ ]
+}

@@ -1,0 +1,722 @@
+{
+  "schema": [
+    {
+      "label": "Artwork",
+      "type": "VERTEX",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "INT64"
+        },
+        {
+          "name": "accession_number",
+          "type": "STRING",
+          "index": true
+        },
+        {
+          "name": "title",
+          "type": "STRING",
+          "index": true
+        },
+        {
+          "name": "title_original",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "title_simplified",
+          "type": "STRING",
+          "optional": true,
+          "index": true
+        },
+        {
+          "name": "record_type",
+          "type": "STRING"
+        },
+        {
+          "name": "cover_accession_number",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "creation_date",
+          "type": "STRING"
+        },
+        {
+          "name": "year_start",
+          "type": "INT32"
+        },
+        {
+          "name": "year_end",
+          "type": "INT32"
+        },
+        {
+          "name": "culture",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "measurements",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "tombstone",
+          "type": "STRING"
+        },
+        {
+          "name": "description",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "period_review",
+          "type": "BOOL"
+        },
+        {
+          "name": "url",
+          "type": "STRING"
+        },
+        {
+          "name": "updated_at",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "Creator",
+      "type": "VERTEX",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "INT64"
+        },
+        {
+          "name": "name",
+          "type": "STRING",
+          "index": true
+        },
+        {
+          "name": "name_original",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "name_simplified",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "description",
+          "type": "STRING"
+        },
+        {
+          "name": "birth_year",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "death_year",
+          "type": "STRING",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "label": "Exhibition",
+      "type": "VERTEX",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "INT64"
+        },
+        {
+          "name": "title",
+          "type": "STRING",
+          "index": true
+        },
+        {
+          "name": "opening_date",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "ObjectType",
+      "type": "VERTEX",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "STRING"
+        },
+        {
+          "name": "name",
+          "type": "STRING"
+        },
+        {
+          "name": "name_zh",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "Technique",
+      "type": "VERTEX",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "STRING"
+        },
+        {
+          "name": "name",
+          "type": "STRING"
+        },
+        {
+          "name": "tags",
+          "type": "STRING",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "label": "Collection",
+      "type": "VERTEX",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "STRING"
+        },
+        {
+          "name": "name",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "TitleAlias",
+      "type": "VERTEX",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "STRING"
+        },
+        {
+          "name": "name",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "HistoryMention",
+      "type": "VERTEX",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "STRING"
+        },
+        {
+          "name": "text",
+          "type": "STRING"
+        },
+        {
+          "name": "date_value",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "title",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "venue",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "year",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "year_basis",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "tour_risk",
+          "type": "STRING"
+        },
+        {
+          "name": "date_conflict",
+          "type": "STRING"
+        },
+        {
+          "name": "status",
+          "type": "STRING"
+        },
+        {
+          "name": "reason",
+          "type": "STRING"
+        },
+        {
+          "name": "rule",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "VenueName",
+      "type": "VERTEX",
+      "primary": "id",
+      "properties": [
+        {
+          "name": "id",
+          "type": "STRING"
+        },
+        {
+          "name": "name",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "CREDITS_CREATOR",
+      "type": "EDGE",
+      "constraints": [
+        [
+          "Artwork",
+          "Creator"
+        ]
+      ],
+      "properties": [
+        {
+          "name": "source_path",
+          "type": "STRING"
+        },
+        {
+          "name": "role",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "qualifier",
+          "type": "STRING",
+          "optional": true
+        },
+        {
+          "name": "extent",
+          "type": "STRING",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "label": "EXHIBITED_IN",
+      "type": "EDGE",
+      "constraints": [
+        [
+          "Artwork",
+          "Exhibition"
+        ]
+      ],
+      "properties": [
+        {
+          "name": "source_path",
+          "type": "STRING"
+        },
+        {
+          "name": "description",
+          "type": "STRING",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "label": "HAS_TYPE",
+      "type": "EDGE",
+      "constraints": [
+        [
+          "Artwork",
+          "ObjectType"
+        ]
+      ],
+      "properties": [
+        {
+          "name": "source_path",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "USES_TECHNIQUE",
+      "type": "EDGE",
+      "constraints": [
+        [
+          "Artwork",
+          "Technique"
+        ]
+      ],
+      "properties": [
+        {
+          "name": "source_path",
+          "type": "STRING"
+        },
+        {
+          "name": "raw_term",
+          "type": "STRING"
+        },
+        {
+          "name": "fusion_rule",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "IN_COLLECTION",
+      "type": "EDGE",
+      "constraints": [
+        [
+          "Artwork",
+          "Collection"
+        ]
+      ],
+      "properties": [
+        {
+          "name": "source_path",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "PART_OF",
+      "type": "EDGE",
+      "constraints": [
+        [
+          "Artwork",
+          "Artwork"
+        ]
+      ],
+      "properties": [
+        {
+          "name": "source_path",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "HAS_ALIAS",
+      "type": "EDGE",
+      "constraints": [
+        [
+          "Artwork",
+          "TitleAlias"
+        ]
+      ],
+      "properties": [
+        {
+          "name": "source_path",
+          "type": "STRING"
+        },
+        {
+          "name": "raw_title",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "HAS_HISTORY",
+      "type": "EDGE",
+      "constraints": [
+        [
+          "Artwork",
+          "HistoryMention"
+        ]
+      ],
+      "properties": [
+        {
+          "name": "source_path",
+          "type": "STRING"
+        }
+      ]
+    },
+    {
+      "label": "NAMES_VENUE",
+      "type": "EDGE",
+      "constraints": [
+        [
+          "HistoryMention",
+          "VenueName"
+        ]
+      ],
+      "properties": [
+        {
+          "name": "source_path",
+          "type": "STRING"
+        },
+        {
+          "name": "raw_venue",
+          "type": "STRING"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "graph/vertices/Artwork.csv",
+      "label": "Artwork",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "accession_number",
+        "title",
+        "title_original",
+        "title_simplified",
+        "record_type",
+        "cover_accession_number",
+        "creation_date",
+        "year_start",
+        "year_end",
+        "culture",
+        "measurements",
+        "tombstone",
+        "description",
+        "period_review",
+        "url",
+        "updated_at"
+      ]
+    },
+    {
+      "path": "graph/vertices/Creator.csv",
+      "label": "Creator",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name",
+        "name_original",
+        "name_simplified",
+        "description",
+        "birth_year",
+        "death_year"
+      ]
+    },
+    {
+      "path": "graph/vertices/Exhibition.csv",
+      "label": "Exhibition",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "title",
+        "opening_date"
+      ]
+    },
+    {
+      "path": "graph/vertices/ObjectType.csv",
+      "label": "ObjectType",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name",
+        "name_zh"
+      ]
+    },
+    {
+      "path": "graph/vertices/Technique.csv",
+      "label": "Technique",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name",
+        "tags"
+      ]
+    },
+    {
+      "path": "graph/vertices/Collection.csv",
+      "label": "Collection",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name"
+      ]
+    },
+    {
+      "path": "graph/vertices/TitleAlias.csv",
+      "label": "TitleAlias",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name"
+      ]
+    },
+    {
+      "path": "graph/vertices/HistoryMention.csv",
+      "label": "HistoryMention",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "text",
+        "date_value",
+        "title",
+        "venue",
+        "year",
+        "year_basis",
+        "tour_risk",
+        "date_conflict",
+        "status",
+        "reason",
+        "rule"
+      ]
+    },
+    {
+      "path": "graph/vertices/VenueName.csv",
+      "label": "VenueName",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name"
+      ]
+    },
+    {
+      "path": "graph/edges/CREDITS_CREATOR.csv",
+      "label": "CREDITS_CREATOR",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "Creator",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path",
+        "role",
+        "qualifier",
+        "extent"
+      ]
+    },
+    {
+      "path": "graph/edges/EXHIBITED_IN.csv",
+      "label": "EXHIBITED_IN",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "Exhibition",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path",
+        "description"
+      ]
+    },
+    {
+      "path": "graph/edges/HAS_TYPE.csv",
+      "label": "HAS_TYPE",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "ObjectType",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path"
+      ]
+    },
+    {
+      "path": "graph/edges/USES_TECHNIQUE.csv",
+      "label": "USES_TECHNIQUE",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "Technique",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path",
+        "raw_term",
+        "fusion_rule"
+      ]
+    },
+    {
+      "path": "graph/edges/IN_COLLECTION.csv",
+      "label": "IN_COLLECTION",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "Collection",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path"
+      ]
+    },
+    {
+      "path": "graph/edges/PART_OF.csv",
+      "label": "PART_OF",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "Artwork",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path"
+      ]
+    },
+    {
+      "path": "graph/edges/HAS_ALIAS.csv",
+      "label": "HAS_ALIAS",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "TitleAlias",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path",
+        "raw_title"
+      ]
+    },
+    {
+      "path": "graph/edges/HAS_HISTORY.csv",
+      "label": "HAS_HISTORY",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "HistoryMention",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path"
+      ]
+    },
+    {
+      "path": "graph/edges/NAMES_VENUE.csv",
+      "label": "NAMES_VENUE",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "HistoryMention",
+      "DST_ID": "VenueName",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path",
+        "raw_venue"
+      ]
+    }
+  ]
+}

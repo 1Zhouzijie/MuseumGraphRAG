@@ -1,0 +1,155 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "d69308890de8dd3c11ace170ec538a36e8246661c12c7933503d3d67e79d41dd",
+    "9367022dff1c29fa3ee9c127b4364b1e1cd17b1d680a1144029f2b239ba14160",
+    "80398c2315192f29f78fa42e9177855a7dbeb5ee7ff4b5f45fe1841f66bd0bce",
+    "1a37d47c3744c5c60550e7c2e6fb3658bf4c3c546ed514b163dd5a4170f719e2",
+    "287a3c9584853b07d05e388ebfce179351d0583b016f85d4847e2c92b2cf6088",
+    "535aaf31b4250ce3441f675c96f539917953e760e5bc8d68618adf2890c44062",
+    "2abe4640cc0a16ee128d925abca956b9fba6223d334f028188763e5a357c19d4",
+    "7ddfd97e4af8d0540853bcdef0f46764e32e94266caf425b2a39f3f5ca44325c",
+    "da27d9b8e823ecfc8fcac1d7db59cbeaf98f0f8897ef26ca40e28c0e8154e770",
+    "1744342f909eda98d29b57dc6b8d46ccf66ff15bda328f4a4b9cf59970343a4a",
+    "f3d865ebf63b83a8caf0e6567e1fa884c6938b33aded964161843fffec5084d6",
+    "097cf2ae0771268268c622a84acc0074c7add9df617299fff36b8321d8f82fe9",
+    "7ede00cb0056c65b8860183f6d0cf8939abac0f7d3b223052ff53733ed5e7ab0",
+    "a813bdbd4635fe4b0f3f27eeb09a4dbbafa6bfbfceb258fe0e15a0a61509571a",
+    "161905556918368894152d8578ab18e635a60a086b7d251c069b1ce4a29ce7b4",
+    "573e00a0ddc14329619c77c8eddf81e9c5d4c7a1cfd8ed24d80eaaf439445cfc"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [
+      [
+        "P",
+        "Fachang Muqi",
+        ""
+      ],
+      [
+        "C",
+        "Chan"
+      ],
+      [
+        "C",
+        "Zen"
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Fachang Muqi",
+        ""
+      ],
+      [
+        "C",
+        "Chan"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Fachang Muqi",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ]
+    ],
+    "6": [],
+    "7": [
+      [
+        "P",
+        "Ma Lin",
+        ""
+      ],
+      [
+        "P",
+        "Ma Yuan",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Lizong",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Mei Qing",
+        ""
+      ],
+      [
+        "L",
+        "Huangshan",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "Mei Qing",
+        ""
+      ],
+      [
+        "L",
+        "Huangshan",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "P",
+        "Mei Qing",
+        ""
+      ],
+      [
+        "L",
+        "Huangshan",
+        ""
+      ],
+      [
+        "L",
+        "黃山"
+      ],
+      [
+        "L",
+        "Mt. Huang"
+      ],
+      [
+        "L",
+        "Yellow Mountain"
+      ]
+    ],
+    "12": [
+      [
+        "L",
+        "Europe",
+        ""
+      ]
+    ],
+    "13": [],
+    "14": [],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 751,
+      "output": 209,
+      "cost_upper_cny": 0.003174
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "bfc117f7203f6b86be89213650c1d67bb56f6133c3383ee81b6b18bd83e456df",
+    "0475ba7e6ba1f188fb89aa0292707df65e7cda24a5b224764bf3d3066a4cec14",
+    "1c473d527be65dc46b1a3c083b727bfa348c8f52c84554ac863681c9ef5efaff",
+    "a98a8a8ff4fe508cbd27bf9dee35163b7d58501f6223a07bb20ec503b86ffe80",
+    "837056580ffadb9c73adb14e49efa459eb5b781185c5da9ba1ebc4fb8d560a63",
+    "c85c11f6a2b65839c29cf6fc825082df7cec0c9ad82e58e02d7da3d1f2071dba",
+    "7051af7946793f47f2004e633ddb3ee5789fc36d154a043dbe3122a8037286ff",
+    "868ea19a8b057214ba2ada97a3af285a9745c60da99ea6da7702ce0d9147d654",
+    "b5632e5ab79d069363100546c9ffb6ac1e57a07b2833c2d6af0ea97195c628c7",
+    "8eefc2fd4cb13bea58e56d9ebf4e6f2251b76208d1ab650bbb8fe7cc03300b37",
+    "0925b0c085884edb02061edb5099ab150fdb40f2b3a4fd019e61e4758b319669",
+    "d6928e8b441bcd573a3da56f435ae457f2df2a15e8fb90c88f0013ececab8b11"
+  ],
+  "response": {
+    "0": [
+      [
+        "L",
+        "Jiangxi province",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Yangzi delta",
+        ""
+      ],
+      [
+        "L",
+        "Nanjing",
+        ""
+      ],
+      [
+        "L",
+        "Shanghai",
+        ""
+      ],
+      [
+        "L",
+        "Changzhou",
+        ""
+      ],
+      [
+        "L",
+        "Taizhou",
+        ""
+      ],
+      [
+        "L",
+        "Anhui province",
+        ""
+      ],
+      [
+        "L",
+        "Korea",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "C",
+        "Confucian",
+        ""
+      ],
+      [
+        "S",
+        "Seventh Month",
+        ""
+      ],
+      [
+        "S",
+        "Odes of Bin",
+        ""
+      ],
+      [
+        "S",
+        "Shijing",
+        ""
+      ],
+      [
+        "S",
+        "Book of Poetry",
+        ""
+      ],
+      [
+        "P",
+        "Gaozong",
+        ""
+      ],
+      [
+        "L",
+        "Yangzi delta",
+        ""
+      ],
+      [
+        "C",
+        "Confucian",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Puxian",
+        ""
+      ],
+      [
+        "P",
+        "Samantabhadra",
+        ""
+      ],
+      [
+        "P",
+        "Wenshu",
+        ""
+      ],
+      [
+        "P",
+        "Manjusri",
+        ""
+      ],
+      [
+        "L",
+        "Liao",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Mrgasirsa",
+        ""
+      ],
+      [
+        "P",
+        "Vasistha",
+        ""
+      ],
+      [
+        "L",
+        "Mogao grottoes",
+        ""
+      ],
+      [
+        "L",
+        "Dunhuang",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Yongzheng",
+        ""
+      ],
+      [
+        "P",
+        "Yongzheng emperor",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "P",
+        "Guanyin",
+        ""
+      ],
+      [
+        "C",
+        "Buddhism",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ],
+      [
+        "P",
+        "Amitabha",
+        ""
+      ]
+    ],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [
+      [
+        "P",
+        "Tao Yuanming",
+        ""
+      ],
+      [
+        "S",
+        "Return Home",
+        ""
+      ],
+      [
+        "S",
+        "歸去來辭",
+        ""
+      ],
+      [
+        "S",
+        "Gui qu lai ci",
+        ""
+      ],
+      [
+        "P",
+        "Tao",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1470,
+      "output": 356,
+      "cost_upper_cny": 0.005788
+    }
+  ]
+}

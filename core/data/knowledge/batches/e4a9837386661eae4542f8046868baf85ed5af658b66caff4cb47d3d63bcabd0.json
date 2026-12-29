@@ -1,0 +1,216 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "19265806a47b3abddf0ecdd80cfb6a1613b42f14922aca2c01574f684c82a23c",
+    "b83ba626765c02cd2933cfcd75a0ddf48d9dfc673abf2ff43d6f79effc23c151",
+    "48b5bc5d55090778210047a7a3072e8bc6c909d6567e2690270d4802b6a0d9e2",
+    "236a4fc5c0cebc493ad79752faa34968a94944d7a2f36257542b6c874fc8e744",
+    "2fe45b31a311b29d8aafb769798d6caf3d9e41c996ca22eaeaeea3da93e3f3c1",
+    "3b159d4187321f8dc4940a3b4727890bc007792771405666851de16527ae1859",
+    "462dbb50b40fdf7a80b41fe9f8c071a3f0e37ab68b8405137b45c5ac2fff46b9",
+    "4532126a6a1aafd1410fec13dbb44d2d2e4a924584ccf85cb33bed310320e033",
+    "469fd08d8d1bb35484072bcb569abd62cf1af28961e8f8b8ad4869c0be981c83",
+    "ed9c91605d9ace60cef6032aab6be196127336b1674cea3e1d719266a9e32b44",
+    "0a411c71f0e97bdfc4d96f41a5da51eb606e5b7f3da67326962d7f7826c6a902",
+    "d9033e182ad28c4a86ba15b53b6e5f3cf619bbcf8c44da3d4efa5e28c4cb939d",
+    "cb293c9dc0961ba121ac03c1f5f5c0869f7fbc1cad721b5bb4c7e814c8830bcd",
+    "97632989dacfc9b88a63558f013bff5286685f97652519595827a31fb165bb38",
+    "f2dd04febbb92b6e15475faf24f964e9b40bd3c536813714bbbe22fae61f273e",
+    "c48a833ef6a911cd5c7d8a5f3a7da3e6e33cf8dd3dd66e93692caf3fff0ac47d"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Hong Fan",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Tao Yuanming",
+        ""
+      ],
+      [
+        "S",
+        "Peach Blossom Spring",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Wang Fangyu",
+        ""
+      ]
+    ],
+    "3": [],
+    "4": [
+      [
+        "L",
+        "Jiangnan",
+        ""
+      ],
+      [
+        "L",
+        "Nanjing",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ],
+      [
+        "L",
+        "Huizhou",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "L",
+        "Suzhou",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "L",
+        "Esterházy Palace",
+        ""
+      ],
+      [
+        "L",
+        "Eisenstadt",
+        ""
+      ],
+      [
+        "L",
+        "Austria",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "P",
+        "Shen Zhou",
+        ""
+      ],
+      [
+        "L",
+        "Tiger Hill",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Jiangnan",
+        ""
+      ],
+      [
+        "L",
+        "Nanjing",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ],
+      [
+        "L",
+        "Huizhou",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Ding",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "Lu Xun",
+        ""
+      ],
+      [
+        "P",
+        "Käthe Kollwitz",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "P",
+        "Lu Xun",
+        ""
+      ]
+    ],
+    "12": [
+      [
+        "L",
+        "Yan’an",
+        ""
+      ],
+      [
+        "L",
+        "Shaanxi",
+        ""
+      ],
+      [
+        "L",
+        "North China",
+        ""
+      ]
+    ],
+    "13": [],
+    "14": [],
+    "15": [
+      [
+        "P",
+        "Wang Qi",
+        ""
+      ],
+      [
+        "L",
+        "Yan’an",
+        ""
+      ],
+      [
+        "L",
+        "Beijing Central Academy of Art",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 928,
+      "output": 309,
+      "cost_upper_cny": 0.004328
+    }
+  ]
+}

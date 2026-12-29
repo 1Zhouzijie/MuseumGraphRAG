@@ -1,0 +1,204 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "7a409a95fb779bf6c54d48129b53d5a3167a0975132e74011afd74da4f25361e",
+    "ed5ca91d0d2ae02e9bf367f0d090b5cd388314922e62fb30ef07e3135984cbb5",
+    "4cc5897e225e85367a423b8bf2a7e076b64cd0724f18041d2bf7859957d1d445",
+    "c72862c99edcd0b6440b48c7069b5d4e7f6d7d5004ee3930860d3a3ebd6e985c",
+    "0299982dad7f8600d2f43d25e034ba5f17c43d18d97ec1fc7a29903e1775d6fc",
+    "4782878adf3c2a577176ee60117c09dacf42b4d43b536ca48f073d2940fd9d16",
+    "34d1fe961e876dc324d0e041d5da01f78519108b9a63344744b7add73f6aa7ab",
+    "232ed719645975b47c2ab92f35220031c9f50675f7e0f8484de0cf807d496fd3",
+    "238fe4b520ab07480f28c3bf75fbe2a8ca5a791c514f7181a899d54b42479d5b",
+    "90d2dbd0b18af4515ef7e018ca3fa83a777a40d2363b80bb3b5f20bd8ee96dbd",
+    "79cc930fb3bff5b89a65dfa536c9c5444f1ab7230ce76f26c51f89106173a9de",
+    "1ef94788bf8923c7c4c181f16ea4faf89aed7ba5d9f5aa8b6bebb32730735ba3",
+    "136c23e511c54aa38e33ef18404706bc8cd5057485638c43de985333aa96d1cf",
+    "a71627d0db38003cd85a30872d16aad8be7c5494be71b6a269ab33f411107165",
+    "3020d8c485286db9911d0c74fe0f043cf83dd01ef29ea1776f6991e219162be2",
+    "a2707402e0b8a89b6e17a59cdb3325ac3b4615cf5784abfb960b201f98cd1481"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "He Shanqing",
+        "何善庆"
+      ],
+      [
+        "L",
+        "Hunan Province",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ],
+      [
+        "S",
+        "Neither Mountain nor Water",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "2": [],
+    "3": [
+      [
+        "P",
+        "Liang Qichao",
+        "梁启超"
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Qianlong",
+        "乾隆"
+      ]
+    ],
+    "5": [
+      [
+        "L",
+        "West Lake",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "L",
+        "Europe",
+        ""
+      ],
+      [
+        "P",
+        "Guan Ruiyu",
+        ""
+      ],
+      [
+        "C",
+        "Catholic",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "P",
+        "Mu Guiying",
+        ""
+      ],
+      [
+        "S",
+        "Heavenly Gate",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "LüYuntai",
+        ""
+      ],
+      [
+        "P",
+        "Lu Yun",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Wu Hufan",
+        ""
+      ],
+      [
+        "L",
+        "Shanghai",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Xu You",
+        ""
+      ],
+      [
+        "L",
+        "Nine Territories",
+        ""
+      ],
+      [
+        "L",
+        "River Ying",
+        ""
+      ]
+    ],
+    "10": [],
+    "11": [],
+    "12": [
+      [
+        "C",
+        "scholar",
+        ""
+      ],
+      [
+        "C",
+        "retreat",
+        ""
+      ]
+    ],
+    "13": [],
+    "14": [
+      [
+        "P",
+        "Bada Shanren",
+        ""
+      ]
+    ],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1580,
+      "output": 285,
+      "cost_upper_cny": 0.00544
+    }
+  ]
+}

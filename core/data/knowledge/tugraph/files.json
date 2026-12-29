@@ -1,0 +1,398 @@
+{
+  "files": [
+    {
+      "path": "graph/vertices/Artwork.csv",
+      "label": "Artwork",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "accession_number",
+        "title",
+        "title_original",
+        "title_simplified",
+        "record_type",
+        "cover_accession_number",
+        "creation_date",
+        "year_start",
+        "year_end",
+        "culture",
+        "measurements",
+        "tombstone",
+        "description",
+        "period_review",
+        "url",
+        "updated_at"
+      ]
+    },
+    {
+      "path": "graph/vertices/Creator.csv",
+      "label": "Creator",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name",
+        "name_original",
+        "name_simplified",
+        "description",
+        "birth_year",
+        "death_year"
+      ]
+    },
+    {
+      "path": "graph/vertices/Exhibition.csv",
+      "label": "Exhibition",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "title",
+        "opening_date"
+      ]
+    },
+    {
+      "path": "graph/vertices/ObjectType.csv",
+      "label": "ObjectType",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name",
+        "name_zh"
+      ]
+    },
+    {
+      "path": "graph/vertices/Technique.csv",
+      "label": "Technique",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name",
+        "tags"
+      ]
+    },
+    {
+      "path": "graph/vertices/Collection.csv",
+      "label": "Collection",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name"
+      ]
+    },
+    {
+      "path": "graph/vertices/TitleAlias.csv",
+      "label": "TitleAlias",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name"
+      ]
+    },
+    {
+      "path": "graph/vertices/HistoryMention.csv",
+      "label": "HistoryMention",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "text",
+        "date_value",
+        "title",
+        "venue",
+        "year",
+        "year_basis",
+        "tour_risk",
+        "date_conflict",
+        "status",
+        "reason",
+        "rule"
+      ]
+    },
+    {
+      "path": "graph/vertices/VenueName.csv",
+      "label": "VenueName",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name"
+      ]
+    },
+    {
+      "label": "TextPerson",
+      "path": "graph/vertices/TextPerson.csv",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name",
+        "zh"
+      ]
+    },
+    {
+      "label": "TextPlace",
+      "path": "graph/vertices/TextPlace.csv",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name",
+        "zh"
+      ]
+    },
+    {
+      "label": "TextConcept",
+      "path": "graph/vertices/TextConcept.csv",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name",
+        "zh"
+      ]
+    },
+    {
+      "label": "TextStory",
+      "path": "graph/vertices/TextStory.csv",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "id",
+        "name",
+        "zh"
+      ]
+    },
+    {
+      "path": "graph/edges/CREDITS_CREATOR.csv",
+      "label": "CREDITS_CREATOR",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "Creator",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path",
+        "role",
+        "qualifier",
+        "extent"
+      ]
+    },
+    {
+      "path": "graph/edges/EXHIBITED_IN.csv",
+      "label": "EXHIBITED_IN",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "Exhibition",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path",
+        "description"
+      ]
+    },
+    {
+      "path": "graph/edges/HAS_TYPE.csv",
+      "label": "HAS_TYPE",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "ObjectType",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path"
+      ]
+    },
+    {
+      "path": "graph/edges/USES_TECHNIQUE.csv",
+      "label": "USES_TECHNIQUE",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "Technique",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path",
+        "raw_term",
+        "fusion_rule"
+      ]
+    },
+    {
+      "path": "graph/edges/IN_COLLECTION.csv",
+      "label": "IN_COLLECTION",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "Collection",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path"
+      ]
+    },
+    {
+      "path": "graph/edges/PART_OF.csv",
+      "label": "PART_OF",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "Artwork",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path"
+      ]
+    },
+    {
+      "path": "graph/edges/HAS_ALIAS.csv",
+      "label": "HAS_ALIAS",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "TitleAlias",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path",
+        "raw_title"
+      ]
+    },
+    {
+      "path": "graph/edges/HAS_HISTORY.csv",
+      "label": "HAS_HISTORY",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "Artwork",
+      "DST_ID": "HistoryMention",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path"
+      ]
+    },
+    {
+      "path": "graph/edges/NAMES_VENUE.csv",
+      "label": "NAMES_VENUE",
+      "format": "CSV",
+      "header": 1,
+      "SRC_ID": "HistoryMention",
+      "DST_ID": "VenueName",
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "source_path",
+        "raw_venue"
+      ]
+    },
+    {
+      "label": "MENTIONS_PERSON",
+      "path": "graph/edges/MENTIONS_PERSON.csv",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "field",
+        "surface",
+        "quote",
+        "method",
+        "start"
+      ],
+      "SRC_ID": "Artwork",
+      "DST_ID": "TextPerson"
+    },
+    {
+      "label": "MENTIONS_PLACE",
+      "path": "graph/edges/MENTIONS_PLACE.csv",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "field",
+        "surface",
+        "quote",
+        "method",
+        "start"
+      ],
+      "SRC_ID": "Artwork",
+      "DST_ID": "TextPlace"
+    },
+    {
+      "label": "HAS_CONTEXT",
+      "path": "graph/edges/HAS_CONTEXT.csv",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "field",
+        "surface",
+        "quote",
+        "method",
+        "start"
+      ],
+      "SRC_ID": "Artwork",
+      "DST_ID": "TextConcept"
+    },
+    {
+      "label": "MENTIONS_STORY",
+      "path": "graph/edges/MENTIONS_STORY.csv",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "field",
+        "surface",
+        "quote",
+        "method",
+        "start"
+      ],
+      "SRC_ID": "Artwork",
+      "DST_ID": "TextStory"
+    },
+    {
+      "label": "CATALOG_PLACE",
+      "path": "graph/edges/CATALOG_PLACE.csv",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "field",
+        "surface",
+        "quote",
+        "method",
+        "start"
+      ],
+      "SRC_ID": "Artwork",
+      "DST_ID": "TextPlace"
+    },
+    {
+      "label": "CATALOG_PERIOD",
+      "path": "graph/edges/CATALOG_PERIOD.csv",
+      "format": "CSV",
+      "header": 1,
+      "columns": [
+        "SRC_ID",
+        "DST_ID",
+        "field",
+        "surface",
+        "quote",
+        "method",
+        "start"
+      ],
+      "SRC_ID": "Artwork",
+      "DST_ID": "TextConcept"
+    }
+  ]
+}

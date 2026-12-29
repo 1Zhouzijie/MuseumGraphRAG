@@ -1,0 +1,277 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "30da37ed20ad55d9559b0f02afdfad32e42aec0723a84dab1e486a0e935d801a",
+    "1bcc0ef6258df34b8ff564d537ab8cc1266404423bf3a0d7db456f21111c6d67",
+    "d21ea345acdece8e87cc1f43dd8f0b92cbb25c387d27577e30bc0a534b7b44c4",
+    "9dc9915654fc0a054d04316a43cb1b4859b98cdc67ae3b87112746e07431826f",
+    "cceb8dd5be0ab322d2c436e92a6f88153e0797e42dbec0c3eed58b8fa29506a0",
+    "e0941167596a4b52eb0bdbf79b8701ae34e90fd0e43f5e86e7ca73ad0d4d1695",
+    "b416b64555d179dcb7fbd3a7955bf4decfafedecfacd4f32dd9902f90ebc8e5e",
+    "baf235c1d05eed8827762bc21828954b54878b915b53fc10cba4479f693bbc05",
+    "31d56c299dd64d55b8398a8a612d325b4d76289f2fd274c691afccc7a7b9e52a",
+    "9601b277a29b331e07f4bc162bd8d092d41d09be097a469eaad0f1747df61e22",
+    "70fbd2d9063e359e0f6860fa36514f1000a1690dd01090089fabf0a23248a59d",
+    "59a9d6c6d8ee47ca29b4e22e7ce48715c5ee46b3c412b15e11950508141feead",
+    "ffd9dcc62cdfbf667e12bbb74298b2b7a34483cb2a7dca1f882c677369484766"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Mao",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "L",
+        "Jinsha River",
+        ""
+      ],
+      [
+        "L",
+        "Kunming",
+        ""
+      ],
+      [
+        "S",
+        "Long March",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "S",
+        "Hundred Flower campaign",
+        ""
+      ],
+      [
+        "S",
+        "Anti-Rightist Campaign",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Mao",
+        ""
+      ],
+      [
+        "S",
+        "Central Documents",
+        ""
+      ],
+      [
+        "S",
+        "Central Committee Documents Selected Collection",
+        ""
+      ],
+      [
+        "S",
+        "People’s Daily",
+        ""
+      ],
+      [
+        "S",
+        "Red Flag",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Zheng Mukang",
+        ""
+      ],
+      [
+        "P",
+        "Feng Chaoran",
+        ""
+      ],
+      [
+        "P",
+        "Wu Hufan",
+        ""
+      ],
+      [
+        "L",
+        "Shanghai",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Magu",
+        ""
+      ],
+      [
+        "C",
+        "Daoist"
+      ],
+      [
+        "P",
+        "Zhu Meicun",
+        ""
+      ],
+      [
+        "P",
+        "Ren Xiong",
+        ""
+      ],
+      [
+        "P",
+        "Wu Hufan",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Wu",
+        ""
+      ],
+      [
+        "S",
+        "Rocks and Pines",
+        ""
+      ],
+      [
+        "P",
+        "Guan Daosheng",
+        ""
+      ],
+      [
+        "P",
+        "Wu Hufan",
+        ""
+      ],
+      [
+        "P",
+        "Pan Jingshu",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Jiang Hanting",
+        ""
+      ],
+      [
+        "P",
+        "Wu Hufan",
+        ""
+      ],
+      [
+        "L",
+        "Shanghai",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "S",
+        "One Hundred Boys",
+        ""
+      ],
+      [
+        "S",
+        "Baizitu",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Zhang Xian",
+        ""
+      ],
+      [
+        "S",
+        "Heavenly Dog",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "Lu Xun",
+        ""
+      ],
+      [
+        "P",
+        "Li Shutong",
+        ""
+      ],
+      [
+        "S",
+        "Modern Woodcut Movement",
+        ""
+      ],
+      [
+        "P",
+        "Käthe Kollwitz",
+        ""
+      ],
+      [
+        "S",
+        "Uprising",
+        ""
+      ],
+      [
+        "S",
+        "Das Kapital",
+        ""
+      ],
+      [
+        "P",
+        "Karl Marx",
+        ""
+      ]
+    ],
+    "11": [],
+    "12": [
+      [
+        "P",
+        "Amitayus",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "P",
+        "Fang Xuanling",
+        ""
+      ],
+      [
+        "L",
+        "Gaoyang",
+        ""
+      ],
+      [
+        "P",
+        "Shakyamuni",
+        ""
+      ],
+      [
+        "P",
+        "Amitayus",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1645,
+      "output": 820,
+      "cost_upper_cny": 0.00985
+    }
+  ]
+}

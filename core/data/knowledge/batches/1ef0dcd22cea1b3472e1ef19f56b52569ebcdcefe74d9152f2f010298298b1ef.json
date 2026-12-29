@@ -1,0 +1,102 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "fa04b2f4ddc930fbb6744b3a8b9ff9ad3285573032fa6956930d357fc09c3277",
+    "522a6adb50ec7330464e35c1fede9d2531c2254ff49cee68559c1766b86eaf72",
+    "9e6fc00246d4f006984792824c0e4f5370fb8c041981f1897ef1901128fb2ff5",
+    "235477825fa764ce14148e38f3285100e73ddf0429266d55466f6bd2ec79fbb3",
+    "71efc22d5a162e03965ab0565948afe114f136a2c5445f546429bd6416a46d2d",
+    "947e9fc4cab50f12c92242da016ab37bc14938933ed71e92ab35a8d0e8909137",
+    "c5b285a04a1cb454e01d9733790cbed7353b874880ffe98da412364ee547bab8",
+    "4bb01c0a547ba2f9fd01e1b5b0dbc86531490cbb71023ac2cef628b11b18fc1f",
+    "239020c640c1a4b1b8f4b7eac52751fa8bc703d06c4acb8fcafd8ae24431229b",
+    "bc22c4361d1586d92905afb558389b3e57fb8770d6f660580cc189343ec416ea",
+    "9a45e2e689534a0289345f08447fd1854289923a843e804b4d9e03743c3acfbe",
+    "2b7c4a4d96285d9c7c91fcf6486d5c87c83e605e09d26f7e7c52dce46f7e0743",
+    "d4491a313276ed295ab1d6a47ccbb2260ed4cacd1fa883c9ba2b70e3a8cb4e39",
+    "90be9f08325b23d158c340f21ce7c29cfc42ac2af44b88fa68e257c4151f92c1",
+    "1db5aea4f826c24ce6e3299562593940b9d7bd8bec2cd71cd1877568fb8e117a",
+    "e35911145d123e588bf9a00224bd1f4e3d0362cad0e441005dfb8e9eaa2dc001"
+  ],
+  "response": {
+    "0": [
+      [
+        "L",
+        "western Pacific Ocean",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ],
+      [
+        "L",
+        "the Philippines",
+        ""
+      ],
+      [
+        "L",
+        "East Indies",
+        ""
+      ]
+    ],
+    "1": [],
+    "2": [
+      [
+        "C",
+        "Buddhist",
+        ""
+      ],
+      [
+        "L",
+        "Xiangtangshan",
+        ""
+      ]
+    ],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [
+      [
+        "P",
+        "Zhang Wu",
+        ""
+      ],
+      [
+        "P",
+        "Chu Huan",
+        ""
+      ]
+    ],
+    "13": [],
+    "14": [],
+    "15": [
+      [
+        "P",
+        "Qianlong",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 751,
+      "output": 137,
+      "cost_upper_cny": 0.002598
+    }
+  ]
+}

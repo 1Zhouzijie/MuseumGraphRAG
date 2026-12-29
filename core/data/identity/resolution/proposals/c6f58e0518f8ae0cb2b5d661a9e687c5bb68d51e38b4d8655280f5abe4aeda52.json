@@ -1,0 +1,187 @@
+{
+ "spec": {
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "task": "name9",
+  "system": "任务是跨语言艺术人名匹配。仅依据每一对中文姓名与英文或拼音姓名判断能否互为译名。允许繁简、次序差异、传统转写和可靠别号，不要仅凭同姓、同朝代认同。用 yes、no、unknown 之一。输入没有人物编号、来源与参考答案。逐行输出 JSON {\"rows\":[[序号,\"yes|no|unknown\"]]}，不准漏行。",
+  "data": {
+   "pairs": [
+    [
+     1,
+     "陶成",
+     "Tao Cheng"
+    ],
+    [
+     2,
+     "陶泓",
+     "Tao Hong"
+    ],
+    [
+     3,
+     "王方宇",
+     "Wang Fangyu"
+    ],
+    [
+     4,
+     "王紱",
+     "Wang Fu"
+    ],
+    [
+     5,
+     "王穀祥",
+     "Wang Guxiang"
+    ],
+    [
+     6,
+     "王翬",
+     "Wang Hui"
+    ],
+    [
+     7,
+     "王鑑",
+     "Wang Jian"
+    ],
+    [
+     8,
+     "王建章",
+     "Wang Jianzhang"
+    ],
+    [
+     9,
+     "王蒙",
+     "Wang Meng"
+    ],
+    [
+     10,
+     "王冕",
+     "Wang Mian"
+    ],
+    [
+     11,
+     "王琦",
+     "Wang Qi"
+    ],
+    [
+     12,
+     "王時敏",
+     "Wang Shimin"
+    ],
+    [
+     13,
+     "汪士慎",
+     "Wang Shishen"
+    ],
+    [
+     14,
+     "王淵",
+     "Wang Yuan"
+    ],
+    [
+     15,
+     "王原祁",
+     "Wang Yuanqi"
+    ],
+    [
+     16,
+     "魏士傑",
+     "Wei Shijie"
+    ],
+    [
+     17,
+     "文伯仁",
+     "Wen Boren"
+    ],
+    [
+     18,
+     "文徵明",
+     "Wen Zhengming"
+    ]
+   ]
+  },
+  "limit": 580
+ },
+ "result": {
+  "rows": [
+   [
+    1,
+    "yes"
+   ],
+   [
+    2,
+    "yes"
+   ],
+   [
+    3,
+    "yes"
+   ],
+   [
+    4,
+    "yes"
+   ],
+   [
+    5,
+    "yes"
+   ],
+   [
+    6,
+    "yes"
+   ],
+   [
+    7,
+    "yes"
+   ],
+   [
+    8,
+    "yes"
+   ],
+   [
+    9,
+    "yes"
+   ],
+   [
+    10,
+    "yes"
+   ],
+   [
+    11,
+    "yes"
+   ],
+   [
+    12,
+    "yes"
+   ],
+   [
+    13,
+    "yes"
+   ],
+   [
+    14,
+    "yes"
+   ],
+   [
+    15,
+    "yes"
+   ],
+   [
+    16,
+    "yes"
+   ],
+   [
+    17,
+    "yes"
+   ],
+   [
+    18,
+    "yes"
+   ]
+  ]
+ },
+ "result_sha": "44dc05fa67bb3638dd622e263892f2f3f37b682fc301473d4ca6a48b394e81a3",
+ "usage": {
+  "stage": "name9",
+  "model": "deepseek-flash",
+  "input": 315,
+  "output": 95,
+  "cost_upper_cny": 0.00139
+ }
+}

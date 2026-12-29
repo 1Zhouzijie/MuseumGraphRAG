@@ -1,0 +1,179 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "247eebb37ec4af449c1fe81680832d09787c4d6dae52c169406c554447dd1dd4",
+    "f243944758d4dc787deb9f9867ab1772583419cd199f85881a8ee18a85a61490",
+    "84c1d4e6880863c4b32437e521aa74cfad0c0b5c736c7536ed5b6e0e606a8d19",
+    "501fa543aac9108b07becc01be9341812290274d55fc7262edc80854d20e4766",
+    "ad2b1c51df54aa0f4246e536b73cb49dabcb07bedfc08f8789f0fc6296aef30f",
+    "bfbc7bde37f37e95521839402801f5ba659decbe219c4b4a1340b034a30fc21e",
+    "354fc43c059a0f583e105ed7abe1a79c8647e81a8fed8ac5a22149fa2a800fea",
+    "bfd065dab041d9e56f3f73a6555f6edfa2d10ae8b583d0d8b3f2fc917e3582a8"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Huang Gongwang",
+        "黄公望"
+      ],
+      [
+        "P",
+        "Gu Tianzhi",
+        "顾天植"
+      ],
+      [
+        "P",
+        "Dong Qichang",
+        "董其昌"
+      ],
+      [
+        "L",
+        "Fuchun Mountains",
+        "富春山"
+      ],
+      [
+        "L",
+        "Huating",
+        "华亭"
+      ],
+      [
+        "L",
+        "Shanghai",
+        "上海"
+      ],
+      [
+        "S",
+        "Dwelling in the Fuchun Mountains",
+        "富春山居图"
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Shakyamuni",
+        "释迦牟尼"
+      ],
+      [
+        "L",
+        "Vulture Peak",
+        "灵鹫山"
+      ],
+      [
+        "C",
+        "Buddhist",
+        "佛教"
+      ],
+      [
+        "C",
+        "sutra",
+        "经"
+      ],
+      [
+        "S",
+        "eighteen thousand worlds to the east",
+        "东方一万八千世界"
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Guanyin",
+        "观音"
+      ],
+      [
+        "P",
+        "Amida Buddha",
+        "阿弥陀佛"
+      ],
+      [
+        "P",
+        "Shakyamuni",
+        "释迦牟尼"
+      ],
+      [
+        "L",
+        "China",
+        "中国"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Lü Wenying",
+        "吕文英"
+      ],
+      [
+        "L",
+        "Zhejiang",
+        "浙江"
+      ],
+      [
+        "L",
+        "Southern Song",
+        "南宋"
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Peng Xu",
+        "彭旭"
+      ],
+      [
+        "P",
+        "Wang Mian",
+        "王冕"
+      ],
+      [
+        "C",
+        "scholars",
+        "文人"
+      ]
+    ],
+    "5": [],
+    "6": [
+      [
+        "P",
+        "Giuseppe Castiglione",
+        "郎世宁"
+      ],
+      [
+        "L",
+        "Qing",
+        "清"
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Wu Bin",
+        "吴彬"
+      ],
+      [
+        "C",
+        "bodhisattva",
+        "菩萨"
+      ],
+      [
+        "C",
+        "Buddhist",
+        "佛教"
+      ],
+      [
+        "C",
+        "Buddha",
+        "佛"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1451,
+      "output": 323,
+      "cost_upper_cny": 0.005486
+    }
+  ]
+}

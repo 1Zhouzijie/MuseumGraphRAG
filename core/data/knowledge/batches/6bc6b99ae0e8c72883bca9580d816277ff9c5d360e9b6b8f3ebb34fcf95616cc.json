@@ -1,0 +1,190 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "e71b02fc7cbf1b54168771d1d4ea0c1dee3558e70511321c456464da20e6ee0d",
+    "113ee9a88df34f3883201093cfc93139fe3d13933523b0474126df9b2a0295ff",
+    "3af7277ad8fd57e5c8dc16e2188876c67da4432aa74fd5b2a945c085870db9ff",
+    "a13228335dd3caa17d2aa39e3797f433b109b722ca0ae7c454f029df4543a285",
+    "02e299d3c974f075a4239a9d09313b90aa8a3288372b0b208a14895d2191b189",
+    "17764ed46ec0faf5212b51d62cab47472395874916ca0bf0f9bb4fea030469fc",
+    "0d57361b736a4784dae0548e608bd9490325f6cab22054ee6dc3dc738af1deb3",
+    "a7946865a1af1003d6eb05b0022001792508493ee95bec122e61a584a3d70061"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Dai Xi",
+        "戴熙"
+      ],
+      [
+        "L",
+        "Mount Tiantai",
+        "天台山"
+      ],
+      [
+        "L",
+        "Zhejiang Province",
+        "浙江省"
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ],
+      [
+        "S",
+        "Yulai (Rain-Coming 雨來) Pavilion",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Ge Shuying",
+        "葛淑英"
+      ],
+      [
+        "C",
+        "Chan",
+        ""
+      ],
+      [
+        "C",
+        "Zen",
+        ""
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        "杭州"
+      ],
+      [
+        "L",
+        "Japan",
+        "日本"
+      ]
+    ],
+    "2": [
+      [
+        "L",
+        "Yangzhou",
+        "扬州"
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Jiangnan",
+        "江南"
+      ],
+      [
+        "P",
+        "Ma Yueguan",
+        "马曰琯"
+      ],
+      [
+        "P",
+        "Ma Yuelu",
+        "马曰璐"
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Fa Ruozhen",
+        "法若真"
+      ],
+      [
+        "C",
+        "Confucian",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Dong Qichang",
+        "董其昌"
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Bian Wenjin",
+        "边文进"
+      ],
+      [
+        "P",
+        "Yongle Emperor",
+        "永乐帝"
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Gao Fenghan",
+        "高凤翰"
+      ],
+      [
+        "L",
+        "Yangzhou",
+        "扬州"
+      ],
+      [
+        "L",
+        "Shandong province",
+        "山东省"
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "L",
+        "Stone Lake",
+        "石湖"
+      ],
+      [
+        "L",
+        "Jiangnan",
+        "江南"
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        "苏州"
+      ],
+      [
+        "P",
+        "Li Shida",
+        "李士达"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1486,
+      "output": 310,
+      "cost_upper_cny": 0.005452
+    }
+  ]
+}

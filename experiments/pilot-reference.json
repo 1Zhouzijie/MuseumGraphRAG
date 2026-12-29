@@ -1,0 +1,85 @@
+{
+  "P001": {
+    "scene": "C",
+    "task": "quotation",
+    "objects": [
+      "1964.179"
+    ],
+    "values": [
+      [
+        "1964.179"
+      ],
+      [
+        "Ceramic"
+      ]
+    ]
+  },
+  "P002": {
+    "scene": "C",
+    "task": "ordinal",
+    "objects": [
+      "1930.319",
+      "1985.74"
+    ],
+    "values": [
+      [
+        "Ceramic",
+        "Sculpture"
+      ],
+      [
+        "700s"
+      ]
+    ]
+  },
+  "P003": {
+    "scene": "E",
+    "task": "origin",
+    "objects": [
+      "2024.69"
+    ],
+    "values": [
+      [
+        "2024.69",
+        "did_you_know"
+      ]
+    ]
+  },
+  "P004": {
+    "scene": "E",
+    "task": "count",
+    "objects": [
+      "1984.5"
+    ],
+    "values": [
+      [
+        "1"
+      ]
+    ]
+  },
+  "P005": {
+    "scene": "F",
+    "task": "path-2",
+    "objects": [
+      "1940.978",
+      "1970.145"
+    ],
+    "values": [
+      [
+        "2"
+      ]
+    ]
+  },
+  "P006": {
+    "scene": "F",
+    "task": "path-4",
+    "objects": [
+      "1964.201",
+      "1948.214"
+    ],
+    "values": [
+      [
+        "4"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "c42f4127cb06e09996588d033459dc08fd190b80bfa6420d024f29b7582f0e78",
+    "6979ad927b9819fa898a56227c77209d30e8c860037f96df6d263e0d719dd535",
+    "2f52e48d8a2bf0ca48ad476cb68d9f8bacf6c0a9a932ddd15d4d70f8f1ee4edb",
+    "e0ada791ec93cd461ab6921a34d6b28c2da76d6b454727fc06dd027d4a0f0633",
+    "c7326c3755120b23ec6badeab96ba4a5c06e33c5492838c30074a77de33c2916",
+    "6b792ae6262b126cb83189e7471d8e83475f2f58eac10dd501d94a28c0b79a9e",
+    "adb0b62d8bf83c55ff762c54e6b16f8363ca59c0041a6d42ed13375e637408ab",
+    "65c91b12c8765dfecbc856aae72dba00a26193c43111e28f8dfb6fe4e96fc853",
+    "32bd2d73de391720425b74e03cab8913d51062f75ae083a8270159cacf65d104",
+    "3eb838bfec731a837ff41c603fc4f887f285b8340f467b461327b8365691a6fc",
+    "03d028364d550a08ffd2e187fb290d903b1bcba5334efbfc8816a29a0c3eb1a5",
+    "205ffdbfaba00404de5ed82d3875a1b9a34e97c0eaabdffe13cee1bb2fa276d2",
+    "fafc3ed6af36bed8d524a551bb97d6d1c117a66c08d210b02cef5e104f704d0d",
+    "869162daabf1e2887eaa87860ad28ed7e5845e7d0ece7683a1625f369ebe17cf",
+    "60663471459f8761b6de8f3c375f1acc0bf792372c53209019e8713290e691ac",
+    "de37612880b5e39a305f295d42e3088f7f4a54696a55a459c7a3b26f3e0c132b"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "C",
+        "Neo-Confucianism",
+        ""
+      ]
+    ],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [
+      [
+        "L",
+        "Jizhou",
+        ""
+      ]
+    ],
+    "13": [],
+    "14": [
+      [
+        "P",
+        "Xuzhou",
+        ""
+      ]
+    ],
+    "15": [
+      [
+        "C",
+        "Confucian",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 785,
+      "output": 99,
+      "cost_upper_cny": 0.002362
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+ "policy": "50db373709895e81261164e9d949d495534389a015b29b6f13a5a5943b77f972",
+ "model": "1cd86afb9a95c410a6038ab3b40d8b578c892266",
+ "build": "b13726",
+ "sha256": "01e7fb1447778bb6a0e6767d40dd0bb16bd3c3bb9bbda688f15f3e298885fcce",
+ "images": 2516,
+ "input": "仅图像像素与统一任务，无元数据"
+}

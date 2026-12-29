@@ -1,0 +1,185 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "59fbf411eb49b8db305f66ab2594d47d7cbe22a6cdf267ac6840677fa44a0e7c",
+    "6e99704d5769f04fe47b2f409631df57e9731fd41c5c4247b8033971ea3cd210",
+    "8a7685baf67092daff31467efb2a2f8c8864d356ea063a8d85dfc3c67cf4b49c",
+    "5aa5357a947a2c9d57d9d777e153685cc51363f56e4a9b4c33f5697a16dbaf43",
+    "61d18b8ddbeadbfa0c9f09b1cd69f8e71fc3916275427fa4786f581f9989d8d8",
+    "0d74b771fb3f52dc2cdd60fe9e99625fdbf12d8a787f97bdc10cfb0196c08c52",
+    "6278c08d9935cca8b34d633a5b71865d4c8befffaa501388d104aaf6fd04230c",
+    "6d074aa09bd2ce0e7eae2a49fec57e475e8bdf5457aea1393fb104ea8a40a240",
+    "2b48dbeb7e2e0d2211b37954628c7e94ef9d99f8a3fac0c3b14cf2c74778414a"
+  ],
+  "response": {
+    "0": [
+      [
+        "C",
+        "literati"
+      ],
+      [
+        "C",
+        "literati"
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Huang Shen",
+        "黄慎"
+      ],
+      [
+        "L",
+        "Fujian province",
+        ""
+      ],
+      [
+        "P",
+        "Huang",
+        ""
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ],
+      [
+        "P",
+        "Eccentrics from Yangzhou",
+        ""
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Tao Yuanming",
+        "陶渊明"
+      ],
+      [
+        "P",
+        "Wang Guxiang",
+        "王谷祥"
+      ],
+      [
+        "P",
+        "Wang",
+        ""
+      ],
+      [
+        "L",
+        "Changzhou",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "L",
+        "Lanting",
+        ""
+      ],
+      [
+        "L",
+        "Zhejiang province",
+        ""
+      ],
+      [
+        "P",
+        "Li Gonglin",
+        "李公麟"
+      ],
+      [
+        "P",
+        "Fan Yi",
+        ""
+      ],
+      [
+        "P",
+        "Fan Qi",
+        ""
+      ],
+      [
+        "L",
+        "Nanjing",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "L",
+        "Yangzi delta",
+        ""
+      ],
+      [
+        "P",
+        "Lou Shou",
+        "楼璹"
+      ],
+      [
+        "S",
+        "Pictures of Tilling and Weaving",
+        "耕织图"
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Liu Jie",
+        "刘节"
+      ],
+      [
+        "S",
+        "a carp jumping the dragon gate",
+        "鲤鱼跳龙门"
+      ]
+    ],
+    "6": [
+      [
+        "L",
+        "Yangzi River",
+        ""
+      ],
+      [
+        "P",
+        "Qian Gu",
+        "钱谷"
+      ]
+    ],
+    "7": [],
+    "8": [
+      [
+        "L",
+        "southern China",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1480,
+      "output": 286,
+      "cost_upper_cny": 0.005248
+    }
+  ]
+}

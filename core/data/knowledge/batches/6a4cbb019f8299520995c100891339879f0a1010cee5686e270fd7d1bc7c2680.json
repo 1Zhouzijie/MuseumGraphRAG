@@ -1,0 +1,192 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "69bc438de1c1dbb495c3761cd60f89d96b5e5da35a9852914b3d27639c1c4dde",
+    "c682f27558618e6cb157b62e912b5e9ac030b0e259316c487c4c635e6b43c830",
+    "b6d67ff57119d11ff30ed0c92f88f297d558e117f148fa2260fb7ae33e1b0919",
+    "a042e47c67b8ebd58e1988a4d8249619b461166e3b7954c9dc147e394e269cee",
+    "af03e7a146ebf85d3e703e2b81ba9088e65e488e7a6b5edaef3db405944f1b11",
+    "20c73d1f2de760cd9f6d743725e57e83aef3df78344eff166d66dfadf809efa2",
+    "d88999371ed9086e4cdee8dae2b27af04d830e2049ab95a2e4293c8273e2e7a8",
+    "a681631e09a4d46e1cb12adb5527975129ffda810aee2d88878db413211a2192",
+    "480286ebeef0bdc3ae908fa540a4385cf432f17b36ecbcae2938c7527b7a98ce"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Wang Jianzhang",
+        ""
+      ],
+      [
+        "P",
+        "Zhuangzi",
+        ""
+      ],
+      [
+        "L",
+        "Manchuria",
+        ""
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ],
+      [
+        "S",
+        "“Autumn Water”",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Virupa",
+        ""
+      ],
+      [
+        "C",
+        "Buddhism",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Tibetan",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "L",
+        "South China",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Li Tieguai",
+        ""
+      ],
+      [
+        "P",
+        "Su Wennan",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "L",
+        "Persian",
+        ""
+      ],
+      [
+        "L",
+        "Central Asian",
+        ""
+      ],
+      [
+        "P",
+        "Shōmu",
+        ""
+      ],
+      [
+        "P",
+        "Kōmyō",
+        ""
+      ],
+      [
+        "L",
+        "Nara",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [
+      [
+        "L",
+        "Zhejiang province",
+        ""
+      ],
+      [
+        "P",
+        "Wang Mian",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Yuanzhao",
+        ""
+      ],
+      [
+        "P",
+        "Gaozong",
+        ""
+      ],
+      [
+        "C",
+        "Buddhism",
+        ""
+      ],
+      [
+        "L",
+        "Mount Tiantai",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ],
+      [
+        "P",
+        "Liu Tao",
+        ""
+      ],
+      [
+        "L",
+        "Changxing",
+        ""
+      ],
+      [
+        "P",
+        "Wai-Kam Ho",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Yin Hong",
+        ""
+      ],
+      [
+        "S",
+        "“One Hundred Birds admiring the Phoenix,”",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1668,
+      "output": 689,
+      "cost_upper_cny": 0.008848
+    }
+  ]
+}

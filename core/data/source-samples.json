@@ -1,0 +1,132 @@
+[
+  {
+    "accession_number": "1977.7",
+    "id": 149146,
+    "type": "Silver",
+    "technique": "hammered silver soldered together, with chased decoration",
+    "collection": "China - Yuan Dynasty",
+    "creator_ids": [22729],
+    "exhibition_ids": [302666, 310119, 311637, 196054, 312307, 395234],
+    "note": "银槎杯。馆方对朱碧山使用 attributed to，问答应保留归属限定。六个结构化展览另有三段旧展史。"
+  },
+  {
+    "accession_number": "1952.510",
+    "id": 130130,
+    "type": "Jade",
+    "technique": "Pale greenish-white jade",
+    "collection": "China - Yuan Dynasty",
+    "creator_ids": [],
+    "exhibition_ids": [377522, 310119, 207337, 395234],
+    "note": "双仙人耳杯未列创作者，与银槎杯共享两个结构化展览编号 310119、395234。"
+  },
+  {
+    "accession_number": "1959.46",
+    "id": 135964,
+    "type": "Painting",
+    "technique": "Handscroll; ink on Korean paper",
+    "collection": "ASIAN - Handscroll",
+    "creator_ids": [22133],
+    "exhibition_ids": [520794, 300779, 516263, 301895, 442391, 304517, 304561, 311446, 207246, 207308, 202572, 395234],
+    "note": "董其昌《江山秋霁图》为手卷。与《青弁图》共用创作者编号 22133，十二个结构化展览与四条旧展史分栏。"
+  },
+  {
+    "accession_number": "1980.10",
+    "id": 149791,
+    "type": "Painting",
+    "technique": "hanging scroll; ink on paper",
+    "collection": "ASIAN - Hanging scroll",
+    "creator_ids": [22133],
+    "exhibition_ids": [377849, 304517, 304521, 310041, 211775, 196054, 202963, 307348],
+    "note": "董其昌《青弁图》为立轴，与《江山秋霁图》共有展览 304517，可对照同作者、同展览和不同画幅形式。"
+  },
+  {
+    "accession_number": "1959.138",
+    "id": 135595,
+    "type": "Painting",
+    "technique": "handscroll; ink on paper",
+    "collection": "ASIAN - Handscroll",
+    "creator_ids": [22778, 22781],
+    "exhibition_ids": [377849, 301895, 304518, 304517, 311446, 199339, 231365],
+    "note": "《九歌》列两名 artist，有七个结构化展览和六条旧展史，可核查作者与展览两组多值字段。"
+  },
+  {
+    "accession_number": "1971.17",
+    "id": 145964,
+    "type": "Painting",
+    "technique": "hanging scroll; ink and color on paper",
+    "collection": "ASIAN - Hanging scroll",
+    "creator_ids": [6326, 6331, 6336],
+    "exhibition_ids": [301427, 304517, 309658, 211775, 298005, 521183],
+    "note": "《安岐像》列 Wang Hui、Tu Luo 和 Yang Jin 三位创作者，旧展史为空，结构化展览有六个。"
+  },
+  {
+    "accession_number": "1969.31",
+    "id": 144689,
+    "type": "Painting",
+    "technique": "Handscroll; ink and color on silk",
+    "collection": "ASIAN - Handscroll",
+    "creator_ids": [27841, 64411],
+    "exhibition_ids": [301313, 304517, 309658, 309887, 310291, 211775, 227385, 202572, 395234],
+    "note": "乾隆帝及后妃像有郎世宁和馆方集体署名 others (Chinese) 两项。后者有独立编号，不能推断个体姓名。"
+  },
+  {
+    "accession_number": "1978.47.1",
+    "id": 149390,
+    "type": "Painting",
+    "technique": "hanging scroll; ink on paper",
+    "collection": "ASIAN - Hanging scroll",
+    "creator_ids": [6261, 37226],
+    "exhibition_ids": [304517, 211775, 318433],
+    "note": "白衣观音为组件，馆方分别列绘画作者和题识者。两个编号均属创作者栏，引用时应区分角色。"
+  },
+  {
+    "accession_number": "1915.629",
+    "id": 95094,
+    "type": "Jade",
+    "technique": "jade",
+    "collection": "China - Shang Dynasty",
+    "creator_ids": [],
+    "exhibition_ids": [],
+    "note": "玉琮未列创作者。仅有一条 legacy 展史，current 数组为空，按本核验口径没有展览编号。"
+  },
+  {
+    "accession_number": "1976.60",
+    "id": 148812,
+    "type": "Wood",
+    "technique": "Boxwood with colored ivory base",
+    "collection": "China - Qing Dynasty",
+    "creator_ids": [],
+    "exhibition_ids": [302374, 310119, 310268, 448467],
+    "note": "何仙姑雕像的整件登记为 cover，技法字段同时描述黄杨木与着色象牙底座，比两个部件多列展览 310119。"
+  },
+  {
+    "accession_number": "1976.60.a",
+    "id": 148813,
+    "type": "Wood",
+    "technique": "Boxwood",
+    "collection": "China - Qing Dynasty",
+    "creator_ids": [],
+    "exhibition_ids": [302374, 310268, 448467],
+    "note": "何仙姑雕像主体 part 的上级馆藏号为 1976.60，题名与整件相同，编号和材质字段不同。"
+  },
+  {
+    "accession_number": "1976.60.b",
+    "id": 148814,
+    "type": "Wood",
+    "technique": "Colored ivory",
+    "collection": "China - Qing Dynasty",
+    "creator_ids": [],
+    "exhibition_ids": [302374, 310268, 448467],
+    "note": "象牙底座 part 的原始 type 仍是 Wood，technique 为 Colored ivory，不能根据部件材质改写分类。"
+  },
+  {
+    "accession_number": "1989.304.1",
+    "id": 154719,
+    "type": "Ceramic",
+    "technique": "porcelain with famille verte overglaze enamel decoration",
+    "collection": "China - Qing Dynasty",
+    "creator_ids": [],
+    "exhibition_ids": [],
+    "note": "八仙纹碗为 component，上级馆藏号 1989.304。创作者和两栏展史均为空，适合核查缺证拒答。"
+  }
+]

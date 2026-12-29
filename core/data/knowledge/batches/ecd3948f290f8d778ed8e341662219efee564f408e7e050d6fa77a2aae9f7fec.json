@@ -1,0 +1,146 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "8385a65719b90119cd40e18cb0fe58bba5ef80d0fe7ac7291673bfb8e3ea20df",
+    "1626036ea29914c1023f6b1b32537bb6a75d360c7025eaf943cd4ae2f66db13f",
+    "45c915bf0cd709fc7697095c56b6d48be6aa38a7483f1b32668a810aac0897c4",
+    "593da740226b17945a3f1176ca726184c86f75275b63e81b723ce9141f79573e",
+    "6efd35319365de2f8f1335ae5211cda6acf0d3f99db382aea4c9aa31ec579b06",
+    "51fc9d5200bd55255cfee303b0f71fbfa9e9955bd166b51cbf8efa4d685aae9e",
+    "94690129602290077a0a0706bd7eee254c85826f42f33c44f2718dff65d15427",
+    "4c88554dc84a07ec39c3427b94677718e286394fb23ff5ac465dbf8cff180ee3",
+    "dc31d3cde9ad605a42118b4b188325b526fdb28a217dbb0986692a1feb880d4c",
+    "a6b3e4bf19f2cc8cabdfe92bd9385ea67acc5f9eac0c7d4b74d1f560c36f249f",
+    "8e47a49d3285de4d7bdd29a35dd9d65994e251021af2a793d5193dbec3451d8b",
+    "2c9ae71ab204b18efaacac0b5c572e7375f5b9b8b65b728cd0cfe65e0a94956b",
+    "ab002366e67a1703968003dea215c7d2fcfb1084e672357e104010e78ae527b1",
+    "42f07637f32c5f5f398a7467cb1d6c47c2088025d3ea79aebf39958087a0f7f7",
+    "e1f605b1f4a184ec7394b5f4efc35fea7f64331a6ec69bb62e22d3bb6c0f3840",
+    "e0fee12588898476455fca8ecdb45d1e9ddad4f1ac82f90cb026673329c07142"
+  ],
+  "response": {
+    "0": [
+      [
+        "C",
+        "Buddhists",
+        ""
+      ]
+    ],
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [
+      [
+        "P",
+        "Wang Xizhi",
+        "王羲之"
+      ],
+      [
+        "S",
+        "Wang Xizhi Watching the Geese 王羲之觀鵝圖",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Liang Kai",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ]
+    ],
+    "6": [],
+    "7": [],
+    "8": [
+      [
+        "P",
+        "Pu Zhongqian",
+        ""
+      ]
+    ],
+    "9": [],
+    "10": [
+      [
+        "P",
+        "Sima Guang",
+        ""
+      ],
+      [
+        "S",
+        "Zizhi tongjian",
+        ""
+      ]
+    ],
+    "11": [],
+    "12": [],
+    "13": [
+      [
+        "L",
+        "Huangshan",
+        "黃山"
+      ]
+    ],
+    "14": [
+      [
+        "P",
+        "Dai Xi",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ]
+    ],
+    "15": [
+      [
+        "P",
+        "Ju-hsi Chou",
+        ""
+      ],
+      [
+        "P",
+        "Yongtian",
+        ""
+      ],
+      [
+        "P",
+        "Songtian",
+        ""
+      ],
+      [
+        "P",
+        "Ge",
+        ""
+      ],
+      [
+        "P",
+        "Songtian Shanren",
+        "松田山人"
+      ],
+      [
+        "P",
+        "Ge Shuying",
+        "葛淑英"
+      ],
+      [
+        "L",
+        "Tokyo",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 856,
+      "output": 232,
+      "cost_upper_cny": 0.003568
+    }
+  ]
+}

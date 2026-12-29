@@ -1,0 +1,221 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "5ea3ec3017a0a2ca5b0b605c86a5fb1ab59526ddff00c0f7e3e889e96de63f9b",
+    "ae5b3e471c5262eeb333fc087f6e0542a099a33d3e8d4b69aad7ab44e5f6dec9",
+    "bafcc2abcf042ea420d0dacf51565868810961367a6a67a768f3d84c6593b904",
+    "51420c6f8571edb1670452b4ecae2c9ddbd65963ba328e5ec63ff33350f6c0f6",
+    "576e12e632928f2d8549558fb2939e0acec8b4b258480cd8ead7205ca777e3e4",
+    "c9ece6aa71601a4cb4c0918a03f9d4d9ced5803653c4006bb0ed2528c605acaf",
+    "a41a92ec8fe9f1b1eedc0c11d65ce2049510f359343d86ab944c8ccc2e504f0f",
+    "ec454ee2b5a724597ceae0512d61728bcc2d475f8dd6baf9183d4e9e5004f2fe",
+    "11fc6a24d1efe12e22ffb15ab956b43a14d4624727fc9607fae1b0f68ca9a5c6",
+    "973f4e486e132b3916ad6b162c4d28a822f4cdab7440dede20e0c3562fedf6d9",
+    "2545a67586c38e011a4d9772570ae2c4d0c4eb859c686acff0ddfd8398438230",
+    "c23b41241408e2732cff637a3967faf75e5b063a9ee75d8935cbab9b9e413b3b",
+    "be6ed75506309459b71f2172edcd7d4b4952aed2917c2dabf159732a1782cb92"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [
+      [
+        "C",
+        "Confucian scholar",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Lin Liang",
+        ""
+      ],
+      [
+        "P",
+        "Yin Hong",
+        ""
+      ],
+      [
+        "L",
+        "Zhe School",
+        ""
+      ]
+    ],
+    "6": [],
+    "7": [
+      [
+        "C",
+        "Chan Buddhism",
+        ""
+      ],
+      [
+        "P",
+        "Bodhidharma",
+        ""
+      ],
+      [
+        "P",
+        "Puti Damo",
+        ""
+      ],
+      [
+        "P",
+        "Wu",
+        ""
+      ],
+      [
+        "L",
+        "Nanjing",
+        ""
+      ],
+      [
+        "L",
+        "Yangzi",
+        ""
+      ],
+      [
+        "L",
+        "Henan province",
+        ""
+      ],
+      [
+        "L",
+        "Shaolin monastery",
+        ""
+      ],
+      [
+        "L",
+        "Shaoshi mountain",
+        ""
+      ],
+      [
+        "C",
+        "Chan",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Zhou Chen",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "Ding Yunpeng",
+        ""
+      ],
+      [
+        "L",
+        "Anhui",
+        ""
+      ],
+      [
+        "L",
+        "Mount Huang",
+        ""
+      ],
+      [
+        "L",
+        "Yellow Mountains",
+        ""
+      ],
+      [
+        "L",
+        "Heavenly Citadel Peak",
+        ""
+      ],
+      [
+        "P",
+        "Yellow emperor",
+        ""
+      ],
+      [
+        "L",
+        "Mount Huang",
+        ""
+      ],
+      [
+        "L",
+        "Anhui province",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "L",
+        "Xicun",
+        ""
+      ],
+      [
+        "L",
+        "Guangdong province",
+        ""
+      ],
+      [
+        "L",
+        "Xicun",
+        ""
+      ],
+      [
+        "L",
+        "Jingdezhen",
+        ""
+      ],
+      [
+        "L",
+        "Jiangxi province",
+        ""
+      ]
+    ],
+    "12": [
+      [
+        "C",
+        "Buddhist",
+        ""
+      ],
+      [
+        "C",
+        "Buddhism",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1602,
+      "output": 317,
+      "cost_upper_cny": 0.00574
+    }
+  ]
+}

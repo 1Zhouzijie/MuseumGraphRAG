@@ -1,0 +1,198 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "3bad80a7c728c3f39988464c5f49572db70ff6b001d79dc882ef1ef7deff702c",
+    "91fe4a369e8d84f7124c940ca7d7b2b039b719bea17d11cdc26bcf861395c3d4",
+    "cb7ecd5eeb0b096b4a616131a71d3374dc34ca0a84ced43264af1ef7e8c6a0b0",
+    "6065b8f5596a8a94b672b5d09560f21a4a85bee111a65ed1cbdca3fd9dd4d3bc",
+    "d7adf73280dadbec85f00b0d7ff9f44f62481bb59a229adcaec641c843c2132d",
+    "8c585e3fe5e98a39816a4b67187bf23af5f2d7ba05ac8dd1ecc6bb0995a5924a",
+    "6bac1d604d01b98202b5fc160a6322fb9c2b295774c6c89563c0bc49bea9f674",
+    "6d83818e7a54a8535722b427f5abea30397e8e548199362b60f9c385c524541c",
+    "4921c066198ff6fb50b89ce88206356efd86f626df7672555c5bc2c5d5ba2188",
+    "d3a421d18b784c570307228b1f08ae38e45edea80f5a5b5753c5e26a3e90dfb3",
+    "7d297537fe3a6ec0c453d3e59aacdff143429eafab5645507274392a8ae13cc7",
+    "505fd7285528b63416e45a590d81546449dd19b4ca22d86249341e0cd554af8b"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [],
+    "3": [
+      [
+        "P",
+        "Tang Dynasty",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Mi Youren",
+        ""
+      ],
+      [
+        "P",
+        "Mi Fu",
+        ""
+      ],
+      [
+        "L",
+        "Northern Song",
+        ""
+      ],
+      [
+        "L",
+        "Yangzi River",
+        ""
+      ],
+      [
+        "L",
+        "Xinchang",
+        ""
+      ],
+      [
+        "L",
+        "Zhejiang province",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "S",
+        "Mahāprajñāpāramitā Sūtra",
+        ""
+      ],
+      [
+        "S",
+        "Perfection of Wisdom Sutra",
+        ""
+      ],
+      [
+        "S",
+        "摩訶般若波羅蜜多經",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "P",
+        "Xuanzang",
+        ""
+      ],
+      [
+        "C",
+        "Mahāyāna Buddhism"
+      ],
+      [
+        "C",
+        "Buddhism"
+      ],
+      [
+        "L",
+        "India",
+        ""
+      ],
+      [
+        "L",
+        "Western Paradise",
+        ""
+      ]
+    ],
+    "6": [],
+    "7": [
+      [
+        "L",
+        "Chu",
+        ""
+      ],
+      [
+        "L",
+        "South China",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Jingdezhen",
+        ""
+      ],
+      [
+        "L",
+        "Ming",
+        ""
+      ],
+      [
+        "L",
+        "Qing",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "C",
+        "literati"
+      ],
+      [
+        "L",
+        "Jingdezhen",
+        ""
+      ],
+      [
+        "L",
+        "Qing dynasty",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "L",
+        "Ming dynasty",
+        ""
+      ],
+      [
+        "L",
+        "Jiajing period",
+        ""
+      ],
+      [
+        "L",
+        "Qing",
+        ""
+      ],
+      [
+        "P",
+        "Kangxi",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "C",
+        "literati"
+      ],
+      [
+        "L",
+        "Qing dynasty",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1609,
+      "output": 299,
+      "cost_upper_cny": 0.00561
+    }
+  ]
+}

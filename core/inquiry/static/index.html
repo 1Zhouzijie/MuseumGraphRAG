@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f9f8f3">
+  <title>馆藏问答 · 中国艺术馆藏</title>
+  <link rel="icon" href="/seal.svg">
+  <link rel="stylesheet" href="/gallery.css">
+  <script defer src="/gallery.js"></script>
+</head>
+<body class="welcome">
+  <div id="landscape" aria-hidden="true"></div>
+  <header id="bar">
+    <a class="wordmark" href="/" aria-label="馆藏问答首页"><img src="/seal.svg" width="37" height="37" alt="">馆藏问答</a>
+    <nav aria-label="对话">
+      <button id="recent" aria-label="历史对话" type="button" aria-haspopup="dialog"><i data-icon="clock"></i>历史对话</button>
+      <button id="fresh" type="button"><i data-icon="new"></i>新对话</button>
+    </nav>
+  </header>
+  <main>
+    <section id="greeting" aria-label="中国艺术馆藏">
+      <h1>中国艺术馆藏</h1>
+      <p>克利夫兰艺术博物馆</p>
+    </section>
+    <section id="thread" aria-label="问答记录" aria-live="polite"></section>
+    <div id="dock">
+      <form id="composer" autocomplete="off">
+        <div id="attachment" hidden><img alt="待查询图片"><button type="button" aria-label="移除图片" data-icon="close"></button></div>
+        <textarea id="question" name="question" rows="2" maxlength="350" aria-label="提问" placeholder="输入作品名称、馆藏号，或直接提问"></textarea>
+        <div class="actions">
+          <input type="file" id="photo" accept="image/jpeg,image/png,image/webp" hidden>
+          <button type="button" id="attach" title="上传图片" aria-label="上传图片"><i data-icon="image"></i><span>上传图片</span></button>
+          <button type="submit" id="submit" aria-label="发送" title="发送" disabled><i data-icon="send"></i></button>
+        </div>
+      </form>
+      <div id="alert" role="status" hidden></div>
+    </div>
+  </main>
+  <a id="painting" href="https://clevelandart.org/art/1966.367" rel="noopener noreferrer" target="_blank" aria-label="查看髡残《春景图》的馆藏原页">髡残《春景图》局部<i data-icon="out"></i></a>
+  <dialog id="history" aria-labelledby="historyTitle">
+    <div class="dialogHead"><h2 id="historyTitle">历史对话</h2><button class="dismiss" aria-label="关闭" data-icon="close"></button></div>
+    <label class="find"><i data-icon="find"></i><input id="filter" type="search" placeholder="搜索对话" aria-label="搜索对话"></label>
+    <div class="scroll" id="sessions"></div>
+  </dialog>
+  <dialog id="details" aria-labelledby="detailTitle">
+    <div class="dialogHead"><h2 id="detailTitle">馆方资料</h2><button class="dismiss" aria-label="关闭" data-icon="close"></button></div>
+    <div class="scroll" id="detailBody"></div>
+  </dialog>
+</body>
+</html>

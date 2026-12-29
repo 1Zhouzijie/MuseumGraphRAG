@@ -1,0 +1,167 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "6aeeae0543fa0f714aff3429c61131a40e986a5763124efe17d5c8baec169feb",
+    "092a911b30b1ded70dc8694abe002ebb8e39a789192664ff323788d34aa887e0",
+    "4deacc34c1a275b11c765459cef25092e1a20d0ab042bfee56e7b8f141bd824e",
+    "10b8980b3c7b0d97eaa458b302ec46817339b3d6b24587540867d1442dbb1237",
+    "73af0d8d2453a414e3d62e3b4d2954f76a82a34e43be8fc30ccdcd98e7dd905c",
+    "f15ceb0a41da92c0c010de1962eafc9f77e4ab394eac877d51f9d5aa2f9682db",
+    "b8f94534d9c8f1690b8b51c4b737db1228973c48a26ca2995566f661ebd7938a",
+    "d9ff2c04ed65ca705c611ddb795a95d1060197c246ece0ea9e14c4dece9a6baf",
+    "372d12dc5fdabb4d37adb10d8ad2f3a225c536fa117eb537146addd55aaf5e2e",
+    "d2786e49a666d9f3ac1a773efa189fb76e7e6ac204553bef2eec2f01ca78c2fc",
+    "cbd5fd1e7a46243e5a0b8f37a1df236aab162fbd383e92dfcf9aa690c9a6766a",
+    "c4289a1b7329e5ad1371b4f84e8eb7495dabe6b211f61d33221bb1b523589e38",
+    "a1136e2c6d552a90951eca07cc4534f9f5d4e19ae7c87a97c5072ed0192d559d",
+    "6befa34d050c726d3161254e2f76fb31eca90428c11bd327fa51753959462cf4"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Zhao Mengfu",
+        ""
+      ],
+      [
+        "P",
+        "Li",
+        ""
+      ],
+      [
+        "P",
+        "Qiu Ying",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ],
+      [
+        "S",
+        "Heart Sutra",
+        ""
+      ]
+    ],
+    "1": [],
+    "2": [
+      [
+        "L",
+        "Jingdezhen",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "C",
+        "scholar-official",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Li Song",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ],
+      [
+        "P",
+        "Ningzong",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Li Anzhong",
+        ""
+      ],
+      [
+        "L",
+        "Kaifeng",
+        ""
+      ],
+      [
+        "L",
+        "Yangzi River",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "C",
+        "Buddha",
+        ""
+      ],
+      [
+        "C",
+        "Buddhas",
+        ""
+      ],
+      [
+        "C",
+        "Amida Buddha",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Wu Bing",
+        ""
+      ],
+      [
+        "L",
+        "Piling",
+        ""
+      ],
+      [
+        "P",
+        "Empress Li",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ]
+    ],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [
+      [
+        "L",
+        "Northeast Asia",
+        ""
+      ]
+    ],
+    "13": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1601,
+      "output": 232,
+      "cost_upper_cny": 0.005058
+    }
+  ]
+}

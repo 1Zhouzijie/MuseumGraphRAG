@@ -1,0 +1,161 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "1cd9dff394aac39939ddc888c81a8d89400fc698ddaddc14533651d6ce84f3b8",
+    "b7d9703b907a9e45fca29b402699a35d53869f501932c29dc1a53f3ae6a99d93",
+    "bf78c20c7be951bf55049b54e79d430fbd7cf2b38b3ba7f0265ac909bf2849d6",
+    "617f5c873edbed109aec40fe322b0968564fa7ef2ebfff335b9b87b2742bf38d",
+    "c1acedc6fd86a126ab47cc0dd08077542f92a4a7e583a48dca4ccf9a25c1c6b9",
+    "9bc55e77c4a7d1da029a10a12f3d0bbaa47c82ec8b0334b19586088e7771b435",
+    "c9aa0534c23981b04b703a4daa5f9802e2e956f3ef0ce629f0980d974c7f717c",
+    "6a3d52730d49fd424bf3eb5a166ab2a369e8a35bfe1599eff6ce3cabd222e64d",
+    "405261e4a3306ad24be5ad5215912375f5c7a6abacd21db2225fca3efb4988ff",
+    "b9d65ad2d5e9f8a274cd80d955092928cf8b51abf3b53669c75c7c3218372399",
+    "15b032347537493665fcecbebaf1b3b7004f0d210632ad0b7d387d97fbfaf365",
+    "e57bbf30370f7c06654e699f68ca363b06b0a9ce59c0f1e2a67041b70dc21982",
+    "3f6d90b41ae44386f5e2ede8ba55a8ceb6d75889d6ff7cb3027045b7ac397db4",
+    "8c664826622762cdc0bfce97cdc57d9630743eaf97131e2bfe2c77bc70d215f7",
+    "bba3284cdc03bdb1f37c2b8a658be35d85fbf604ecf7b1d48d8c1c571d773b7b",
+    "f83f14f1965b1b7738ddd7cac8c40b0c65d69685a170a608c69d774d27f2541c"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "P",
+        "Yongzheng",
+        ""
+      ]
+    ],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [
+      [
+        "P",
+        "Qing",
+        ""
+      ]
+    ],
+    "6": [],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [
+      [
+        "L",
+        "Fujian",
+        ""
+      ],
+      [
+        "L",
+        "Jian",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "C",
+        "Taoism",
+        ""
+      ],
+      [
+        "P",
+        "Han",
+        ""
+      ]
+    ],
+    "12": [
+      [
+        "L",
+        "Yaozhou",
+        ""
+      ],
+      [
+        "L",
+        "Tang",
+        ""
+      ],
+      [
+        "L",
+        "Northern Song",
+        ""
+      ],
+      [
+        "L",
+        "Yue",
+        ""
+      ]
+    ],
+    "13": [
+      [
+        "L",
+        "Cizhou",
+        ""
+      ]
+    ],
+    "14": [
+      [
+        "P",
+        "Guanyin",
+        ""
+      ],
+      [
+        "P",
+        "Avalokiteshvara",
+        ""
+      ],
+      [
+        "L",
+        "South Seas",
+        ""
+      ],
+      [
+        "L",
+        "Dehua",
+        ""
+      ],
+      [
+        "L",
+        "Fujian",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "15": [
+      [
+        "P",
+        "Zhou",
+        ""
+      ],
+      [
+        "P",
+        "Shang",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1526,
+      "output": 211,
+      "cost_upper_cny": 0.00474
+    }
+  ]
+}

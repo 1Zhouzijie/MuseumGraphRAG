@@ -1,0 +1,163 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "3757983a37b00cf52db4d6fb0631ef1689cf7afb07f198330128b8d4e7f59340",
+    "fe586566baf7c3cfcc2a6aa04c79b3b1a2aae2d74feab9cf0174fa085445acaa",
+    "a6b1f8d7c0210da4ef52ea6c92f468dac1f27c8559d786af5571f3fbf8cb021b",
+    "265aa5e343b6f5c686833297bf29ad552a1aa102cdbae8465a46b128927be473",
+    "bf858018929fcfd78cb9ecb286b5088c22686051b649b86f8b69ba6db3941833",
+    "df94477d7c578d7b3163bc959990207d0e5481b1db0a240cb40145d8093405ac",
+    "3815beb5a864e709921420f182a51abbf3b67d10bcb71769cae6f269719f0a7e",
+    "ef41774f50272f75ebfe2b1d7951779de9a8446c17342995e08b629304864656",
+    "868682c5ca5a2cc66e258e16aedac241b7a520c1daf3001bab1217cec9b3e9a3",
+    "b89ed533ceb779fbc3351e777f04a23c27a97b1ab937e08713f21a2255a8c160",
+    "f27a0645d55e0c3d0dc20530e972dcd117e2fc752f6de86a221370be772f3e7b",
+    "ff97c6f7302bdc895f6fe4663492adfb89350d859a76d12b9e06739d832fe2b5"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Irene Chou",
+        ""
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Irene Chou",
+        ""
+      ],
+      [
+        "P",
+        "Lu Jiuyuan",
+        ""
+      ],
+      [
+        "C",
+        "neo-Confucian",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "C",
+        "scholars",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Michael Cherney",
+        ""
+      ],
+      [
+        "P",
+        "Zhu Derun",
+        ""
+      ],
+      [
+        "S",
+        "Hunlun tu",
+        ""
+      ],
+      [
+        "S",
+        "Primordial Chaos",
+        ""
+      ],
+      [
+        "S",
+        "Cosmic Circle",
+        ""
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Tao Yuanming",
+        ""
+      ],
+      [
+        "S",
+        "Drinking Wine",
+        ""
+      ],
+      [
+        "C",
+        "scholars",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [
+      [
+        "L",
+        "Yuan",
+        ""
+      ],
+      [
+        "L",
+        "Ming",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "L",
+        "Southern Song",
+        ""
+      ],
+      [
+        "L",
+        "Yuan",
+        ""
+      ],
+      [
+        "P",
+        "Songtian",
+        ""
+      ]
+    ],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [
+      [
+        "L",
+        "Cizhou",
+        ""
+      ],
+      [
+        "L",
+        "Yuan",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1545,
+      "output": 222,
+      "cost_upper_cny": 0.004866
+    }
+  ]
+}

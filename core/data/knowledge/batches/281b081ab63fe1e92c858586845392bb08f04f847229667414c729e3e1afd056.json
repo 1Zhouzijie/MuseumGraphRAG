@@ -1,0 +1,137 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "ccb2206795b69758ee41e6f985813d0bc85570149d1ca16080ae5faf09e7044a",
+    "1ee26b1123f847affb1161c9d142790bde3f174a7582dc6bbd5c961b543db0ef",
+    "0aa1dd5b97a9da113a547d9fa9be14e3ae1c86afec5bdf5c7ae70529e7afb6f2",
+    "10d73be7a8f2d6c0791202b047216cc95cd7a51bc39dcc087b4e20502b23760d",
+    "9a4308d3a2d51c4ded2050db52b55b6c0bdd83adccccdcd158c1053dfa824312",
+    "c7614d81b9d3d2fd65aa6d4f2b69d2f0d23bc96801c54793935bdbc9c925745e",
+    "55c770afe8428cae992ea5b9be9dd042cdc0b219193a523ed817aa7e4a10300b",
+    "60a3f65bfeb963dc9ced6ddf953f2925fb70116fc439727e16f103d20d6ce80b",
+    "b5824323461064837379cc314fc410ace157e0271a38970b3708302ec50fc391",
+    "de40790c7e8c5c019c6618925b8bb65f543d457ca1004d286362d1bf90e5dc71",
+    "6dff2fbc082ca5efde3786d3b254519acef332175b585f31bbd9131d4df736ea",
+    "ac3ce53fe51552f670e856c40d16e827f40b3c09a67850c30b7b6af7ccb7f246",
+    "dc1aee0f5f90add1fb70c16b0c3ca22140214f42e1a50f42b06c74bedda6d3fd",
+    "b5cca3c0e1d17041d3ef375050c78e1b37cea49f97358832dd1bf81a65fe87ba",
+    "f78c03d9bd7ec163b4fabd9715956219fc37928793985ace69729efbcd0495d7",
+    "b1d45087546a768c2793d0ec219046d5810e3c0a761ebcd3850c5247b30ac894"
+  ],
+  "response": {
+    "0": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "1": [],
+    "2": [
+      [
+        "L",
+        "Northeast China",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Wang Hui",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Xiao Yuncong",
+        ""
+      ],
+      [
+        "L",
+        "Wuhu",
+        ""
+      ],
+      [
+        "L",
+        "Anhui province",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [
+      [
+        "P",
+        "Wen Boren",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Lin Bu",
+        ""
+      ],
+      [
+        "C",
+        "hermit",
+        ""
+      ],
+      [
+        "L",
+        "West Lake",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ]
+    ],
+    "8": [],
+    "9": [
+      [
+        "P",
+        "Qi",
+        ""
+      ]
+    ],
+    "10": [],
+    "11": [
+      [
+        "P",
+        "C. C. Wang",
+        ""
+      ]
+    ],
+    "12": [],
+    "13": [
+      [
+        "P",
+        "Zhu Da",
+        ""
+      ],
+      [
+        "P",
+        "Guo Zhongshu",
+        ""
+      ],
+      [
+        "P",
+        "Zhu Da",
+        ""
+      ]
+    ],
+    "14": [],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 846,
+      "output": 185,
+      "cost_upper_cny": 0.003172
+    }
+  ]
+}

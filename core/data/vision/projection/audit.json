@@ -1,0 +1,43 @@
+{
+ "database": "cma_visual",
+ "base": [
+  6577,
+  20882
+ ],
+ "counts": [
+  5075,
+  12112
+ ],
+ "checks": [
+  {
+   "label": "WorkRef",
+   "query": "MATCH (n:WorkRef) RETURN n.artid,n.accession",
+   "total": 2516,
+   "digest": "6706169846192ebd53eb638021ad3a8b0552592f49b0435640f67e54f4269bf9"
+  },
+  {
+   "label": "ViewAsset",
+   "query": "MATCH (n:ViewAsset) RETURN n.uid,n.detail,n.policy",
+   "total": 2516,
+   "digest": "230fb05704ed7a01918ca581f0f6d9e050288aafe8a24124ff880567b9d1ee67"
+  },
+  {
+   "label": "VisualCue",
+   "query": "MATCH (n:VisualCue) RETURN n.uid,n.kind,n.title",
+   "total": 43,
+   "digest": "54438dc7a6ef6ff83b488c9e4da241e1b0fb75f27fdaaa1e2cfe4d137f0d2708"
+  },
+  {
+   "label": "HAS_VIEW",
+   "query": "MATCH (a:WorkRef)-[n:HAS_VIEW]->(b:ViewAsset) RETURN a.artid,b.uid,n.license",
+   "total": 2516,
+   "digest": "cfc23e13d52d3d273406f5e9e4752a478747b54334bc6831de51f9b0b7ec0e87"
+  },
+  {
+   "label": "VLM_SUGGESTS",
+   "query": "MATCH (a:ViewAsset)-[n:VLM_SUGGESTS]->(b:VisualCue) RETURN a.uid,b.uid,n.origin",
+   "total": 9596,
+   "digest": "15a46df59c911bfb8ba3ebe069299d2b6138b857507da153b9cdb04060c46061"
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "49b7d851541fa19f82e80874cc448713b091e97b6b2e736e0737278a544ca1e3",
+    "4fa479f0445f2d7050db83ab13f53d2391413d1c07bb678f5b5b2e1dfba02389",
+    "8669b892c3898517b10cf350edc4f6e22f1dd10ffd7c9448217c08c3e1393beb",
+    "639a4790a8c41ea826a156ccb77571caacb4ef2207a0be1a589cf6225d987373",
+    "88c497a1522fcc43b4c41a4a51f38df3c682b40753be26b144e4df9ad6a7a741",
+    "4dcbee676fbe4b13586847d2feb23fc5757bb79a83f5e408f17cbd5d1476ea94",
+    "655e8c74b797ed7c87e7a2d5e742f55322a0923e65e99f60c76e178f103d6f35",
+    "9ce0d81e9e7c0730196615ccd3bceb2a2702919fa90a6b85522deb5706cc3bda",
+    "77170f643975a6d7ad6ab737fccfe00d0b0f1ceae72894829f4e57bcfd008254",
+    "96b5be9f6f5df29451e4eb770ea1d5ac37863e9f867d32b6efc7edb7f4db1ef4",
+    "84cfdc4fc0a3af7b3b8f55e31848a8e62493618181fe28ecc07bfc900fa39e1d"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "P",
+        "Liangzhu",
+        "良渚"
+      ]
+    ],
+    "2": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "C",
+        "Chan Buddhist",
+        ""
+      ],
+      [
+        "P",
+        "Guanyin",
+        "观音"
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Lizong",
+        "理宗"
+      ],
+      [
+        "P",
+        "Wang Wei",
+        "王维"
+      ],
+      [
+        "S",
+        "Walking to where the water ends, I sit and watch when clouds arise",
+        ""
+      ],
+      [
+        "P",
+        "Ma Lin",
+        "马麟"
+      ],
+      [
+        "C",
+        "Chan",
+        ""
+      ],
+      [
+        "C",
+        "literati-officials",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        "杭州"
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Lizong",
+        "理宗"
+      ],
+      [
+        "P",
+        "Wang Wei",
+        "王维"
+      ],
+      [
+        "S",
+        "Walking to where the water ends, I sit and watch when clouds arise",
+        ""
+      ],
+      [
+        "P",
+        "Ma Lin",
+        "马麟"
+      ],
+      [
+        "C",
+        "Chan",
+        ""
+      ],
+      [
+        "C",
+        "literati-officials",
+        ""
+      ],
+      [
+        "L",
+        "Hangzhou",
+        "杭州"
+      ],
+      [
+        "P",
+        "Zhang Daqian",
+        "张大千"
+      ]
+    ],
+    "7": [
+      [
+        "L",
+        "Guangming Ding",
+        "光明顶"
+      ],
+      [
+        "L",
+        "Huangshan",
+        "黄山"
+      ],
+      [
+        "L",
+        "Mt. Huang",
+        ""
+      ],
+      [
+        "L",
+        "Yellow Mountain",
+        ""
+      ],
+      [
+        "P",
+        "Mei Qing",
+        "梅清"
+      ],
+      [
+        "S",
+        "Sea of Clouds",
+        ""
+      ]
+    ],
+    "8": [],
+    "9": [],
+    "10": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1572,
+      "output": 287,
+      "cost_upper_cny": 0.00544
+    }
+  ]
+}

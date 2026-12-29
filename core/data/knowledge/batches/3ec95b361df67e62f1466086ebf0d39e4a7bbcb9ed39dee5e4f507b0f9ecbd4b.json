@@ -1,0 +1,126 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "b3b6f13b0447acb844f3a65de310a31b9286e7ceda7cb8100bccfea3f3f2378d",
+    "740e459e1dcb9caf5b498b0608cc623dcdca6cefa3703afe0ad8610a451791ef",
+    "e9372f63763bd1730875af0befea718095ff1cef5eca7fc1986696023bcb679a",
+    "ae1125f7d174e25786f0e16e08950abaf470f661364b0515e0a4bee1bef93e56",
+    "c1973acb06bbdcf49214885287f447cb5bbf684ad7e7b01effd7b411ad7a9e77",
+    "d46686a20a923c1eba076af2d0d68c07186fff4201255ab91a592d548abaa6d0",
+    "aece118deb5ba6e2999d33b70a0ce9e44584c0d9e03520a447b87bb40c114fd0",
+    "c6f8f979676e74f5b3d266db4d0abbb48bef009daf48bbbec0fd8055eb9f0917",
+    "54208c7f0d1e253ca4a209bfd92f5f4368de390b76335594d4fb8d7ae807edb6",
+    "16d386ec5c5ac8743f44190797277f073cfc31b1c8d2d9d06c1ad7f871e9c9d4",
+    "2cb4b4214708a7d50fa5e21f507c1930c210e4a70cac7ce35a4ef28d7c3a1320",
+    "a03628ad9ae4508b2a4274ca93a5bf501fa9e6812a70074dd1f3b84a1ea3dae5",
+    "90726c079693f07b0a6b0a79eaa2ddf759c66b077a9ffb03d86778c57419eedd",
+    "caf06b34c070ddb45b998857954f866a5b0830e3880452e330df6b6a801118ff",
+    "5ff87155d9d41b53030d48f1c65349b1fd381f430374ce6bbab280fc2d51ca24",
+    "eed7c0faad9cb1230ffb8df863ed3077df2c9fae989a52f05fcf4e6df21b7f29"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [
+      [
+        "P",
+        "Kangxi emperor",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "L",
+        "Jingdezhen",
+        "景德镇"
+      ]
+    ],
+    "4": [],
+    "5": [],
+    "6": [
+      [
+        "P",
+        "Shen Zhou",
+        "沈周"
+      ],
+      [
+        "L",
+        "Pagoda of the Cloudy Cliff Monastery",
+        ""
+      ],
+      [
+        "L",
+        "Tiger Hill",
+        "虎丘"
+      ],
+      [
+        "L",
+        "State of Wu",
+        "吴国"
+      ]
+    ],
+    "7": [
+      [
+        "L",
+        "Five Sage Terrace",
+        ""
+      ],
+      [
+        "L",
+        "Tiger Hill",
+        "虎丘"
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "Shen Zhou",
+        "沈周"
+      ],
+      [
+        "L",
+        "Thousand Acres of Clouds",
+        ""
+      ]
+    ],
+    "9": [],
+    "10": [
+      [
+        "P",
+        "Wanli",
+        "万历"
+      ]
+    ],
+    "11": [
+      [
+        "P",
+        "Qianlong Emperor",
+        "乾隆帝"
+      ],
+      [
+        "S",
+        "Portraits of the Qianlong Emperor and His Twelve Consorts",
+        ""
+      ]
+    ],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [
+      [
+        "P",
+        "Emery May Holden Norweb",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 735,
+      "output": 207,
+      "cost_upper_cny": 0.003126
+    }
+  ]
+}

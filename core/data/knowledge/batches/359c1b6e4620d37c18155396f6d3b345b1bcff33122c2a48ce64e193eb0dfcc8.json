@@ -1,0 +1,150 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "4f7ff3d6059a8154621824e8f3adaad5c7d861a7ed8b74e7db7b1afce1ad13f9",
+    "3e5e65451b3e010f310eadb350f12ada2ca3f9e874f8ffe48b00ce2de23cafde",
+    "c69417cdb8ef276b6b4b482783e0732558c45a238fb6ebfa39f742e7713143cc",
+    "0e0dc6cc0068a59db6eb485420e5eb79f17501d68d477b6b1e0d907ee141a34a",
+    "8f8f13f15e27875e7f595bd72177e95c50ebab4409a68f05aac48907ab3d99f3",
+    "449fa5c025c353ae07adc40156b77f5eeb2c28279fea9e48800fd07b0f2441d0",
+    "05598c85c4a0c6b56f2229c3fca9432096da5041e5b9e8b656cc4d8f0a5700dc",
+    "a2a0088b335872fd60449a06e09800ac25c574f6d75cdc5e3ff816e43fa99d76",
+    "d7e95bb657f13bf2d299d69995a2ebf1dcf049cfe41c4aa0c0c3f61f78a6cba7",
+    "ea189f47148c0ac78f9453d755a1b5c88aded15adbddeb49e698cf559400de35",
+    "d33ecc870921c7bdd34ebd887a201829a523f32a5a0ec9b5558aa4e822e2e87c",
+    "43c740c7022c840dd560fa914f67773ad043ed470ce57b82181792e82464bca3",
+    "9baad7107080969ab0808a36561cc09bd1a5441d6c13f3383be668b22ac72096",
+    "45dd0f2ab227909e5ff848ca1254f397fbeae1a412b9aae105594d47b21b1029",
+    "dcfa313790c2870240453676d49e311d4e707cf9fcbe9c1f3431a493f41b783e",
+    "2f37f49b28397fa2df219a03a3a82239b510d0bfcf4eda7cade062fd92537913"
+  ],
+  "response": {
+    "0": [],
+    "1": [],
+    "2": [
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "Qing dynasty",
+        ""
+      ],
+      [
+        "L",
+        "China",
+        ""
+      ],
+      [
+        "L",
+        "the West",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Xugu",
+        ""
+      ],
+      [
+        "P",
+        "Mr. Youshan",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Shi Shenyi",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Wu Rangzhi",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Hua Yan",
+        ""
+      ]
+    ],
+    "7": [],
+    "8": [],
+    "9": [
+      [
+        "P",
+        "Hung Hsien",
+        ""
+      ],
+      [
+        "L",
+        "Taiwan",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "L",
+        "Japan",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "C",
+        "Chan"
+      ]
+    ],
+    "12": [
+      [
+        "C",
+        "Chan"
+      ],
+      [
+        "C",
+        "Zen"
+      ],
+      [
+        "C",
+        "Buddhism"
+      ],
+      [
+        "P",
+        "Yueshan",
+        ""
+      ],
+      [
+        "L",
+        "Fujian"
+      ],
+      [
+        "L",
+        "Manpukuji"
+      ],
+      [
+        "L",
+        "Japan"
+      ]
+    ],
+    "13": [],
+    "14": [],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 846,
+      "output": 198,
+      "cost_upper_cny": 0.003276
+    }
+  ]
+}

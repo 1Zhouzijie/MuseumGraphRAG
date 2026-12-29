@@ -1,0 +1,104 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "6aca73e41068cfd9ada5e56e193d84664a4b6e0dc0adf9a80e6c1f7b2fcc533e",
+    "d6b140ec93e50471f7e7d84636cffa0cb48ac70923bd25fd40eccb2126ee32af",
+    "6dff92bcc1d616d60d911663f83c924a989fd28677ede00abe38b5544b0deefe",
+    "7106f654471848915406e2694074f5b71917280058913bffca4802e639801b61",
+    "85748f94731247438b83e01482bbc661cb0e22188e6c33b0f98de3a6e19a0774",
+    "b025f76caefe4cf53414f4a731aeb5f9936921eda5827530df36eded8235c590",
+    "3a504b2c34b38aff5124fdddfa1e7663b1e218bc4556340d5bd4c690b3c7b09c",
+    "1bf31b489d804095ef51e2927168455147cf5eb8b1f36a219dc216dfee97097d",
+    "449a1bfee70c3ac873cb6bd51f173ccf8059f703f61092a9fc9804d27f54b335",
+    "a75c936aa2a5a976f94a206309f365ec910fb0529181e8706116fe2e26d26ef7",
+    "c4ebda7dfe4067cb8a98546bb0da77c7ca1ec4f4effaaf92792579d812d1c257",
+    "8b10ad857224c9098cef9d32284f92c8dcf83d444059a3d75c739d2e596ccd10",
+    "8d66f6a80c2660067e3b9c3bdb7aae80a150824cecd65200eaf8c15e69e05782",
+    "a470fa46d5b93ab925b8548ee4a81b91435627473874d09edb56c3d0d1a9925a",
+    "8e1e8fe2d3bfc916d38c506b9a8af7e5d95708f389ea6a4b51d0d92b495813a5",
+    "e72144810d0fd4a9fa52b61a03aa01e5c8c4dad02e749db3386f06f2c63bd424"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Mao",
+        ""
+      ]
+    ],
+    "1": [],
+    "2": [
+      [
+        "P",
+        "Chairman Mao",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "L",
+        "Leipzig",
+        ""
+      ]
+    ],
+    "4": [],
+    "5": [
+      [
+        "P",
+        "Zhu Meicun",
+        ""
+      ],
+      [
+        "P",
+        "Wu Hufan",
+        ""
+      ],
+      [
+        "L",
+        "Shanghai",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Wu Hufan",
+        ""
+      ],
+      [
+        "L",
+        "Shanghai",
+        ""
+      ]
+    ],
+    "7": [],
+    "8": [],
+    "9": [
+      [
+        "P",
+        "Lu Xun",
+        ""
+      ],
+      [
+        "P",
+        "Käthe Kollwitz",
+        ""
+      ]
+    ],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 742,
+      "output": 142,
+      "cost_upper_cny": 0.00262
+    }
+  ]
+}

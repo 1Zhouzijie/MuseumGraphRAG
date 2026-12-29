@@ -1,0 +1,141 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "4a6f2497457c99b2cf5cacbb34415f9ed1029dfdc3fff320d554da5aec516ce8",
+    "9e53bb44bd0d50926caa511e24307efcb2908af031c1f8c5c691854ca15fb032",
+    "7f174fb3be437910bf8a1d281f387631f33c4b26d31aac95912f62073406a3f6",
+    "81f4641dbd93f74a4480ba3cebb17c20e681372bac3eda3f80d08fdb27948fd3",
+    "f4cc03fdd6638a980c664034cd3d3ff0c4f7911954eaae90736189d31ddd3f3c",
+    "34462b3b08f708d6c2287129faf7d6cc3d999beebf7b1f071c3ceb8dafa3ec06",
+    "362525ca32cf038fb846371144ba6d0f2ffc91a1f55bfc63405df073884ef257",
+    "0252fcccffccec3335a8f30d6834a4cea0a61061ce6dc19ad2f3276c6bdbd15e",
+    "6ceb3fd5dc99d9788917659ba4beb6b859e6af97e619241696f68f4e72a35ede"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "P",
+        "Liang Kai",
+        "梁楷"
+      ],
+      [
+        "P",
+        "Emperor Ningzong",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist"
+      ],
+      [
+        "C",
+        "Chan (Zen) Buddhism"
+      ],
+      [
+        "C",
+        "Buddhist"
+      ]
+    ],
+    "2": [],
+    "3": [
+      [
+        "L",
+        "Potala",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "L",
+        "Jiangnan",
+        ""
+      ]
+    ],
+    "5": [],
+    "6": [
+      [
+        "L",
+        "Anhui province",
+        ""
+      ],
+      [
+        "P",
+        "Wang Shishen",
+        ""
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ],
+      [
+        "L",
+        "Grand Canal",
+        ""
+      ],
+      [
+        "L",
+        "Yangzhou",
+        ""
+      ],
+      [
+        "P",
+        "Wang",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Wen Boren",
+        ""
+      ],
+      [
+        "P",
+        "Wen Boren",
+        ""
+      ],
+      [
+        "P",
+        "Wen Zhengming",
+        ""
+      ],
+      [
+        "C",
+        "literati"
+      ],
+      [
+        "P",
+        "Wen Boren",
+        ""
+      ],
+      [
+        "P",
+        "Wang Shizhen",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Hangzhou",
+        ""
+      ],
+      [
+        "L",
+        "Japan",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1519,
+      "output": 200,
+      "cost_upper_cny": 0.004638
+    }
+  ]
+}

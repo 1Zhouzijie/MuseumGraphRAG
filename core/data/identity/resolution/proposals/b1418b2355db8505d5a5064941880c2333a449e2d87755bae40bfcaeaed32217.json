@@ -1,0 +1,187 @@
+{
+ "spec": {
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "task": "name9",
+  "system": "任务是跨语言艺术人名匹配。仅依据每一对中文姓名与英文或拼音姓名判断能否互为译名。允许繁简、次序差异、传统转写和可靠别号，不要仅凭同姓、同朝代认同。用 yes、no、unknown 之一。输入没有人物编号、来源与参考答案。逐行输出 JSON {\"rows\":[[序号,\"yes|no|unknown\"]]}，不准漏行。",
+  "data": {
+   "pairs": [
+    [
+     1,
+     "郭敏",
+     "Guo Min"
+    ],
+    [
+     2,
+     "洪範",
+     "Hong Fan"
+    ],
+    [
+     3,
+     "華喦",
+     "Hua Yan"
+    ],
+    [
+     4,
+     "黃公望",
+     "Huang Gongwang"
+    ],
+    [
+     5,
+     "黃愼",
+     "Huang Shen"
+    ],
+    [
+     6,
+     "洪嫻",
+     "Hung Hsien"
+    ],
+    [
+     7,
+     "周綠雲",
+     "Irene Chou"
+    ],
+    [
+     8,
+     "蒋 汉 亭",
+     "Jiang Hanting"
+    ],
+    [
+     9,
+     "焦秉真",
+     "Jiao Bingzhen"
+    ],
+    [
+     10,
+     "藍瑛",
+     "Lan Ying"
+    ],
+    [
+     11,
+     "李安忠",
+     "Li Anzhong"
+    ],
+    [
+     12,
+     "李公麟",
+     "Li Gonglin"
+    ],
+    [
+     13,
+     "李華弌",
+     "Li Huayi"
+    ],
+    [
+     14,
+     "李鱔",
+     "Li Shan"
+    ],
+    [
+     15,
+     "李升",
+     "Li Sheng"
+    ],
+    [
+     16,
+     "李士達",
+     "Li Shida"
+    ],
+    [
+     17,
+     "李嵩",
+     "Li Song"
+    ],
+    [
+     18,
+     "李祐",
+     "Li You"
+    ]
+   ]
+  },
+  "limit": 580
+ },
+ "result": {
+  "rows": [
+   [
+    1,
+    "yes"
+   ],
+   [
+    2,
+    "yes"
+   ],
+   [
+    3,
+    "yes"
+   ],
+   [
+    4,
+    "yes"
+   ],
+   [
+    5,
+    "yes"
+   ],
+   [
+    6,
+    "yes"
+   ],
+   [
+    7,
+    "yes"
+   ],
+   [
+    8,
+    "yes"
+   ],
+   [
+    9,
+    "yes"
+   ],
+   [
+    10,
+    "yes"
+   ],
+   [
+    11,
+    "yes"
+   ],
+   [
+    12,
+    "yes"
+   ],
+   [
+    13,
+    "yes"
+   ],
+   [
+    14,
+    "yes"
+   ],
+   [
+    15,
+    "yes"
+   ],
+   [
+    16,
+    "yes"
+   ],
+   [
+    17,
+    "yes"
+   ],
+   [
+    18,
+    "yes"
+   ]
+  ]
+ },
+ "result_sha": "44dc05fa67bb3638dd622e263892f2f3f37b682fc301473d4ca6a48b394e81a3",
+ "usage": {
+  "stage": "name9",
+  "model": "deepseek-flash",
+  "input": 317,
+  "output": 95,
+  "cost_upper_cny": 0.001394
+ }
+}

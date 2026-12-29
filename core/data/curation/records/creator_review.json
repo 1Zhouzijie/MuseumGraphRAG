@@ -1,0 +1,117 @@
+[
+  {
+    "names": [
+      "Sheng Mou",
+      "盛懋"
+    ],
+    "ids": [
+      6269,
+      31494
+    ],
+    "records": [
+      {
+        "id": 6269,
+        "name": "Sheng Mou",
+        "name_original": "盛懋",
+        "name_simplified": "盛懋",
+        "description": "Sheng Mou (Tzu-chao) (Chinese, active c. 1330–1369)",
+        "birth_year": "",
+        "death_year": "",
+        "credits": [
+          {
+            "artwork_id": 99451,
+            "accession_number": "1919.1021",
+            "source_path": "creators[0]",
+            "role": "artist",
+            "qualifier": "after",
+            "extent": ""
+          }
+        ],
+        "accessions": [
+          "1919.1021"
+        ]
+      },
+      {
+        "id": 31494,
+        "name": "Sheng Mou",
+        "name_original": "盛懋",
+        "name_simplified": "盛懋",
+        "description": "Sheng Mou (Chinese, active c. 1310–1350)",
+        "birth_year": "",
+        "death_year": "1350",
+        "credits": [
+          {
+            "artwork_id": 139831,
+            "accession_number": "1963.589",
+            "source_path": "creators[0]",
+            "role": "artist",
+            "qualifier": "",
+            "extent": ""
+          }
+        ],
+        "accessions": [
+          "1963.589"
+        ]
+      }
+    ],
+    "decision": "保留独立馆方 ID，列为同名复核候选",
+    "reason": "馆方主显示姓名相同，人物说明或活动年代写法不同。现有记录缺少可确认两条档案属于同一人的交叉标识，逐条保留署名限定。"
+  },
+  {
+    "names": [
+      "松田"
+    ],
+    "ids": [
+      11877,
+      37755
+    ],
+    "records": [
+      {
+        "id": 11877,
+        "name": "Song Tian",
+        "name_original": "松田",
+        "name_simplified": "松田",
+        "description": "Song Tian (Chinese, active 1300s)",
+        "birth_year": "1300",
+        "death_year": "1399",
+        "credits": [
+          {
+            "artwork_id": 174005,
+            "accession_number": "2015.498",
+            "source_path": "creators[0]",
+            "role": "artist",
+            "qualifier": "",
+            "extent": ""
+          }
+        ],
+        "accessions": [
+          "2015.498"
+        ]
+      },
+      {
+        "id": 37755,
+        "name": "Ge Shuying",
+        "name_original": "松田",
+        "name_simplified": "松田",
+        "description": "Ge Shuying (Chinese, active 1300s)",
+        "birth_year": "",
+        "death_year": "",
+        "credits": [
+          {
+            "artwork_id": 149682,
+            "accession_number": "1979.70",
+            "source_path": "creators[0]",
+            "role": "artist",
+            "qualifier": "",
+            "extent": ""
+          }
+        ],
+        "accessions": [
+          "1979.70"
+        ]
+      }
+    ],
+    "decision": "保留独立馆方 ID，列为同名复核候选",
+    "reason": "存在相同名称写法，但馆方主显示姓名不同。跨语种名称或年代相合不足以判定同一人，保留各自的馆藏署名关系。"
+  }
+]

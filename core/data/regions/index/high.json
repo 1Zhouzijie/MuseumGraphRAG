@@ -1,0 +1,16 @@
+{
+  "policy": "55688c3f55ad90469ab66f9c52b62a6faee2d65a1b8d8358f01b9534ff40c394",
+  "manifest": "e36fafe2e155731ddc60af99549a4f6d1dfb47968db79724b27aea5cb1b4818d",
+  "sha256": "30270f2c05f85945ca887e008f6db6bff2429e86169ae5125521a934d047db9b",
+  "images": 2516,
+  "device": "mps",
+  "implementation": "106403efb5e03e73b8ccff7623aa803813d2d1c855939ca0c3816e9f013da95f",
+  "resolution": 518,
+  "patch_grid": 37,
+  "dimension": 768,
+  "registers": 4,
+  "precision": "float32 → float16",
+  "source_policy": "cfe539941a8f91d864a8a855e82c8e4ee5396b232924e85ca83b3a9833887797",
+  "source_manifest": "54c8de26d7d5b7b8c07fdae6d1b0f11591c2517699990c8d5b667c88d6efc0cc",
+  "source_implementation": "089e70d44077e255254775b5b6aeacd6251c7e54c993312c9fd1b819db9dcd8f"
+}

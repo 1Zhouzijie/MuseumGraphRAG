@@ -1,0 +1,151 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "64ccd4685fcff10e095c3fb0cb8d152774869fc1ac0fe4ddf3084d9fac50267b",
+    "1d8c62bb2b68eb74a7bdb30dc61a40a3163a2205cbf273d9cab21745459ccc9b",
+    "cfe6b67106394e5ff00def545f15a4b30375195bb77ef798286d6fd79356a370",
+    "af3f169c9c804e6adabc93848120fea30a028a25ef722b1ed17ac97351c91e6a",
+    "c7a98185c49086fad9167d036dae54da910efab437ccd81bb59dbc999e496204",
+    "0c818ba59495226e7db068f93272a4e2173c624392def9fe4cc0c529c7cd0616",
+    "147e1cfa93be43fddf956249e4aab4915ddbb9b4941487b49126482fe2a6c9b1",
+    "59d194ead559317c67900f7c5b9bd8bcda7cd45fc1a93055c686759ccf41bbbe",
+    "9a8e73271ab22f791b56e8a168c0d285353fad08cb7992400b1af7088e3e1d41",
+    "3750d527ca3e5cff39e786ebee6765f42aa6e3beda15593dc93f605f0fdcf113",
+    "1ea797d8dc70c29b9452fb074d4ba6772319937dad19a908e7fd145380168759"
+  ],
+  "response": {
+    "0": [
+      [
+        "L",
+        "Zhejiang",
+        "浙江"
+      ]
+    ],
+    "1": [],
+    "2": [
+      [
+        "L",
+        "Shang",
+        "商"
+      ],
+      [
+        "L",
+        "China",
+        "中国"
+      ]
+    ],
+    "3": [
+      [
+        "L",
+        "West and Central Asian",
+        "西亚和中亚"
+      ],
+      [
+        "L",
+        "Tang",
+        "唐"
+      ],
+      [
+        "L",
+        "Yue",
+        "越"
+      ],
+      [
+        "L",
+        "Northern Dynasties",
+        "北朝"
+      ]
+    ],
+    "4": [
+      [
+        "L",
+        "Yue",
+        "越"
+      ],
+      [
+        "L",
+        "Tang",
+        "唐"
+      ]
+    ],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "P",
+        "Sherman Lee",
+        "谢尔曼·李"
+      ],
+      [
+        "L",
+        "Ming",
+        "明"
+      ],
+      [
+        "L",
+        "Qing",
+        "清"
+      ]
+    ],
+    "8": [
+      [
+        "L",
+        "Daming",
+        "大明"
+      ],
+      [
+        "L",
+        "Jiajing",
+        "嘉靖"
+      ]
+    ],
+    "9": [
+      [
+        "L",
+        "Jingdezhen",
+        "景德镇"
+      ],
+      [
+        "L",
+        "Ming",
+        "明"
+      ],
+      [
+        "L",
+        "Qing",
+        "清"
+      ]
+    ],
+    "10": [
+      [
+        "L",
+        "Japan",
+        "日本"
+      ],
+      [
+        "P",
+        "Sir Percival David",
+        "珀西瓦尔·大卫爵士"
+      ],
+      [
+        "L",
+        "London",
+        "伦敦"
+      ],
+      [
+        "P",
+        "Percival David",
+        "珀西瓦尔·大卫"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1450,
+      "output": 229,
+      "cost_upper_cny": 0.004732
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "database": "cma_curated",
+  "baseline": "cma_raw",
+  "baseline_counts": [
+    3900,
+    12103
+  ],
+  "nodes": 5606,
+  "relations": 15262,
+  "release": "1829020381c895b593c49821a83286769359386fe66f2563967f133be9c63102",
+  "rows": {
+    "Artwork": 2645,
+    "Creator": 227,
+    "Exhibition": 276,
+    "ObjectType": 24,
+    "Technique": 649,
+    "Collection": 22,
+    "TitleAlias": 939,
+    "HistoryMention": 715,
+    "VenueName": 109,
+    "CREDITS_CREATOR": 571,
+    "EXHIBITED_IN": 2786,
+    "HAS_TYPE": 2645,
+    "USES_TECHNIQUE": 2645,
+    "IN_COLLECTION": 2645,
+    "PART_OF": 811,
+    "HAS_ALIAS": 1179,
+    "HAS_HISTORY": 1491,
+    "NAMES_VENUE": 489
+  },
+  "regression": [
+    {
+      "case": "1. 简体题名能否定位馆藏原题与馆藏号？",
+      "rows": [
+        [
+          149146,
+          "銀槎杯",
+          "1977.7",
+          "https://clevelandart.org/art/1977.7"
+        ]
+      ]
+    },
+    {
+      "case": "2. 朱碧山的署名是否有限定语？",
+      "rows": [
+        [
+          "朱碧山",
+          "artist",
+          "attributed to",
+          "creators[0]"
+        ]
+      ]
+    },
+    {
+      "case": "3. 双仙人耳杯的分类和馆方断代为何需要复核？",
+      "rows": [
+        [
+          "China - Yuan Dynasty",
+          "China, Qing dynasty (1644–1911), Qianlong period (1736–95)",
+          "1736–95",
+          true,
+          "During the Qing dynasty, Suzhou’s best products were sent north to the capital. Those that met imperial approval were sometimes graced with Qianlong’s mark, added by calligraphers and jade workers at court. The lack of a Qianlong mark on the Cleveland cup suggests that it might not have reached the court. Previously dated to the Yuan dynasty (1271–1368), new scholarship dates this cup to the Qing period."
+        ]
+      ]
+    },
+    {
+      "case": "4. 八仙纹碗有几条署名边？返回零时不能推断作者。",
+      "rows": [
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "case": "5. 仅按独立藏品统计，数量最多的三类是什么？",
+      "rows": [
+        [
+          "陶瓷",
+          468
+        ],
+        [
+          "绘画",
+          279
+        ],
+        [
+          "金属工艺",
+          212
+        ]
+      ]
+    },
+    {
+      "case": "6. 两件杯子参加过哪些相同展览？",
+      "rows": [
+        [
+          310119,
+          "Realm of the Immortals: Daoism in the Arts of China",
+          "https://clevelandart.org/art/1977.7",
+          "https://clevelandart.org/art/1952.510"
+        ],
+        [
+          395234,
+          "China’s Southern Paradise: Treasures from the Lower Yangzi Delta",
+          "https://clevelandart.org/art/1977.7",
+          "https://clevelandart.org/art/1952.510"
+        ]
+      ]
+    },
+    {
+      "case": "7. 江山秋霁图和青弁图的绘画署名是否相同？",
+      "rows": [
+        [
+          22133,
+          "董其昌",
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "case": "8. 何仙姑雕像的主体和什么部件同属一套？",
+      "rows": [
+        [
+          "1976.60",
+          "1976.60.b",
+          "Figure of Daoist Immortal He Xiangu (base)"
+        ]
+      ]
+    },
+    {
+      "case": "9. 指定展览中的独立藏品按作品类型如何分布？",
+      "rows": [
+        [
+          "绘画",
+          39
+        ],
+        [
+          "陶瓷",
+          6
+        ],
+        [
+          "金属工艺",
+          4
+        ],
+        [
+          "版画",
+          3
+        ],
+        [
+          "玉器",
+          3
+        ],
+        [
+          "漆器",
+          2
+        ],
+        [
+          "乐器",
+          1
+        ],
+        [
+          "杂项",
+          1
+        ],
+        [
+          "石器",
+          1
+        ],
+        [
+          "银器",
+          1
+        ]
+      ]
+    },
+    {
+      "case": "10. 在独立藏品中，推荐三件与银槎杯共展次数最多的作品。",
+      "rows": [
+        [
+          "1942.233",
+          "王子乔墨",
+          2
+        ],
+        [
+          "1952.510",
+          "双仙人耳杯",
+          2
+        ],
+        [
+          "1957.48",
+          "官窑圆洗",
+          2
+        ]
+      ]
+    }
+  ],
+  "queries": [
+    {
+      "case": "A1 通过馆方别名定位作品",
+      "query": "MATCH (a:Artwork)-[r:HAS_ALIAS]->(n:TitleAlias {id:'wucai baluster jar and cover'})\nRETURN a.id,a.accession_number,a.title,r.raw_title,r.source_path ORDER BY a.id",
+      "rows": [
+        [
+          75575,
+          "2020.179",
+          "Baluster Jar and Cover",
+          "Wucai Baluster Jar and Cover",
+          "alternate_titles[0]"
+        ]
+      ]
+    },
+    {
+      "case": "A2 同一别名的候选保留各自的馆藏号",
+      "query": "MATCH (a:Artwork)-[r:HAS_ALIAS]->(n:TitleAlias {id:'black glazed tea bowl'})\nRETURN a.id,a.accession_number,r.source_path ORDER BY a.id",
+      "rows": [
+        [
+          83457,
+          "2020.175",
+          "alternate_titles[0]"
+        ],
+        [
+          83458,
+          "2020.176",
+          "alternate_titles[0]"
+        ],
+        [
+          83459,
+          "2020.177",
+          "alternate_titles[0]"
+        ]
+      ]
+    },
+    {
+      "case": "A3 规范技法相同的作品仍能追溯原词",
+      "query": "MATCH (a:Artwork)-[r:USES_TECHNIQUE]->(t:Technique)\nWHERE t.id='hanging scroll; ink on paper'\nRETURN t.name,r.raw_term,t.tags,count(a) ORDER BY r.raw_term",
+      "rows": [
+        [
+          "hanging scroll; ink on paper",
+          "Hanging scroll; ink on paper",
+          "纸本|墨绘|立轴",
+          11
+        ],
+        [
+          "hanging scroll; ink on paper",
+          "hanging scroll, ink on paper",
+          "纸本|墨绘|立轴",
+          5
+        ],
+        [
+          "hanging scroll; ink on paper",
+          "hanging scroll; ink on paper",
+          "纸本|墨绘|立轴",
+          23
+        ]
+      ]
+    },
+    {
+      "case": "A4 从作品经旧展史文本走到候选场馆名",
+      "query": "MATCH (a:Artwork {id:95094})-[r:HAS_HISTORY]->(h:HistoryMention)-[:NAMES_VENUE]->(v:VenueName)\nRETURN a.accession_number,r.source_path,h.title,h.year,v.name,h.status",
+      "rows": [
+        [
+          "1915.629",
+          "exhibitions.legacy[0]",
+          "Arts of China from The Cleveland Museum of Art",
+          "1983",
+          "The Mansfield Art Center",
+          "candidate"
+        ]
+      ]
+    },
+    {
+      "case": "A5 对比日期矛盾的展史与来源字段",
+      "query": "MATCH (a:Artwork {id:105954})-[r:HAS_HISTORY]->(h:HistoryMention)\nRETURN a.accession_number,r.source_path,h.year,h.date_value,h.date_conflict,h.status",
+      "rows": [
+        [
+          "1924.1031",
+          "exhibitions.legacy[0]",
+          "1983",
+          "2010-07-04T00:00:00",
+          "yes",
+          "review"
+        ]
+      ]
+    },
+    {
+      "case": "A6 检查同名创作者的独立编号和署名限定",
+      "query": "MATCH (a:Artwork)-[r:CREDITS_CREATOR]->(c:Creator)\nWHERE c.id=6269 OR c.id=31494\nRETURN c.id,c.name_simplified,a.accession_number,r.qualifier ORDER BY c.id",
+      "rows": [
+        [
+          6269,
+          "盛懋",
+          "1919.1021",
+          "after"
+        ],
+        [
+          31494,
+          "盛懋",
+          "1963.589",
+          null
+        ]
+      ]
+    },
+    {
+      "case": "A7 待复核记录不应连接场馆名",
+      "query": "MATCH (h:HistoryMention)-[r:NAMES_VENUE]->(v:VenueName)\nWHERE h.status='review'\nRETURN count(r)",
+      "rows": [
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "case": "A8 仅有展史原文的例子没有补造正式参展边",
+      "query": "MATCH (a:Artwork {id:95094})-[r:EXHIBITED_IN]->(e:Exhibition)\nRETURN count(r)",
+      "rows": [
+        [
+          0
+        ]
+      ]
+    }
+  ],
+  "indexes": [
+    "Artwork.accession_number",
+    "Artwork.title",
+    "Artwork.title_simplified",
+    "Creator.name",
+    "Exhibition.title"
+  ],
+  "history_gate": {
+    "cypher": "MATCH (a:Artwork)-[r:HAS_HISTORY]->(h:HistoryMention) RETURN a.id,r.source_path,h.id,h.status",
+    "total": 1491,
+    "kept": 969,
+    "excluded": 522,
+    "allowlist_sha256": "6db66d3ed361f7c1e5156472f79ef6a85e15b8ad3796fcac9b73380642cd92a3"
+  }
+}

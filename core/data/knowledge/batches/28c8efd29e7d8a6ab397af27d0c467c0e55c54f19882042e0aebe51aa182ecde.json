@@ -1,0 +1,115 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "2e76d0ce3427a887380e4c33d2f512bd4f91428d5b67149a87a67044d83b7e20",
+    "d32bf0b4a1b3358753808a8fe40511180794b0ec91bc4e0fb1f3fe0c58589670",
+    "d099ad3dfd60f3c8e902179226adeb3a12b561dc305ccb230e697d0afc309031",
+    "2f54fffdbdb0dc7014ad3bb37ecdc3d781e01357c9f2272578159c399cf2080f",
+    "9066c8d037269d305a16ae2e64e462aa7e41bce048202a62bbf7e8213a9df639",
+    "3ae766699492c7016fc56201b2a6f1191f610474b0357ecb1f317cc081c37bb4",
+    "90d40551947b65779525d224e81dda6c7b62f7d4801f9ddda48a5d0e496a8382",
+    "ff05d392c17c6d392bc86e1f305605ca557df41e1bd9654c2ee8d3ba9b606d04",
+    "78704f390330d24c2fec29ac7986569a829670cdffa7bed62be0c4c40dfeda5d",
+    "fd154796b6bc056a462b70a88be3aca4e89cb414f4ad1f408b7b7eeb64ad7343",
+    "28cdc3ed957bfea468cfe73f6668499ae959fee028f4fcb2236ce7735b9513d3",
+    "4068cc8df44e11a98c3914b20aabe15e7a19d8686db4ae6651dd97dca9f3aa8d",
+    "9a4593b20eb5ca677b03e3c9f0fe31df506acb3fc2702074c8dc1b2102f1bf07",
+    "6b280b8371f2f7bf0677a971e65625c8d4a30840f57be63e0b529af6ee8d1938",
+    "0bacd58abcb69e782b244d8015dd9f14fc039aa61b0fb0e94b74b356a97154d5",
+    "472499eebedaf0228ccfd9b5e47e395b85cf2e05ca0b4cd61a1c5d82889a3748"
+  ],
+  "response": {
+    "0": [],
+    "1": [
+      [
+        "P",
+        "King of Qin",
+        "秦王"
+      ]
+    ],
+    "2": [
+      [
+        "L",
+        "Renshou",
+        "仁寿"
+      ]
+    ],
+    "3": [
+      [
+        "C",
+        "Buddhist",
+        "佛教"
+      ]
+    ],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": [
+      [
+        "L",
+        "China",
+        "中国"
+      ],
+      [
+        "L",
+        "Tang",
+        "唐"
+      ]
+    ],
+    "8": [
+      [
+        "S",
+        "Eight Trigrams",
+        "八卦"
+      ],
+      [
+        "S",
+        "Heaven and Earth",
+        "天地"
+      ],
+      [
+        "S",
+        "Four Great Rivers",
+        "四渎"
+      ]
+    ],
+    "9": [],
+    "10": [
+      [
+        "L",
+        "China",
+        "中国"
+      ],
+      [
+        "L",
+        "Tang",
+        "唐"
+      ]
+    ],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [],
+    "15": [
+      [
+        "C",
+        "Daoist",
+        "道教"
+      ],
+      [
+        "P",
+        "Hou Jin",
+        "后晋"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1443,
+      "output": 161,
+      "cost_upper_cny": 0.004174
+    }
+  ]
+}

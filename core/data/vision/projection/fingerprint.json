@@ -1,0 +1,13 @@
+{
+ "inputs": {
+  "graph/WorkRef.csv": "7a06478f4a133302b18302ed8cd7621e89dd921ef71de29cf3dd32428fa06260",
+  "graph/ViewAsset.csv": "45dfd511e4e3eefda866dad1b5dd36cdc83aea759fd48a418dd73018c811d234",
+  "graph/VisualCue.csv": "db4cccc9a19844b8fbe75b5b8cf97f6597211d39aeea30e2901c9f4ffaeca919",
+  "graph/HAS_VIEW.csv": "a08f86aadb63cf95d6d074a743446fd3757545dc782a0a87120d0d56f7fd7b14",
+  "graph/VLM_SUGGESTS.csv": "e5e52a53ea3c0f9432f1008bd89eff897fd5bd13ddb16da25d22a9058f6fc748"
+ },
+ "counts": [
+  5075,
+  12112
+ ]
+}

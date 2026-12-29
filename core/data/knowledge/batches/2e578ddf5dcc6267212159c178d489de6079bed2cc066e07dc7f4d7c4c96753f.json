@@ -1,0 +1,112 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "a1da67079c6c2785b01c9706241afba0a328ed7ce4386e3f674c4bd9f0e1b8d5",
+    "c1e5b91efa05a24fb0ef8cf4695266f0497654160d4684a9c49958f7cf740421",
+    "ba333748db2a56ebc7d3051225d15d171f41ff443ca1ec26166b41d3d99c58ae",
+    "08053171f5ee9a4803b873f9e7e68bbb9bbde9bf286fdc302bef6f739bef9728",
+    "18ac4dfb5a1111617aef44734bcd6ee94d78ac098c9db0beaf52dc7ec491b7ba",
+    "24aa073e229b9a9aa33fbc5c070fde18cd86390935744b6e10164b1d74716fae",
+    "9a6d4e37c90ee18cfc5b21d593390983cbf83e65e685f1c396f9c8f69e280d77",
+    "4da004b53426402d3dc5516cc5388090ae8181ae7a262e41609970cb74c0e411",
+    "7784758bfc9a1eda6d544d9469140825d2cc689d72d128195bf43a30669afc88",
+    "1cb620c2bf0987c865683937a6f7bdb8818eb823731dc026c58d581948bfaf8e",
+    "657d161f7dcbd6b618f143288d2640083b62bf1a36fc62bbf965a4f035348cff",
+    "bde662b60f2d2625800df4704490192cd449d29881cbef4fbdbf7562c420eaf9",
+    "688c6332f0adbba2af8ddc7f659bc1006a7b1a862be426409c62900a1e0e648e",
+    "8bcbe20c3501ac0de8f1969728b660d0ac2f8fdba30dbc95cd12b6cd4e25385e",
+    "4da9e7352532ef52d54ebe9bc3c5c3bf1137d01779f526acaf6b8ef03c81eed4",
+    "25f8991d0803810b8662117e83889377195e47bea97a8e72a57b731053ac6ae1"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "king of Joseon",
+        ""
+      ]
+    ],
+    "1": [],
+    "2": [
+      [
+        "P",
+        "Cheng Zhengkui",
+        ""
+      ]
+    ],
+    "3": [],
+    "4": [
+      [
+        "P",
+        "Wang Wenzhi",
+        ""
+      ],
+      [
+        "P",
+        "王文治",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Li You",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Amita",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "Zhong Kui",
+        ""
+      ]
+    ],
+    "8": [],
+    "9": [
+      [
+        "P",
+        "Chen Hongshou",
+        ""
+      ],
+      [
+        "P",
+        "Lady Xuanwen",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "Xu Jingyang",
+        ""
+      ]
+    ],
+    "11": [],
+    "12": [],
+    "13": [],
+    "14": [
+      [
+        "P",
+        "Samantabhadra",
+        ""
+      ]
+    ],
+    "15": []
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 796,
+      "output": 151,
+      "cost_upper_cny": 0.0028
+    }
+  ]
+}

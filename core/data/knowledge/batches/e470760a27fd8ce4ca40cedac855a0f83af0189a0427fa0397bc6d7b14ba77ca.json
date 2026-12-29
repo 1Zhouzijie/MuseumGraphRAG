@@ -1,0 +1,222 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "305693d439cd60bfcee80890757d3dd80ab7f0b9b863d2350f35ef08ca344f20",
+    "e7d03b61b2a464c5869eedf55b0c2a80099aa11c8d3668e7fb670d7ca7bef975",
+    "207bcabe3afe4fd7b07bcb560874a4c9415a713360907ea2e608286ec06c6a97",
+    "c3a7b1e00001754f3ff9f58a4ed6a6e96ae502a0341a34d540db781e3eacf432",
+    "23a3a09d20c8dc79a0adadc7b2e51717f52e441fd6afbc8649e2747b7cde404c",
+    "34227ad0e09e5e66488c9f10d7a35f1d80efea470424813460a5129f7418e0a3",
+    "2c2c51ff84456003f76167954cd876ec7a72b5e2385ae7a4fd99c94d518e5837"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Zhang Qian",
+        "张骞"
+      ],
+      [
+        "P",
+        "Weaving Maid",
+        "织女"
+      ],
+      [
+        "P",
+        "Zhu Bishan",
+        "朱碧山"
+      ],
+      [
+        "L",
+        "Milky Way",
+        ""
+      ],
+      [
+        "L",
+        "Zhejiang province",
+        ""
+      ],
+      [
+        "L",
+        "Lake Tai",
+        ""
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Zhao Mengfu",
+        "赵孟頫"
+      ],
+      [
+        "P",
+        "Khubilai Khan",
+        "忽必烈"
+      ],
+      [
+        "L",
+        "Dadu",
+        ""
+      ],
+      [
+        "L",
+        "Beijing",
+        ""
+      ],
+      [
+        "C",
+        "literati",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "S",
+        "Garden of Solitary Enjoyment",
+        ""
+      ],
+      [
+        "P",
+        "Sima Guang",
+        "司马光"
+      ],
+      [
+        "L",
+        "Luoyang",
+        ""
+      ],
+      [
+        "L",
+        "Henan province",
+        ""
+      ],
+      [
+        "P",
+        "Du Mu",
+        "杜牧"
+      ],
+      [
+        "P",
+        "Bai Juyi",
+        "白居易"
+      ],
+      [
+        "P",
+        "Wang Huizhi",
+        "王徽之"
+      ],
+      [
+        "P",
+        "Qiu Ying",
+        "仇英"
+      ],
+      [
+        "L",
+        "Suzhou",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "L",
+        "West Lake",
+        ""
+      ],
+      [
+        "S",
+        "Song of the Lute",
+        ""
+      ],
+      [
+        "S",
+        "Pipa xing",
+        ""
+      ],
+      [
+        "P",
+        "Bai Juyi",
+        "白居易"
+      ],
+      [
+        "L",
+        "Yangzi River",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Jiao Bingzhen",
+        "焦秉贞"
+      ],
+      [
+        "P",
+        "Kangxi Emperor",
+        "康熙帝"
+      ],
+      [
+        "P",
+        "Giuseppe Castiglione",
+        "郎世宁"
+      ],
+      [
+        "P",
+        "Castiglione",
+        ""
+      ],
+      [
+        "P",
+        "Kangxi",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "L",
+        "Huangshan",
+        "黄山"
+      ],
+      [
+        "L",
+        "Mt. Huang",
+        ""
+      ],
+      [
+        "L",
+        "Yellow Mountain",
+        ""
+      ],
+      [
+        "P",
+        "Mei Qing",
+        "梅清"
+      ],
+      [
+        "L",
+        "Nine Dragon Pool",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1539,
+      "output": 367,
+      "cost_upper_cny": 0.006014
+    }
+  ]
+}

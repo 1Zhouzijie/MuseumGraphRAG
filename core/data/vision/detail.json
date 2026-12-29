@@ -1,0 +1,7 @@
+{
+ "sha256": "65a4c09a5ef1b33839317f5202650ba8e18304e07437c51d537f690bf87292bf",
+ "images": 2516,
+ "model": "83141175ec78b4ff9a2bb58a4c7c264ba0054d1c2e122e5a8114b79a8d4179ea",
+ "dimension": 384,
+ "pool": "CLS · 65% 全帧 + 35% 中心裁切"
+}

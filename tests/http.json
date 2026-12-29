@@ -1,0 +1,117 @@
+{
+  "questions": {
+    "D011": [
+      "先查 2006.1 和 1978.67 两件的年代。",
+      "接着各取展号，某件缺少时才给它补技法。"
+    ],
+    "D004": [
+      "有人称 2024.157 有 0 次参展经历，能否核实？"
+    ],
+    "D005": [
+      "可借一件中间作品，求 1977.208 与 2025.569 最短共展链。"
+    ]
+  },
+  "extra": {
+    "components": "列出整套 1998.77 的直属部件，按馆藏号排序。",
+    "recommendation": "请推荐与《箕山高隐图》相关的作品。",
+    "filtered_image": "找和 1972.41 有共同参展记录的相似图，给我三件。",
+    "literal": "用原话 “his wife pauses to tidy” 帮忙反查馆藏编号。"
+  },
+  "photo": {
+    "id": 154748,
+    "number": "1989.328",
+    "group": 154748,
+    "sha256": "01aa3db655482a40f53de944d2713c496872348d25fb38a20cc54e5635af7b19",
+    "box": [
+      0.06,
+      0.12,
+      0.78,
+      0.84
+    ]
+  },
+  "expected": {
+    "D011": {
+      "turns": 2,
+      "sources": 2,
+      "passages": [
+        {
+          "text": "馆方未列出正式展号。2006.1 的材料与技法原文为“ink and color on paper”。",
+          "cites": [
+            1
+          ],
+          "lead": false
+        },
+        {
+          "text": "1978.67 的展号为 232365、304286、304561、338308、395234、538196。",
+          "cites": [
+            2
+          ],
+          "lead": false
+        }
+      ]
+    },
+    "D004": {
+      "turns": 1,
+      "sources": 1,
+      "passages": [
+        {
+          "text": "2024.157 没有可核对的正式展号，无法确认参展次数。记录缺失不能按零次计算。",
+          "cites": [
+            1
+          ],
+          "lead": false
+        }
+      ]
+    },
+    "D005": {
+      "turns": 1,
+      "sources": 3,
+      "passages": [
+        {
+          "text": "没有查到共同展号，需经一件藏品中转。最短路径为 4 跳。1977.208 — 展号 448467 — 1921.1144 — 展号 705729 — 2025.569。",
+          "cites": [
+            1,
+            2,
+            3
+          ],
+          "lead": false
+        }
+      ]
+    },
+    "components": {
+      "status": "answered",
+      "ids": [
+        160718
+      ],
+      "reads": 2
+    },
+    "recommendation": {
+      "status": "answered",
+      "ids": [
+        147947
+      ],
+      "reads": 2
+    },
+    "filtered_image": {
+      "status": "answered",
+      "ids": [
+        135836,
+        142278,
+        135431
+      ],
+      "reads": 8
+    },
+    "literal": {
+      "status": "answered",
+      "ids": [
+        150730
+      ],
+      "reads": 1
+    },
+    "photo": {
+      "number": "1989.328",
+      "hits": 6,
+      "reads": 6
+    }
+  }
+}

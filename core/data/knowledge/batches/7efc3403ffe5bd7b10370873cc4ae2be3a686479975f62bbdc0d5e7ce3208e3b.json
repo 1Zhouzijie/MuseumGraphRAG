@@ -1,0 +1,110 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "12dc776a693f64c57c0930c1b7d159ced06c05be4292dba21d5ce2d7c82beff3",
+    "38835b40c2fc92706ad064d2f2e68389d0a2b7500acd68822b74c499d4492e0d",
+    "b4420d9658dc40b59e58ef948cd41949d83d72e150b463d65652532ecd8793b7",
+    "9bfcdaabbd3bfc6cbc63f00d98f2129a28e35871c5ce8b015eb89186b8e3182f",
+    "7b972111085a9482b3cca9bfe040a89b97d296b0964052807792632af0ca6f69",
+    "69f8565aef93ef9dcb04316d407e9d45951d2d728c96a548ef6168a0f75fb03a",
+    "595b138dcc0ab194f24dba3ee3a2be8d292438246eb9f880d1a35da30acee727",
+    "fb22774ba8f47fe751b5d9e9afca65bcf26c023c7c97df7292eb7aa4ac1e79d6",
+    "83d673c948e28946546f8cc670afe2fba42333d5f34ca510e308ecd988bb5049",
+    "f7c82cef60a6163f2150fbc10a688f8a53f5eafda859e10031226314a6b63205",
+    "9e25ba697a771ea01f6d2a925949c5f4c2d4cfc445364053b692cc015b92ffb3"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Shakyamuni",
+        "释迦牟尼"
+      ],
+      [
+        "C",
+        "Buddhist",
+        "佛教"
+      ]
+    ],
+    "1": [],
+    "2": [],
+    "3": [
+      [
+        "S",
+        "The Willow and Magpie",
+        "柳鸦图"
+      ]
+    ],
+    "4": [
+      [
+        "L",
+        "Han China",
+        "汉地"
+      ]
+    ],
+    "5": [
+      [
+        "L",
+        "China",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Xiwangmu",
+        "西王母"
+      ],
+      [
+        "P",
+        "Dongwanggong",
+        "东王公"
+      ],
+      [
+        "C",
+        "Daoist",
+        "道教"
+      ]
+    ],
+    "7": [],
+    "8": [
+      [
+        "L",
+        "Chang’an",
+        "长安"
+      ],
+      [
+        "L",
+        "Xi’an",
+        "西安"
+      ],
+      [
+        "L",
+        "Silk Road",
+        "丝绸之路"
+      ],
+      [
+        "C",
+        "Neo-Confucianism",
+        "理学"
+      ]
+    ],
+    "9": [],
+    "10": [
+      [
+        "L",
+        "Nanjing",
+        "南京"
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1431,
+      "output": 170,
+      "cost_upper_cny": 0.004222
+    }
+  ]
+}

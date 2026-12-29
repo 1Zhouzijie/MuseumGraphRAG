@@ -1,0 +1,262 @@
+{
+  "prompt": "bc6e61b05218703d5b8e5fb739c783ad0a042ba79506e67918e447d59f02e487",
+  "hashes": [
+    "4a58d8e00005584cd3eb8c952c4cf86123a3e8150169b3cf9aa7b6a636f7d39e",
+    "11b5ed0cb6dee882295502a59ac41ee8d2a038d7a57b42c6eb59426224418867",
+    "68857a65ba6a578d9c58103d3fb01adaea913e09b6a6fe4ea483699c4442ff15",
+    "a84b613b7ee53f179e85099280a75d0f2352b6ac13d8120e8b6beb54bb462feb",
+    "bfbd405ee87c60910bba9e42d794afb6109e673b87bb11b195b6db2cdc589f63",
+    "e3a5450abf465d9e133a9c2eca55f4380cda5ae096270b1d62d09f9a98d75734",
+    "b5de61d13d9294600d68210ae3ce075a300799bf9cf1ca847482070ba166f41b",
+    "f1d572c8a5835ab916c2f77376f7d01811fc73ab8988773f5f3ee183ab8067c9",
+    "6167545f45cb3cc5a697effcc42e5d55cba5f27db142d02907fa7afff2702f96",
+    "db1a606de0185edd6192387ebcd79f8a758d4eb0cf4951d4c75c670c6151a43c",
+    "b4e462498c0c9b01f2e497d7800a13c7ba19fb53521d32b3bb76a2718c073b7a",
+    "95874443ed8690f5f1eab5c91603bb0aa0de6304f9443ac3d70b09d02be108de"
+  ],
+  "response": {
+    "0": [
+      [
+        "P",
+        "Fan Qi",
+        ""
+      ],
+      [
+        "P",
+        "Wang Wei",
+        ""
+      ],
+      [
+        "P",
+        "Xu Fang",
+        ""
+      ],
+      [
+        "C",
+        "recluse",
+        ""
+      ]
+    ],
+    "1": [
+      [
+        "P",
+        "Fan Qi",
+        ""
+      ],
+      [
+        "P",
+        "Wang Wei",
+        ""
+      ],
+      [
+        "P",
+        "Xu Fang",
+        ""
+      ],
+      [
+        "L",
+        "Feilai Peak",
+        ""
+      ]
+    ],
+    "2": [
+      [
+        "P",
+        "Fan Qi",
+        ""
+      ],
+      [
+        "P",
+        "Zuo Si",
+        ""
+      ],
+      [
+        "P",
+        "Zhou Yi",
+        ""
+      ]
+    ],
+    "3": [
+      [
+        "P",
+        "Zhou Yi",
+        ""
+      ]
+    ],
+    "4": [
+      [
+        "P",
+        "Han Tan",
+        ""
+      ]
+    ],
+    "5": [
+      [
+        "P",
+        "Li Bing",
+        ""
+      ]
+    ],
+    "6": [
+      [
+        "P",
+        "Zhou Yi",
+        ""
+      ]
+    ],
+    "7": [
+      [
+        "P",
+        "He Xiangu",
+        ""
+      ],
+      [
+        "P",
+        "He Qiong",
+        ""
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ],
+      [
+        "C",
+        "Daoism",
+        ""
+      ]
+    ],
+    "8": [
+      [
+        "P",
+        "He Xiangu",
+        ""
+      ],
+      [
+        "P",
+        "He Qiong",
+        ""
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ],
+      [
+        "C",
+        "Daoism",
+        ""
+      ]
+    ],
+    "9": [
+      [
+        "P",
+        "He Xiangu",
+        ""
+      ],
+      [
+        "P",
+        "He Qiong",
+        ""
+      ],
+      [
+        "C",
+        "Daoist",
+        ""
+      ],
+      [
+        "C",
+        "Daoism",
+        ""
+      ]
+    ],
+    "10": [
+      [
+        "P",
+        "Guanyin",
+        ""
+      ],
+      [
+        "P",
+        "Avalokiteshvara",
+        ""
+      ],
+      [
+        "C",
+        "Buddhist",
+        ""
+      ],
+      [
+        "L",
+        "Putuo",
+        ""
+      ],
+      [
+        "L",
+        "Potalaka",
+        ""
+      ],
+      [
+        "L",
+        "Ningbo",
+        ""
+      ],
+      [
+        "L",
+        "Zhejiang Province",
+        ""
+      ],
+      [
+        "P",
+        "Zhongfeng Mingben",
+        ""
+      ],
+      [
+        "C",
+        "Chan",
+        ""
+      ],
+      [
+        "C",
+        "Zen",
+        ""
+      ],
+      [
+        "P",
+        "Huanzhu Yongzhong",
+        ""
+      ]
+    ],
+    "11": [
+      [
+        "P",
+        "Guanyin",
+        ""
+      ],
+      [
+        "P",
+        "Avalokiteshvara",
+        ""
+      ],
+      [
+        "P",
+        "Insei",
+        ""
+      ],
+      [
+        "S",
+        "Lotus Sutra",
+        ""
+      ]
+    ]
+  },
+  "calls": [
+    {
+      "stage": "phase3_extract",
+      "model": "deepseek-flash",
+      "input": 1679,
+      "output": 367,
+      "cost_upper_cny": 0.006294
+    }
+  ]
+}

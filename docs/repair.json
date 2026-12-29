@@ -1,0 +1,423 @@
+{
+  "protocol": "Controlled omission of one explicit field. The illustrative fault and the 18 variations are separate from scored dialogues.",
+  "example": {
+    "number": "1954.583",
+    "change": {
+      "kind": "repair",
+      "reasons": [
+        "补查 type n1"
+      ],
+      "before": [
+        [
+          "year",
+          "n1"
+        ]
+      ],
+      "after": [
+        [
+          "year",
+          "n1"
+        ],
+        [
+          "type",
+          "n1"
+        ]
+      ]
+    },
+    "observations": [
+      {
+        "key": "goal:0",
+        "outcome": "done",
+        "count": 1
+      },
+      {
+        "key": "goal:1",
+        "outcome": "done",
+        "count": 1
+      }
+    ],
+    "reused": 1,
+    "added": 1,
+    "answer": "1954.583 的制作年代为 1707。[S1]\n1954.583 归入绘画（Painting）。[S2]"
+  },
+  "variants": [
+    {
+      "number": "2024.157",
+      "question": "请把 2024.157 的类别和制作年代都给我。",
+      "original": "type",
+      "missing": "year",
+      "after": [
+        "type",
+        "year"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "kind",
+        "time"
+      ],
+      "unique": true
+    },
+    {
+      "number": "2024.157",
+      "question": "请把 2024.157 的类别和技法都给我。",
+      "original": "type",
+      "missing": "medium",
+      "after": [
+        "type",
+        "medium"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "kind",
+        "material"
+      ],
+      "unique": true
+    },
+    {
+      "number": "2024.157",
+      "question": "请把 2024.157 的制作年代和类别都给我。",
+      "original": "year",
+      "missing": "type",
+      "after": [
+        "year",
+        "type"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "time",
+        "kind"
+      ],
+      "unique": true
+    },
+    {
+      "number": "2024.157",
+      "question": "请把 2024.157 的制作年代和技法都给我。",
+      "original": "year",
+      "missing": "medium",
+      "after": [
+        "year",
+        "medium"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "time",
+        "material"
+      ],
+      "unique": true
+    },
+    {
+      "number": "2024.157",
+      "question": "请把 2024.157 的技法和类别都给我。",
+      "original": "medium",
+      "missing": "type",
+      "after": [
+        "medium",
+        "type"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "material",
+        "kind"
+      ],
+      "unique": true
+    },
+    {
+      "number": "2024.157",
+      "question": "请把 2024.157 的技法和制作年代都给我。",
+      "original": "medium",
+      "missing": "year",
+      "after": [
+        "medium",
+        "year"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "material",
+        "time"
+      ],
+      "unique": true
+    },
+    {
+      "number": "2000.69",
+      "question": "请把 2000.69 的类别和制作年代都给我。",
+      "original": "type",
+      "missing": "year",
+      "after": [
+        "type",
+        "year"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "kind",
+        "time"
+      ],
+      "unique": true
+    },
+    {
+      "number": "2000.69",
+      "question": "请把 2000.69 的类别和技法都给我。",
+      "original": "type",
+      "missing": "medium",
+      "after": [
+        "type",
+        "medium"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "kind",
+        "material"
+      ],
+      "unique": true
+    },
+    {
+      "number": "2000.69",
+      "question": "请把 2000.69 的制作年代和类别都给我。",
+      "original": "year",
+      "missing": "type",
+      "after": [
+        "year",
+        "type"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "time",
+        "kind"
+      ],
+      "unique": true
+    },
+    {
+      "number": "2000.69",
+      "question": "请把 2000.69 的制作年代和技法都给我。",
+      "original": "year",
+      "missing": "medium",
+      "after": [
+        "year",
+        "medium"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "time",
+        "material"
+      ],
+      "unique": true
+    },
+    {
+      "number": "2000.69",
+      "question": "请把 2000.69 的技法和类别都给我。",
+      "original": "medium",
+      "missing": "type",
+      "after": [
+        "medium",
+        "type"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "material",
+        "kind"
+      ],
+      "unique": true
+    },
+    {
+      "number": "2000.69",
+      "question": "请把 2000.69 的技法和制作年代都给我。",
+      "original": "medium",
+      "missing": "year",
+      "after": [
+        "medium",
+        "year"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "material",
+        "time"
+      ],
+      "unique": true
+    },
+    {
+      "number": "1984.42",
+      "question": "请把 1984.42 的类别和制作年代都给我。",
+      "original": "type",
+      "missing": "year",
+      "after": [
+        "type",
+        "year"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "kind",
+        "time"
+      ],
+      "unique": true
+    },
+    {
+      "number": "1984.42",
+      "question": "请把 1984.42 的类别和技法都给我。",
+      "original": "type",
+      "missing": "medium",
+      "after": [
+        "type",
+        "medium"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "kind",
+        "material"
+      ],
+      "unique": true
+    },
+    {
+      "number": "1984.42",
+      "question": "请把 1984.42 的制作年代和类别都给我。",
+      "original": "year",
+      "missing": "type",
+      "after": [
+        "year",
+        "type"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "time",
+        "kind"
+      ],
+      "unique": true
+    },
+    {
+      "number": "1984.42",
+      "question": "请把 1984.42 的制作年代和技法都给我。",
+      "original": "year",
+      "missing": "medium",
+      "after": [
+        "year",
+        "medium"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "time",
+        "material"
+      ],
+      "unique": true
+    },
+    {
+      "number": "1984.42",
+      "question": "请把 1984.42 的技法和类别都给我。",
+      "original": "medium",
+      "missing": "type",
+      "after": [
+        "medium",
+        "type"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "material",
+        "kind"
+      ],
+      "unique": true
+    },
+    {
+      "number": "1984.42",
+      "question": "请把 1984.42 的技法和制作年代都给我。",
+      "original": "medium",
+      "missing": "year",
+      "after": [
+        "medium",
+        "year"
+      ],
+      "repaired": true,
+      "intact": true,
+      "evidence": true,
+      "reused": 1,
+      "extra": 1,
+      "reads": [
+        "identity",
+        "material",
+        "time"
+      ],
+      "unique": true
+    }
+  ]
+}
